@@ -1,4 +1,4 @@
-#generated=2026-11-23
+#generated=2026-11-30
 line;headsign;seq;diva
 1;Börse;0;60201095
 1;Börse;1;60201058
@@ -1763,19 +1763,19 @@ line;headsign;seq;diva
 25A;Lichtblaustraße;6;60201122
 25A;Lichtblaustraße;7;60201716
 25A;Lichtblaustraße;8;60201585
-25A;Rennbahnweg U;0;60201359
-25A;Rennbahnweg U;1;60200133
-25A;Rennbahnweg U;2;60200105
-25A;Rennbahnweg U;3;60200201
-25A;Rennbahnweg U;4;60200979
-25A;Rennbahnweg U;5;60201585
-25A;Rennbahnweg U;6;60201716
-25A;Rennbahnweg U;7;60201122
-25A;Rennbahnweg U;8;60201386
-25A;Rennbahnweg U;9;60200785
-25A;Rennbahnweg U;10;60201050
-25A;Rennbahnweg U;11;60200155
-25A;Rennbahnweg U;12;60201860
+25A;Rennbahnweg;0;60201359
+25A;Rennbahnweg;1;60200133
+25A;Rennbahnweg;2;60200105
+25A;Rennbahnweg;3;60200201
+25A;Rennbahnweg;4;60200979
+25A;Rennbahnweg;5;60201585
+25A;Rennbahnweg;6;60201716
+25A;Rennbahnweg;7;60201122
+25A;Rennbahnweg;8;60201386
+25A;Rennbahnweg;9;60200785
+25A;Rennbahnweg;10;60201050
+25A;Rennbahnweg;11;60200155
+25A;Rennbahnweg;12;60201860
 25A;Süßenbrunn, Sportpark;0;60201860
 25A;Süßenbrunn, Sportpark;1;60201657
 25A;Süßenbrunn, Sportpark;2;60200155
@@ -3129,15 +3129,15 @@ line;headsign;seq;diva
 3A;Schottenring;5;60201090
 3A;Schottenring;6;60200195
 3A;Schottenring;7;60201182
-3A;Stubentor U;0;60201182
-3A;Stubentor U;1;60201129
-3A;Stubentor U;2;60200213
-3A;Stubentor U;3;60201144
-3A;Stubentor U;4;60200544
-3A;Stubentor U;5;60200157
-3A;Stubentor U;6;60201320
-3A;Stubentor U;7;60201102
-3A;Stubentor U;8;60200245
+3A;Stubentor;0;60201182
+3A;Stubentor;1;60201129
+3A;Stubentor;2;60200213
+3A;Stubentor;3;60201144
+3A;Stubentor;4;60200544
+3A;Stubentor;5;60200157
+3A;Stubentor;6;60201320
+3A;Stubentor;7;60201102
+3A;Stubentor;8;60200245
 40;Gersthof;0;60200502
 40;Gersthof;1;60200026
 40;Gersthof;2;60200393
@@ -6098,16 +6098,16 @@ line;headsign;seq;diva
 74A;St. Marx S/Leberstr.;10;60200417
 74A;St. Marx S/Leberstr.;11;60200538
 74A;St. Marx S/Leberstr.;12;60200763
-74A;Stubentor U;0;60200763
-74A;Stubentor U;1;60201425
-74A;Stubentor U;2;60201061
-74A;Stubentor U;3;60200292
-74A;Stubentor U;4;60200110
-74A;Stubentor U;5;60201450
-74A;Stubentor U;6;60201104
-74A;Stubentor U;7;60201471
-74A;Stubentor U;8;60200743
-74A;Stubentor U;9;60200245
+74A;Stubentor;0;60200763
+74A;Stubentor;1;60201425
+74A;Stubentor;2;60201061
+74A;Stubentor;3;60200292
+74A;Stubentor;4;60200110
+74A;Stubentor;5;60201450
+74A;Stubentor;6;60201104
+74A;Stubentor;7;60201471
+74A;Stubentor;8;60200743
+74A;Stubentor;9;60200245
 76A;Albern;0;60200425
 76A;Albern;1;60201264
 76A;Albern;2;60201070
