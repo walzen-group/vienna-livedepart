@@ -1,59 +1,5 @@
-#generated=2026-12-07
+#generated=2026-12-14
 line;headsign;seq;diva
-1;Börse;0;60201095
-1;Börse;1;60201058
-1;Börse;2;60200914
-1;Börse;3;60201598
-1;Börse;4;60201060
-1;Börse;5;60200849
-1;Börse;6;60200689
-1;Börse;7;60200755
-1;Börse;8;60200604
-1;Börse;9;60200859
-1;Börse;10;60200996
-1;Börse;11;60201094
-1;Börse;12;60200657
-1;Börse;13;60200975
-1;Börse;14;60200190
-1;Börse;15;60200246
-1;Börse;16;60200192
-1;Börse;17;60201184
-1;Börse;18;60200195
-1;Bösendorferstraße/Karlsplatz;0;60200486
-1;Bösendorferstraße/Karlsplatz;1;60201497
-1;Bösendorferstraße/Karlsplatz;2;60201071
-1;Bösendorferstraße/Karlsplatz;3;60200513
-1;Bösendorferstraße/Karlsplatz;4;60201063
-1;Bösendorferstraße/Karlsplatz;5;60200527
-1;Bösendorferstraße/Karlsplatz;6;60200619
-1;Bösendorferstraße/Karlsplatz;7;60201198
-1;Bösendorferstraße/Karlsplatz;8;60201145
-1;Bösendorferstraße/Karlsplatz;9;60201182
-1;Bösendorferstraße/Karlsplatz;10;60200195
-1;Bösendorferstraße/Karlsplatz;11;60201184
-1;Bösendorferstraße/Karlsplatz;12;60200192
-1;Bösendorferstraße/Karlsplatz;13;60200994
-1;Bösendorferstraße/Karlsplatz;14;60200246
-1;Bösendorferstraße/Karlsplatz;15;60200190
-1;Bösendorferstraße/Karlsplatz;16;60200975
-1;Bösendorferstraße/Karlsplatz;17;60200196
-1;Laxenburger Straße/Gudrunstraße;0;60200486
-1;Laxenburger Straße/Gudrunstraße;1;60201497
-1;Laxenburger Straße/Gudrunstraße;2;60201071
-1;Laxenburger Straße/Gudrunstraße;3;60200513
-1;Laxenburger Straße/Gudrunstraße;4;60201063
-1;Laxenburger Straße/Gudrunstraße;5;60200527
-1;Laxenburger Straße/Gudrunstraße;6;60200845
-1;Laxenburger Straße/Gudrunstraße;7;60200743
-1;Laxenburger Straße/Gudrunstraße;8;60201218
-1;Laxenburger Straße/Gudrunstraße;9;60200929
-1;Laxenburger Straße/Gudrunstraße;10;60201091
-1;Laxenburger Straße/Gudrunstraße;11;60200736
-1;Laxenburger Straße/Gudrunstraße;12;60200300
-1;Laxenburger Straße/Gudrunstraße;13;60201346
-1;Laxenburger Straße/Gudrunstraße;14;60201349
-1;Laxenburger Straße/Gudrunstraße;15;60200211
-1;Laxenburger Straße/Gudrunstraße;16;60200136
 1;Leebgasse/Siccardsburggasse;0;60201312
 1;Leebgasse/Siccardsburggasse;1;60201494
 1;Leebgasse/Siccardsburggasse;2;60201392
@@ -62,40 +8,34 @@ line;headsign;seq;diva
 1;Leebgasse/Siccardsburggasse;5;60201598
 1;Leebgasse/Siccardsburggasse;6;60200914
 1;Leebgasse/Siccardsburggasse;7;60202500
-1;Marsanogasse;0;60200486
-1;Marsanogasse;1;60201497
-1;Marsanogasse;2;60201071
-1;Marsanogasse;3;60200513
-1;Marsanogasse;4;60201063
-1;Marsanogasse;5;60200527
-1;Marsanogasse;6;60200619
-1;Marsanogasse;7;60201198
-1;Marsanogasse;8;60201145
-1;Marsanogasse;9;60201182
-1;Marsanogasse;10;60200195
-1;Marsanogasse;11;60201169
-1;Marsanogasse;12;60200112
-1;Marsanogasse;13;60200371
-1;Marsanogasse;14;60200345
-1;Marsanogasse;15;60200034
-1;Marsanogasse;16;60200099
-1;Marsanogasse;17;60200786
-1;Marsanogasse;18;60200950
-1;Marsanogasse;19;60201570
-1;Oper/Karlsplatz;0;60201312
-1;Oper/Karlsplatz;1;60201494
-1;Oper/Karlsplatz;2;60201392
-1;Oper/Karlsplatz;3;60200225
-1;Oper/Karlsplatz;4;60201060
-1;Oper/Karlsplatz;5;60200849
-1;Oper/Karlsplatz;6;60200689
-1;Oper/Karlsplatz;7;60200755
-1;Oper/Karlsplatz;8;60200604
-1;Oper/Karlsplatz;9;60200859
-1;Oper/Karlsplatz;10;60200996
-1;Oper/Karlsplatz;11;60201094
-1;Oper/Karlsplatz;12;60200657
-1;Oper/Karlsplatz;13;60200975
+1;Marsanogasse;0;60201312
+1;Marsanogasse;1;60201494
+1;Marsanogasse;2;60201392
+1;Marsanogasse;3;60200225
+1;Marsanogasse;4;60201060
+1;Marsanogasse;5;60200849
+1;Marsanogasse;6;60200689
+1;Marsanogasse;7;60200755
+1;Marsanogasse;8;60200604
+1;Marsanogasse;9;60200859
+1;Marsanogasse;10;60200996
+1;Marsanogasse;11;60201094
+1;Marsanogasse;12;60200657
+1;Marsanogasse;13;60200975
+1;Marsanogasse;14;60200190
+1;Marsanogasse;15;60200246
+1;Marsanogasse;16;60200192
+1;Marsanogasse;17;60201184
+1;Marsanogasse;18;60200195
+1;Marsanogasse;19;60201169
+1;Marsanogasse;20;60200112
+1;Marsanogasse;21;60200371
+1;Marsanogasse;22;60200345
+1;Marsanogasse;23;60200034
+1;Marsanogasse;24;60200099
+1;Marsanogasse;25;60200786
+1;Marsanogasse;26;60200950
+1;Marsanogasse;27;60201570
 1;Prater, Hauptallee;0;60201312
 1;Prater, Hauptallee;1;60201494
 1;Prater, Hauptallee;2;60201392
@@ -112,62 +52,19 @@ line;headsign;seq;diva
 1;Prater, Hauptallee;13;60200975
 1;Prater, Hauptallee;14;60200190
 1;Prater, Hauptallee;15;60200246
-1;Prater, Hauptallee;16;60200994
-1;Prater, Hauptallee;17;60200192
-1;Prater, Hauptallee;18;60201184
-1;Prater, Hauptallee;19;60200195
-1;Prater, Hauptallee;20;60201182
-1;Prater, Hauptallee;21;60201145
-1;Prater, Hauptallee;22;60201198
-1;Prater, Hauptallee;23;60200619
-1;Prater, Hauptallee;24;60200527
-1;Prater, Hauptallee;25;60201063
-1;Prater, Hauptallee;26;60200513
-1;Prater, Hauptallee;27;60201071
-1;Prater, Hauptallee;28;60201497
-1;Prater, Hauptallee;29;60200486
-1;Quellenplatz;0;60201095
-1;Quellenplatz;1;60201058
-1;Reumannplatz;0;60200486
-1;Reumannplatz;1;60201497
-1;Reumannplatz;2;60201071
-1;Reumannplatz;3;60200513
-1;Reumannplatz;4;60201063
-1;Reumannplatz;5;60200527
-1;Reumannplatz;6;60200619
-1;Reumannplatz;7;60201198
-1;Reumannplatz;8;60201145
-1;Reumannplatz;9;60201182
-1;Reumannplatz;10;60200195
-1;Reumannplatz;11;60201184
-1;Reumannplatz;12;60200192
-1;Reumannplatz;13;60200246
-1;Reumannplatz;14;60200190
-1;Reumannplatz;15;60200975
-1;Reumannplatz;16;60201094
-1;Reumannplatz;17;60200996
-1;Reumannplatz;18;60200859
-1;Reumannplatz;19;60200604
-1;Reumannplatz;20;60200755
-1;Reumannplatz;21;60200689
-1;Reumannplatz;22;60200849
-1;Reumannplatz;23;60201060
-1;Reumannplatz;24;60201598
-1;Reumannplatz;25;60200914
-1;Reumannplatz;26;60201058
-1;Reumannplatz;27;60201095
-1;Schottentor;0;60200486
-1;Schottentor;1;60201497
-1;Schottentor;2;60201071
-1;Schottentor;3;60200513
-1;Schottentor;4;60201063
-1;Schottentor;5;60200527
-1;Schottentor;6;60200619
-1;Schottentor;7;60201198
-1;Schottentor;8;60201145
-1;Schottentor;9;60201182
-1;Schottentor;10;60200195
-1;Schottentor;11;60201184
+1;Prater, Hauptallee;16;60200192
+1;Prater, Hauptallee;17;60201184
+1;Prater, Hauptallee;18;60200195
+1;Prater, Hauptallee;19;60201182
+1;Prater, Hauptallee;20;60201145
+1;Prater, Hauptallee;21;60201198
+1;Prater, Hauptallee;22;60200619
+1;Prater, Hauptallee;23;60200527
+1;Prater, Hauptallee;24;60201063
+1;Prater, Hauptallee;25;60200513
+1;Prater, Hauptallee;26;60201071
+1;Prater, Hauptallee;27;60201497
+1;Prater, Hauptallee;28;60200486
 1;Stefan-Fadinger-Platz;0;60200486
 1;Stefan-Fadinger-Platz;1;60201497
 1;Stefan-Fadinger-Platz;2;60201071
@@ -181,22 +78,21 @@ line;headsign;seq;diva
 1;Stefan-Fadinger-Platz;10;60200195
 1;Stefan-Fadinger-Platz;11;60201184
 1;Stefan-Fadinger-Platz;12;60200192
-1;Stefan-Fadinger-Platz;13;60200994
-1;Stefan-Fadinger-Platz;14;60200246
-1;Stefan-Fadinger-Platz;15;60200190
-1;Stefan-Fadinger-Platz;16;60200975
-1;Stefan-Fadinger-Platz;17;60201094
-1;Stefan-Fadinger-Platz;18;60200996
-1;Stefan-Fadinger-Platz;19;60200859
-1;Stefan-Fadinger-Platz;20;60200604
-1;Stefan-Fadinger-Platz;21;60200755
-1;Stefan-Fadinger-Platz;22;60200689
-1;Stefan-Fadinger-Platz;23;60200849
-1;Stefan-Fadinger-Platz;24;60201060
-1;Stefan-Fadinger-Platz;25;60200225
-1;Stefan-Fadinger-Platz;26;60201392
-1;Stefan-Fadinger-Platz;27;60201494
-1;Stefan-Fadinger-Platz;28;60201312
+1;Stefan-Fadinger-Platz;13;60200246
+1;Stefan-Fadinger-Platz;14;60200190
+1;Stefan-Fadinger-Platz;15;60200975
+1;Stefan-Fadinger-Platz;16;60201094
+1;Stefan-Fadinger-Platz;17;60200996
+1;Stefan-Fadinger-Platz;18;60200859
+1;Stefan-Fadinger-Platz;19;60200604
+1;Stefan-Fadinger-Platz;20;60200755
+1;Stefan-Fadinger-Platz;21;60200689
+1;Stefan-Fadinger-Platz;22;60200849
+1;Stefan-Fadinger-Platz;23;60201060
+1;Stefan-Fadinger-Platz;24;60200225
+1;Stefan-Fadinger-Platz;25;60201392
+1;Stefan-Fadinger-Platz;26;60201494
+1;Stefan-Fadinger-Platz;27;60201312
 10;Dornbach;0;60200558
 10;Dornbach;1;60201422
 10;Dornbach;2;60200330
@@ -224,22 +120,12 @@ line;headsign;seq;diva
 10;Hietzing;3;60201466
 10;Hietzing;4;60200233
 10;Hietzing;5;60200520
-10;Joachimsthalerplatz;0;60200558
-10;Joachimsthalerplatz;1;60201422
-10;Joachimsthalerplatz;2;60200330
-10;Joachimsthalerplatz;3;60201466
-10;Joachimsthalerplatz;4;60200233
-10;Joachimsthalerplatz;5;60200520
-10;Joachimsthalerplatz;6;60201176
-10;Joachimsthalerplatz;7;60201005
-10;Joachimsthalerplatz;8;60201158
-10;Joachimsthalerplatz;9;60201084
-10;Joachimsthalerplatz;10;60200909
-10;Joachimsthalerplatz;11;60201035
-10;Joachimsthalerplatz;12;60200754
-10;Joachimsthalerplatz;13;60201317
-10;Joachimsthalerplatz;14;60200445
-10;Joachimsthalerplatz;15;60200597
+10;Joachimsthalerplatz;0;60200450
+10;Joachimsthalerplatz;1;60200784
+10;Joachimsthalerplatz;2;60201121
+10;Joachimsthalerplatz;3;60200840
+10;Joachimsthalerplatz;4;60201489
+10;Joachimsthalerplatz;5;60200597
 10;Unter St. Veit, Hummelgasse;0;60200450
 10;Unter St. Veit, Hummelgasse;1;60200784
 10;Unter St. Veit, Hummelgasse;2;60201121
@@ -268,25 +154,6 @@ line;headsign;seq;diva
 10;Wattmanngasse;5;60201283
 10;Wattmanngasse;6;60200539
 10;Wattmanngasse;7;60201453
-10A;Gersthof;0;60200937
-10A;Gersthof;1;60200863
-10A;Gersthof;2;60200142
-10A;Gersthof;3;60201211
-10A;Gersthof;4;60201176
-10A;Gersthof;5;60201158
-10A;Gersthof;6;60200911
-10A;Gersthof;7;60200606
-10A;Gersthof;8;60200012
-10A;Gersthof;9;60201664
-10A;Gersthof;10;60201037
-10A;Gersthof;11;60201190
-10A;Gersthof;12;60200669
-10A;Gersthof;13;60201490
-10A;Gersthof;14;60200262
-10A;Gersthof;15;60200508
-10A;Gersthof;16;60201099
-10A;Gersthof;17;60200217
-10A;Gersthof;18;60200393
 10A;Heiligenstadt;0;60200937
 10A;Heiligenstadt;1;60200863
 10A;Heiligenstadt;2;60200142
@@ -376,25 +243,6 @@ line;headsign;seq;diva
 10A;Schmelz, Gablenzgasse;7;60200606
 10A;Schmelz, Gablenzgasse;8;60200012
 10A;Schmelz, Gablenzgasse;9;60201664
-11;Enkplatz;0;60200986
-11;Enkplatz;1;60201371
-11;Enkplatz;2;60200987
-11;Enkplatz;3;60200365
-11;Enkplatz;4;60201480
-11;Enkplatz;5;60201140
-11;Enkplatz;6;60201078
-11;Enkplatz;7;60201393
-11;Enkplatz;8;60200760
-11;Enkplatz;9;60200086
-11;Enkplatz;10;60201058
-11;Enkplatz;11;60201095
-11;Enkplatz;12;60200384
-11;Enkplatz;13;60200001
-11;Enkplatz;14;60201910
-11;Enkplatz;15;60200382
-11;Enkplatz;16;60200484
-11;Enkplatz;17;60201263
-11;Enkplatz;18;60200425
 11;Enkplatz/Grillgasse;0;60200986
 11;Enkplatz/Grillgasse;1;60201371
 11;Enkplatz/Grillgasse;2;60200987
@@ -422,55 +270,8 @@ line;headsign;seq;diva
 11;Fickeysstraße;5;60201523
 11;Fickeysstraße;6;60201522
 11;Fickeysstraße;7;60201521
-11;Fickeysstraße;8;60201520
-11;Fickeysstraße;9;60201463
-11;Fickeysstraße;10;60200314
-11;Frödenplatz;0;60200639
-11;Frödenplatz;1;60201418
-11;Frödenplatz;2;60201671
-11;Frödenplatz;3;60201670
-11;Frödenplatz;4;60201669
-11;Frödenplatz;5;60201523
-11;Frödenplatz;6;60201522
-11;Frödenplatz;7;60201521
-11;Frödenplatz;8;60201520
-11;Frödenplatz;9;60201463
-11;Frödenplatz;10;60200314
-11;Frödenplatz;11;60201260
-11;Frödenplatz;12;60200160
-11;Frödenplatz;13;60200425
-11;Frödenplatz;14;60201757
-11;Frödenplatz;15;60201263
-11;Frödenplatz;16;60200484
-11;Frödenplatz;17;60200382
-11;Frödenplatz;18;60201910
-11;Frödenplatz;19;60200001
-11;Frödenplatz;20;60200384
-11;Frödenplatz;21;60201095
-11;Frödenplatz;22;60201058
-11;Frödenplatz;23;60200086
-11;Frödenplatz;24;60200760
-11;Frödenplatz;25;60201393
-11;Frödenplatz;26;60201078
-11;Frödenplatz;27;60201140
-11;Frödenplatz;28;60201480
-11;Frödenplatz;29;60200365
-11;Geiereckstraße;0;60200986
-11;Geiereckstraße;1;60201371
-11;Geiereckstraße;2;60200987
-11;Geiereckstraße;3;60200365
-11;Geiereckstraße;4;60201480
-11;Geiereckstraße;5;60201140
-11;Geiereckstraße;6;60201078
-11;Geiereckstraße;7;60201393
-11;Geiereckstraße;8;60200760
-11;Geiereckstraße;9;60200086
-11;Geiereckstraße;10;60201058
-11;Geiereckstraße;11;60201095
-11;Geiereckstraße;12;60200384
-11;Geiereckstraße;13;60200001
-11;Geiereckstraße;14;60201910
-11;Geiereckstraße;15;60200382
+11;Fickeysstraße;8;60201463
+11;Fickeysstraße;9;60200314
 11;Kaiserebersdorf, Zinnergasse;0;60200986
 11;Kaiserebersdorf, Zinnergasse;1;60201371
 11;Kaiserebersdorf, Zinnergasse;2;60200987
@@ -494,15 +295,14 @@ line;headsign;seq;diva
 11;Kaiserebersdorf, Zinnergasse;20;60201260
 11;Kaiserebersdorf, Zinnergasse;21;60200314
 11;Kaiserebersdorf, Zinnergasse;22;60201463
-11;Kaiserebersdorf, Zinnergasse;23;60201520
-11;Kaiserebersdorf, Zinnergasse;24;60201521
-11;Kaiserebersdorf, Zinnergasse;25;60201522
-11;Kaiserebersdorf, Zinnergasse;26;60201523
-11;Kaiserebersdorf, Zinnergasse;27;60201669
-11;Kaiserebersdorf, Zinnergasse;28;60201670
-11;Kaiserebersdorf, Zinnergasse;29;60201671
-11;Kaiserebersdorf, Zinnergasse;30;60201418
-11;Kaiserebersdorf, Zinnergasse;31;60200639
+11;Kaiserebersdorf, Zinnergasse;23;60201521
+11;Kaiserebersdorf, Zinnergasse;24;60201522
+11;Kaiserebersdorf, Zinnergasse;25;60201523
+11;Kaiserebersdorf, Zinnergasse;26;60201669
+11;Kaiserebersdorf, Zinnergasse;27;60201670
+11;Kaiserebersdorf, Zinnergasse;28;60201671
+11;Kaiserebersdorf, Zinnergasse;29;60201418
+11;Kaiserebersdorf, Zinnergasse;30;60200639
 11;Otto-Probst-Platz;0;60200639
 11;Otto-Probst-Platz;1;60201418
 11;Otto-Probst-Platz;2;60201671
@@ -511,31 +311,30 @@ line;headsign;seq;diva
 11;Otto-Probst-Platz;5;60201523
 11;Otto-Probst-Platz;6;60201522
 11;Otto-Probst-Platz;7;60201521
-11;Otto-Probst-Platz;8;60201520
-11;Otto-Probst-Platz;9;60201463
-11;Otto-Probst-Platz;10;60200314
-11;Otto-Probst-Platz;11;60201260
-11;Otto-Probst-Platz;12;60200160
-11;Otto-Probst-Platz;13;60200425
-11;Otto-Probst-Platz;14;60201757
-11;Otto-Probst-Platz;15;60201263
-11;Otto-Probst-Platz;16;60200484
-11;Otto-Probst-Platz;17;60200382
-11;Otto-Probst-Platz;18;60201910
-11;Otto-Probst-Platz;19;60200001
-11;Otto-Probst-Platz;20;60200384
-11;Otto-Probst-Platz;21;60201095
-11;Otto-Probst-Platz;22;60201058
-11;Otto-Probst-Platz;23;60200086
-11;Otto-Probst-Platz;24;60200760
-11;Otto-Probst-Platz;25;60201393
-11;Otto-Probst-Platz;26;60201078
-11;Otto-Probst-Platz;27;60201140
-11;Otto-Probst-Platz;28;60201480
-11;Otto-Probst-Platz;29;60200365
-11;Otto-Probst-Platz;30;60200987
-11;Otto-Probst-Platz;31;60201371
-11;Otto-Probst-Platz;32;60200986
+11;Otto-Probst-Platz;8;60201463
+11;Otto-Probst-Platz;9;60200314
+11;Otto-Probst-Platz;10;60201260
+11;Otto-Probst-Platz;11;60200160
+11;Otto-Probst-Platz;12;60200425
+11;Otto-Probst-Platz;13;60201757
+11;Otto-Probst-Platz;14;60201263
+11;Otto-Probst-Platz;15;60200484
+11;Otto-Probst-Platz;16;60200382
+11;Otto-Probst-Platz;17;60201910
+11;Otto-Probst-Platz;18;60200001
+11;Otto-Probst-Platz;19;60200384
+11;Otto-Probst-Platz;20;60201095
+11;Otto-Probst-Platz;21;60201058
+11;Otto-Probst-Platz;22;60200086
+11;Otto-Probst-Platz;23;60200760
+11;Otto-Probst-Platz;24;60201393
+11;Otto-Probst-Platz;25;60201078
+11;Otto-Probst-Platz;26;60201140
+11;Otto-Probst-Platz;27;60201480
+11;Otto-Probst-Platz;28;60200365
+11;Otto-Probst-Platz;29;60200987
+11;Otto-Probst-Platz;30;60201371
+11;Otto-Probst-Platz;31;60200986
 11;Quellenplatz;0;60200986
 11;Quellenplatz;1;60201371
 11;Quellenplatz;2;60200987
@@ -612,78 +411,6 @@ line;headsign;seq;diva
 11A;Stadion;18;60200974
 11A;Stadion;19;60200733
 11A;Stadion;20;60201894
-12;Augasse;0;60200523
-12;Augasse;1;60200620
-12;Augasse;2;60201433
-12;Augasse;3;60201962
-12;Augasse;4;60201919
-12;Augasse;5;60201079
-12;Augasse;6;60200578
-12;Augasse;7;60201385
-12;Augasse;8;60200500
-12;Augasse;9;60200569
-12;Augasse;10;60201667
-12;Augasse;11;60200170
-12;Augasse;12;60201443
-12;Augasse;13;60201444
-12;Augasse;14;60200357
-12;Augasse;15;60200345
-12;Augasse;16;60200034
-12;Augasse;17;60200099
-12;Bruno-Marek-Allee;0;60200615
-12;Bruno-Marek-Allee;1;60200019
-12;Bruno-Marek-Allee;2;60200333
-12;Bruno-Marek-Allee;3;60200753
-12;Bruno-Marek-Allee;4;60200747
-12;Bruno-Marek-Allee;5;60200762
-12;Bruno-Marek-Allee;6;60201288
-12;Bruno-Marek-Allee;7;60200029
-12;Bruno-Marek-Allee;8;60200345
-12;Bruno-Marek-Allee;9;60200357
-12;Bruno-Marek-Allee;10;60201444
-12;Bruno-Marek-Allee;11;60201443
-12;Bruno-Marek-Allee;12;60200170
-12;Bruno-Marek-Allee;13;60201667
-12;Bruno-Marek-Allee;14;60200569
-12;Bruno-Marek-Allee;15;60200500
-12;Bruno-Marek-Allee;16;60201385
-12;Bruno-Marek-Allee;17;60200578
-12;Bruno-Marek-Allee;18;60201079
-12;Bruno-Marek-Allee;19;60201919
-12;Dornbach;0;60200523
-12;Dornbach;1;60200620
-12;Dornbach;2;60201433
-12;Dornbach;3;60201962
-12;Dornbach;4;60201919
-12;Dornbach;5;60201079
-12;Dornbach;6;60200578
-12;Dornbach;7;60201385
-12;Dornbach;8;60200500
-12;Dornbach;9;60200569
-12;Dornbach;10;60201667
-12;Dornbach;11;60200170
-12;Dornbach;12;60201443
-12;Dornbach;13;60201444
-12;Dornbach;14;60200357
-12;Dornbach;15;60200345
-12;Dornbach;16;60200029
-12;Dornbach;17;60201288
-12;Dornbach;18;60200762
-12;Dornbach;19;60200747
-12;Dornbach;20;60200753
-12;Dornbach;21;60200333
-12;Dornbach;22;60200019
-12;Dornbach;23;60200148
-12;Dornbach;24;60200615
-12;Dornbach;25;60200173
-12;Dornbach;26;60200456
-12;Dornbach;27;60200602
-12;Dornbach;28;60200861
-12;Dornbach;29;60201490
-12;Dornbach;30;60201136
-12;Dornbach;31;60201121
-12;Dornbach;32;60200784
-12;Dornbach;33;60200450
 12;Hillerstraße;0;60200615
 12;Hillerstraße;1;60200019
 12;Hillerstraße;2;60200333
@@ -805,23 +532,6 @@ line;headsign;seq;diva
 12A;Schmelz, Gablenzgasse;22;60200877
 12A;Schmelz, Gablenzgasse;23;60201013
 12A;Schmelz, Gablenzgasse;24;60201664
-13A;Burggasse/Neubaugasse;0;60201349
-13A;Burggasse/Neubaugasse;1;60200989
-13A;Burggasse/Neubaugasse;2;60200886
-13A;Burggasse/Neubaugasse;3;60200079
-13A;Burggasse/Neubaugasse;4;60201019
-13A;Burggasse/Neubaugasse;5;60201066
-13A;Burggasse/Neubaugasse;6;60200604
-13A;Burggasse/Neubaugasse;7;60200768
-13A;Burggasse/Neubaugasse;8;60201529
-13A;Burggasse/Neubaugasse;9;60200829
-13A;Burggasse/Neubaugasse;10;60201018
-13A;Burggasse/Neubaugasse;11;60200293
-13A;Burggasse/Neubaugasse;12;60200056
-13A;Burggasse/Neubaugasse;13;60201088
-13A;Burggasse/Neubaugasse;14;60200920
-13A;Burggasse/Neubaugasse;15;60200664
-13A;Burggasse/Neubaugasse;16;60200920
 13A;Hauptbahnhof;0;60201267
 13A;Hauptbahnhof;1;60200753
 13A;Hauptbahnhof;2;60201559
@@ -840,17 +550,6 @@ line;headsign;seq;diva
 13A;Hauptbahnhof;15;60200120
 13A;Hauptbahnhof;16;60201019
 13A;Hauptbahnhof;17;60201349
-13A;Margaretenplatz/Schönbrunner Straße;0;60201349
-13A;Margaretenplatz/Schönbrunner Straße;1;60200989
-13A;Margaretenplatz/Schönbrunner Straße;2;60200886
-13A;Margaretenplatz/Schönbrunner Straße;3;60200079
-13A;Margaretenplatz/Schönbrunner Straße;4;60201019
-13A;Margaretenplatz/Schönbrunner Straße;5;60201066
-13A;Margaretenplatz/Schönbrunner Straße;6;60200604
-13A;Margaretenplatz/Schönbrunner Straße;7;60200768
-13A;Margaretenplatz/Schönbrunner Straße;8;60201529
-13A;Margaretenplatz/Schönbrunner Straße;9;60200830
-13A;Margaretenplatz/Schönbrunner Straße;10;60200829
 13A;Neubaugasse;0;60201349
 13A;Neubaugasse;1;60200989
 13A;Neubaugasse;2;60200886
@@ -891,28 +590,6 @@ line;headsign;seq;diva
 13A;Volkstheater;4;60200920
 13A;Volkstheater;5;60201152
 13A;Volkstheater;6;60201430
-13A;Ziegelofengasse;0;60201349
-13A;Ziegelofengasse;1;60200989
-13A;Ziegelofengasse;2;60200886
-13A;Ziegelofengasse;3;60200079
-13A;Ziegelofengasse;4;60201019
-13A;Ziegelofengasse;5;60201066
-13A;Ziegelofengasse;6;60200604
-13A;Ziegelofengasse;7;60200768
-13A;Ziegelofengasse;8;60201529
-14A;Haus des Meeres;0;60201095
-14A;Haus des Meeres;1;60201300
-14A;Haus des Meeres;2;60200666
-14A;Haus des Meeres;3;60200136
-14A;Haus des Meeres;4;60200286
-14A;Haus des Meeres;5;60200307
-14A;Haus des Meeres;6;60200849
-14A;Haus des Meeres;7;60201286
-14A;Haus des Meeres;8;60201233
-14A;Haus des Meeres;9;60200104
-14A;Haus des Meeres;10;60201018
-14A;Haus des Meeres;11;60200293
-14A;Haus des Meeres;12;60200662
 14A;Neubaugasse;0;60201095
 14A;Neubaugasse;1;60201300
 14A;Neubaugasse;2;60200666
@@ -942,29 +619,6 @@ line;headsign;seq;diva
 14A;Reumannplatz;13;60200666
 14A;Reumannplatz;14;60201474
 14A;Reumannplatz;15;60201095
-15A;Enkplatz;0;60201160
-15A;Enkplatz;1;60201508
-15A;Enkplatz;2;60200264
-15A;Enkplatz;3;60200053
-15A;Enkplatz;4;60201571
-15A;Enkplatz;5;60200030
-15A;Enkplatz;6;60201312
-15A;Enkplatz;7;60200447
-15A;Enkplatz;8;60201078
-15A;Enkplatz;9;60200761
-15A;Enkplatz;10;60200295
-15A;Enkplatz;11;60200033
-15A;Enkplatz;12;60200928
-15A;Enkplatz;13;60200331
-15A;Enkplatz;14;60201245
-15A;Enkplatz;15;60200750
-15A;Enkplatz;16;60200908
-15A;Enkplatz;17;60200858
-15A;Enkplatz;18;60201344
-15A;Enkplatz;19;60201257
-15A;Enkplatz;20;60200042
-15A;Enkplatz;21;60200814
-15A;Enkplatz;22;60200425
 15A;Enkplatz/Grillgasse;0;60201160
 15A;Enkplatz/Grillgasse;1;60201508
 15A;Enkplatz/Grillgasse;2;60200264
@@ -988,16 +642,6 @@ line;headsign;seq;diva
 15A;Enkplatz/Grillgasse;20;60200042
 15A;Enkplatz/Grillgasse;21;60200814
 15A;Enkplatz/Grillgasse;22;60200425
-15A;Grenzackerstraße;0;60201160
-15A;Grenzackerstraße;1;60201508
-15A;Grenzackerstraße;2;60200264
-15A;Grenzackerstraße;3;60200053
-15A;Grenzackerstraße;4;60201571
-15A;Grenzackerstraße;5;60200030
-15A;Grenzackerstraße;6;60201312
-15A;Grenzackerstraße;7;60200447
-15A;Grenzackerstraße;8;60201078
-15A;Grenzackerstraße;9;60200761
 15A;Meidling, Schedifkaplatz;0;60200425
 15A;Meidling, Schedifkaplatz;1;60200814
 15A;Meidling, Schedifkaplatz;2;60200042
@@ -1020,36 +664,6 @@ line;headsign;seq;diva
 15A;Meidling, Schedifkaplatz;19;60200264
 15A;Meidling, Schedifkaplatz;20;60201508
 15A;Meidling, Schedifkaplatz;21;60201160
-15A;Raxstraße;0;60200425
-15A;Raxstraße;1;60200814
-15A;Raxstraße;2;60200042
-15A;Raxstraße;3;60201257
-15A;Raxstraße;4;60201344
-15A;Raxstraße;5;60200858
-15A;Raxstraße;6;60200908
-15A;Raxstraße;7;60200750
-15A;Raxstraße;8;60201245
-15A;Raxstraße;9;60200331
-15A;Raxstraße;10;60200928
-15A;Raxstraße;11;60200033
-15A;Raxstraße;12;60200295
-15A;Raxstraße;13;60200761
-15A;Raxstraße;14;60201078
-15A;Siedlung Südost;0;60201160
-15A;Siedlung Südost;1;60201508
-15A;Siedlung Südost;2;60200264
-15A;Siedlung Südost;3;60200053
-15A;Siedlung Südost;4;60201571
-15A;Siedlung Südost;5;60200030
-15A;Siedlung Südost;6;60201312
-15A;Siedlung Südost;7;60200447
-15A;Siedlung Südost;8;60201078
-15A;Siedlung Südost;9;60200761
-15A;Siedlung Südost;10;60200295
-15A;Siedlung Südost;11;60200033
-15A;Siedlung Südost;12;60200928
-15A;Siedlung Südost;13;60200331
-15A;Siedlung Südost;14;60201245
 16A;Alaudagasse;0;60200511
 16A;Alaudagasse;1;60201852
 16A;Alaudagasse;2;60200035
@@ -1110,41 +724,6 @@ line;headsign;seq;diva
 16A;Hetzendorf;27;60201678
 16A;Hetzendorf;28;60200035
 16A;Hetzendorf;29;60200511
-16A;Südwestfriedhof 2. & 8. Tor;0;60200014
-16A;Südwestfriedhof 2. & 8. Tor;1;60201327
-16A;Südwestfriedhof 2. & 8. Tor;2;60201481
-16A;Südwestfriedhof 2. & 8. Tor;3;60200524
-16A;Südwestfriedhof 2. & 8. Tor;4;60200349
-16A;Südwestfriedhof 2. & 8. Tor;5;60201552
-16A;Südwestfriedhof 2. & 8. Tor;6;60201524
-16A;Südwestfriedhof 2. & 8. Tor;7;60200582
-16A;Südwestfriedhof 2. & 8. Tor;8;60201741
-16A;Südwestfriedhof 2. & 8. Tor;9;60201437
-16A;Südwestfriedhof 2. & 8. Tor;10;60200697
-16A;Südwestfriedhof 2. & 8. Tor;11;60200599
-16A;Südwestfriedhof 2. & 8. Tor;12;60200580
-16A;Südwestfriedhof 2. & 8. Tor;13;60201560
-16A;Südwestfriedhof 2. & 8. Tor;14;60200986
-16A;Südwestfriedhof 2. & 8. Tor;15;60200681
-16A;Südwestfriedhof 2. & 8. Tor;16;60200960
-16A;Südwestfriedhof 2. & 8. Tor;17;60200212
-16A;Südwestfriedhof 2. & 8. Tor;18;60200183
-16A;Südwestfriedhof 2. & 8. Tor;19;60200444
-16A;Südwestfriedhof 2. & 8. Tor;20;60200930
-16A;Südwestfriedhof 2. & 8. Tor;21;60200913
-16A;Südwestfriedhof 2. & 8. Tor;22;60201514
-16A;Südwestfriedhof 2. & 8. Tor;23;60200782
-16A;Südwestfriedhof 2. & 8. Tor;24;60201857
-16A;Südwestfriedhof 2. & 8. Tor;25;60200048
-16A;Südwestfriedhof 2. & 8. Tor;26;60200674
-16A;Südwestfriedhof 2. & 8. Tor;27;60201678
-16A;Südwestfriedhof 2. & 8. Tor;28;60200035
-16A;Südwestfriedhof 2. & 8. Tor;29;60200511
-16A;Südwestfriedhof 2. & 8. Tor;30;60201174
-16A;Südwestfriedhof 2. & 8. Tor;31;60201679
-16A;Südwestfriedhof 2. & 8. Tor;32;60200841
-16A;Südwestfriedhof 2. & 8. Tor;33;60201352
-16A;Südwestfriedhof 2. & 8. Tor;34;60201353
 17A;Inzersdorf, Birostraße;0;60200949
 17A;Inzersdorf, Birostraße;1;60200970
 17A;Inzersdorf, Birostraße;2;60200776
@@ -1198,146 +777,46 @@ line;headsign;seq;diva
 17A;Oberlaa;26;60200949
 17A;Oberlaa;27;60201934
 17A;Oberlaa;28;60200949
-18;Burggasse-Stadthalle;0;60201199
-18;Burggasse-Stadthalle;1;60200821
-18;Burggasse-Stadthalle;2;60201199
-18;Burggasse-Stadthalle;3;60200115
-18;Burggasse-Stadthalle;4;60201148
-18;Burggasse-Stadthalle;5;60201425
-18;Burggasse-Stadthalle;6;60201486
-18;Burggasse-Stadthalle;7;60200400
-18;Burggasse-Stadthalle;8;60200300
-18;Burggasse-Stadthalle;9;60201346
-18;Burggasse-Stadthalle;10;60201349
-18;Burggasse-Stadthalle;11;60200145
-18;Burggasse-Stadthalle;12;60200689
-18;Burggasse-Stadthalle;13;60200849
-18;Burggasse-Stadthalle;14;60200267
-18;Burggasse-Stadthalle;15;60200077
-18;Burggasse-Stadthalle;16;60200827
-18;Burggasse-Stadthalle;17;60200436
-18;Burggasse-Stadthalle;18;60200833
-18;Burggasse-Stadthalle;19;60201468
-18;Burggasse-Stadthalle;20;60201413
-18;Burggasse-Stadthalle;21;60200188
-18;Dörfelstraße;0;60201199
-18;Dörfelstraße;1;60200821
-18;Dörfelstraße;2;60201199
-18;Dörfelstraße;3;60200115
-18;Dörfelstraße;4;60201148
-18;Dörfelstraße;5;60201425
-18;Dörfelstraße;6;60201486
-18;Dörfelstraße;7;60200400
-18;Dörfelstraße;8;60200300
-18;Dörfelstraße;9;60201346
-18;Dörfelstraße;10;60201349
-18;Dörfelstraße;11;60200145
-18;Dörfelstraße;12;60200689
-18;Dörfelstraße;13;60200849
-18;Dörfelstraße;14;60200267
-18;Dörfelstraße;15;60200844
-18;Dörfelstraße;16;60200368
-18;Dörfelstraße;17;60200103
-18;Dörfelstraße;18;60200865
-18;Ernst-Happel-Stadion;0;60200188
-18;Ernst-Happel-Stadion;1;60201413
-18;Ernst-Happel-Stadion;2;60201468
-18;Ernst-Happel-Stadion;3;60200833
-18;Ernst-Happel-Stadion;4;60200436
-18;Ernst-Happel-Stadion;5;60200827
-18;Ernst-Happel-Stadion;6;60200077
-18;Ernst-Happel-Stadion;7;60200267
-18;Ernst-Happel-Stadion;8;60200849
-18;Ernst-Happel-Stadion;9;60200689
-18;Ernst-Happel-Stadion;10;60200145
-18;Ernst-Happel-Stadion;11;60201349
-18;Ernst-Happel-Stadion;12;60201346
-18;Ernst-Happel-Stadion;13;60200300
-18;Ernst-Happel-Stadion;14;60200400
-18;Ernst-Happel-Stadion;15;60201486
-18;Ernst-Happel-Stadion;16;60201425
-18;Ernst-Happel-Stadion;17;60201148
-18;Ernst-Happel-Stadion;18;60200115
-18;Ernst-Happel-Stadion;19;60201199
-18;Ernst-Happel-Stadion;20;60200821
-18;Ernst-Happel-Stadion;21;60201296
-18;Laxenburger Straße/Gudrunstraße;0;60201199
-18;Laxenburger Straße/Gudrunstraße;1;60200821
-18;Laxenburger Straße/Gudrunstraße;2;60201199
-18;Laxenburger Straße/Gudrunstraße;3;60200115
-18;Laxenburger Straße/Gudrunstraße;4;60201148
-18;Laxenburger Straße/Gudrunstraße;5;60201425
-18;Laxenburger Straße/Gudrunstraße;6;60201486
-18;Laxenburger Straße/Gudrunstraße;7;60200400
-18;Laxenburger Straße/Gudrunstraße;8;60200300
-18;Laxenburger Straße/Gudrunstraße;9;60201346
-18;Laxenburger Straße/Gudrunstraße;10;60201349
-18;Laxenburger Straße/Gudrunstraße;11;60200211
-18;Laxenburger Straße/Gudrunstraße;12;60200136
-18;Leebgasse/Siccardsburggasse;0;60200188
-18;Leebgasse/Siccardsburggasse;1;60201413
-18;Leebgasse/Siccardsburggasse;2;60201468
-18;Leebgasse/Siccardsburggasse;3;60200833
-18;Leebgasse/Siccardsburggasse;4;60200436
-18;Leebgasse/Siccardsburggasse;5;60200827
-18;Leebgasse/Siccardsburggasse;6;60200077
-18;Leebgasse/Siccardsburggasse;7;60200267
-18;Leebgasse/Siccardsburggasse;8;60200849
-18;Leebgasse/Siccardsburggasse;9;60201060
-18;Leebgasse/Siccardsburggasse;10;60201598
-18;Leebgasse/Siccardsburggasse;11;60200914
-18;Leebgasse/Siccardsburggasse;12;60202500
-18;Quellenplatz;0;60201199
-18;Quellenplatz;1;60200821
-18;Quellenplatz;2;60201199
-18;Quellenplatz;3;60200115
-18;Quellenplatz;4;60201148
-18;Quellenplatz;5;60201425
-18;Quellenplatz;6;60201486
-18;Quellenplatz;7;60200400
-18;Quellenplatz;8;60200300
-18;Quellenplatz;9;60201346
-18;Quellenplatz;10;60201349
-18;Quellenplatz;11;60200211
-18;Quellenplatz;12;60200136
-18;Quellenplatz;13;60201058
-18;Schlachthausgasse;0;60200188
-18;Schlachthausgasse;1;60201413
-18;Schlachthausgasse;2;60201468
-18;Schlachthausgasse;3;60200833
-18;Schlachthausgasse;4;60200436
-18;Schlachthausgasse;5;60200827
-18;Schlachthausgasse;6;60200077
-18;Schlachthausgasse;7;60200267
-18;Schlachthausgasse;8;60200849
-18;Schlachthausgasse;9;60200689
-18;Schlachthausgasse;10;60200145
-18;Schlachthausgasse;11;60201349
-18;Schlachthausgasse;12;60201346
-18;Schlachthausgasse;13;60200300
-18;Schlachthausgasse;14;60200400
-18;Schlachthausgasse;15;60201486
-18;Schlachthausgasse;16;60201425
-18;Schlachthausgasse;17;60201148
-18;Schlachthausgasse;18;60200115
-18;Schlachthausgasse;19;60201199
-18;St. Marx;0;60200188
-18;St. Marx;1;60201413
-18;St. Marx;2;60201468
-18;St. Marx;3;60200833
-18;St. Marx;4;60200436
-18;St. Marx;5;60200827
-18;St. Marx;6;60200077
-18;St. Marx;7;60200267
-18;St. Marx;8;60200849
-18;St. Marx;9;60200689
-18;St. Marx;10;60200145
-18;St. Marx;11;60201349
-18;St. Marx;12;60201346
-18;St. Marx;13;60200300
-18;St. Marx;14;60200400
-18;St. Marx;15;60201486
-18;St. Marx;16;60201425
+18;Burggasse-Stadthalle;0;60201894
+18;Burggasse-Stadthalle;1;60201978
+18;Burggasse-Stadthalle;2;60201894
+18;Burggasse-Stadthalle;3;60201296
+18;Burggasse-Stadthalle;4;60200821
+18;Burggasse-Stadthalle;5;60201199
+18;Burggasse-Stadthalle;6;60200115
+18;Burggasse-Stadthalle;7;60201148
+18;Burggasse-Stadthalle;8;60201425
+18;Burggasse-Stadthalle;9;60201486
+18;Burggasse-Stadthalle;10;60200400
+18;Burggasse-Stadthalle;11;60200300
+18;Burggasse-Stadthalle;12;60201346
+18;Burggasse-Stadthalle;13;60201349
+18;Burggasse-Stadthalle;14;60200145
+18;Burggasse-Stadthalle;15;60200689
+18;Burggasse-Stadthalle;16;60200849
+18;Burggasse-Stadthalle;17;60200267
+18;Burggasse-Stadthalle;18;60200077
+18;Burggasse-Stadthalle;19;60200827
+18;Burggasse-Stadthalle;20;60200436
+18;Burggasse-Stadthalle;21;60200833
+18;Burggasse-Stadthalle;22;60201468
+18;Burggasse-Stadthalle;23;60201413
+18;Burggasse-Stadthalle;24;60200188
+18;Laxenburger Straße/Gudrunstraße;0;60201894
+18;Laxenburger Straße/Gudrunstraße;1;60201978
+18;Laxenburger Straße/Gudrunstraße;2;60201894
+18;Laxenburger Straße/Gudrunstraße;3;60201296
+18;Laxenburger Straße/Gudrunstraße;4;60200821
+18;Laxenburger Straße/Gudrunstraße;5;60201199
+18;Laxenburger Straße/Gudrunstraße;6;60200115
+18;Laxenburger Straße/Gudrunstraße;7;60201148
+18;Laxenburger Straße/Gudrunstraße;8;60201425
+18;Laxenburger Straße/Gudrunstraße;9;60201486
+18;Laxenburger Straße/Gudrunstraße;10;60200400
+18;Laxenburger Straße/Gudrunstraße;11;60200300
+18;Laxenburger Straße/Gudrunstraße;12;60201346
+18;Laxenburger Straße/Gudrunstraße;13;60201349
+18;Laxenburger Straße/Gudrunstraße;14;60200136
 18;Stadion;0;60200188
 18;Stadion;1;60201413
 18;Stadion;2;60201468
@@ -1361,32 +840,10 @@ line;headsign;seq;diva
 18;Stadion;20;60200821
 18;Stadion;21;60201296
 18;Stadion;22;60201894
-18;Winckelmannstraße;0;60201199
-18;Winckelmannstraße;1;60200821
-18;Winckelmannstraße;2;60201199
-18;Winckelmannstraße;3;60200115
-18;Winckelmannstraße;4;60201148
-18;Winckelmannstraße;5;60201425
-18;Winckelmannstraße;6;60201486
-18;Winckelmannstraße;7;60200400
-18;Winckelmannstraße;8;60200300
-18;Winckelmannstraße;9;60201346
-18;Winckelmannstraße;10;60201349
-18;Winckelmannstraße;11;60200145
-18;Winckelmannstraße;12;60200689
-18;Winckelmannstraße;13;60200849
-18;Winckelmannstraße;14;60200267
-18;Winckelmannstraße;15;60200077
-18;Winckelmannstraße;16;60200827
-18;Winckelmannstraße;17;60200436
-18;Winckelmannstraße;18;60200833
-18;Winckelmannstraße;19;60201468
-18;Winckelmannstraße;20;60201566
-18;Winckelmannstraße;21;60201306
-18;Winckelmannstraße;22;60200712
-18;Winckelmannstraße;23;60201132
-18;Winckelmannstraße;24;60200067
-18;Winckelmannstraße;25;60201493
+18;Winckelmannstraße;0;60200188
+18;Winckelmannstraße;1;60201413
+18;Winckelmannstraße;2;60201468
+18;Winckelmannstraße;3;60201493
 19A;Ada-Christen-Gasse;0;60200014
 19A;Ada-Christen-Gasse;1;60200003
 19A;Alaudagasse;0;60200003
@@ -1397,11 +854,6 @@ line;headsign;seq;diva
 19A;Alaudagasse;5;60200007
 19A;Alaudagasse;6;60201327
 19A;Alaudagasse;7;60200014
-19A;Jura-Soyfer-Gasse;0;60200014
-19A;Jura-Soyfer-Gasse;1;60201327
-19A;Jura-Soyfer-Gasse;2;60200007
-19A;Jura-Soyfer-Gasse;3;60200553
-19A;Jura-Soyfer-Gasse;4;60200621
 1A;Schottentor;0;60201320
 1A;Schottentor;1;60200544
 1A;Schottentor;2;60201203
@@ -1435,21 +887,20 @@ line;headsign;seq;diva
 2;Dornbach;16;60200975
 2;Dornbach;17;60200190
 2;Dornbach;18;60200246
-2;Dornbach;19;60200994
-2;Dornbach;20;60201072
-2;Dornbach;21;60201559
-2;Dornbach;22;60200019
-2;Dornbach;23;60200148
-2;Dornbach;24;60200615
-2;Dornbach;25;60200173
-2;Dornbach;26;60200456
-2;Dornbach;27;60200602
-2;Dornbach;28;60200861
-2;Dornbach;29;60201490
-2;Dornbach;30;60201136
-2;Dornbach;31;60201121
-2;Dornbach;32;60200784
-2;Dornbach;33;60200450
+2;Dornbach;19;60201072
+2;Dornbach;20;60201559
+2;Dornbach;21;60200019
+2;Dornbach;22;60200148
+2;Dornbach;23;60200615
+2;Dornbach;24;60200173
+2;Dornbach;25;60200456
+2;Dornbach;26;60200602
+2;Dornbach;27;60200861
+2;Dornbach;28;60201490
+2;Dornbach;29;60201136
+2;Dornbach;30;60201121
+2;Dornbach;31;60200784
+2;Dornbach;32;60200450
 2;Friedrich-Engels-Platz;0;60200450
 2;Friedrich-Engels-Platz;1;60200784
 2;Friedrich-Engels-Platz;2;60201121
@@ -1482,78 +933,6 @@ line;headsign;seq;diva
 2;Friedrich-Engels-Platz;29;60200500
 2;Friedrich-Engels-Platz;30;60200569
 2;Friedrich-Engels-Platz;31;60200363
-2;Hernals, Wattgasse;0;60200602
-2;Hernals, Wattgasse;1;60201115
-2;Hernals, Wattgasse;2;60200508
-2;Johann-Nepomuk-Berger-Platz;0;60200508
-2;Johann-Nepomuk-Berger-Platz;1;60201115
-2;Johann-Nepomuk-Berger-Platz;2;60200861
-2;Johann-Nepomuk-Berger-Platz;3;60200602
-2;Josefstädter Straße;0;60200450
-2;Josefstädter Straße;1;60200784
-2;Josefstädter Straße;2;60201121
-2;Josefstädter Straße;3;60201136
-2;Josefstädter Straße;4;60201490
-2;Josefstädter Straße;5;60200861
-2;Josefstädter Straße;6;60200602
-2;Josefstädter Straße;7;60200456
-2;Josefstädter Straße;8;60200173
-2;Josefstädter Straße;9;60200615
-2;Karlsplatz;0;60200363
-2;Karlsplatz;1;60200569
-2;Karlsplatz;2;60200500
-2;Karlsplatz;3;60201385
-2;Karlsplatz;4;60200578
-2;Karlsplatz;5;60201079
-2;Karlsplatz;6;60200051
-2;Karlsplatz;7;60200494
-2;Karlsplatz;8;60201891
-2;Karlsplatz;9;60200659
-2;Karlsplatz;10;60200838
-2;Karlsplatz;11;60201198
-2;Karlsplatz;12;60200619
-2;Karlsplatz;13;60200245
-2;Karlsplatz;14;60201460
-2;Karlsplatz;15;60201193
-2;Karlsplatz;16;60200657
-2;Parlament/Volkstheater;0;60200450
-2;Parlament/Volkstheater;1;60200784
-2;Parlament/Volkstheater;2;60201121
-2;Parlament/Volkstheater;3;60201136
-2;Parlament/Volkstheater;4;60201490
-2;Parlament/Volkstheater;5;60200861
-2;Parlament/Volkstheater;6;60200602
-2;Parlament/Volkstheater;7;60200456
-2;Parlament/Volkstheater;8;60200173
-2;Parlament/Volkstheater;9;60200615
-2;Parlament/Volkstheater;10;60200019
-2;Parlament/Volkstheater;11;60201559
-2;Parlament/Volkstheater;12;60201072
-2;Parlament/Volkstheater;13;60201794
-2;Parlament/Volkstheater;14;60200246
-2;Praterstern;0;60200363
-2;Praterstern;1;60200569
-2;Praterstern;2;60200500
-2;Praterstern;3;60201385
-2;Praterstern;4;60200578
-2;Praterstern;5;60201079
-2;Praterstern;6;60200051
-2;Praterstern;7;60200494
-2;Praterstern;8;60201130
-2;Praterstern;9;60200899
-2;Praterstern;10;60201040
-2;Schwedenplatz;0;60200363
-2;Schwedenplatz;1;60200569
-2;Schwedenplatz;2;60200500
-2;Schwedenplatz;3;60201385
-2;Schwedenplatz;4;60200578
-2;Schwedenplatz;5;60201079
-2;Schwedenplatz;6;60200051
-2;Schwedenplatz;7;60200494
-2;Schwedenplatz;8;60201891
-2;Schwedenplatz;9;60200659
-2;Schwedenplatz;10;60200838
-2;Schwedenplatz;11;60201198
 2;Wexstraße;0;60200363
 2;Wexstraße;1;60200569
 2;Wexstraße;2;60201667
@@ -1673,35 +1052,6 @@ line;headsign;seq;diva
 24A;Neueßling;12;60200009
 24A;Neueßling;13;60201378
 24A;Neueßling;14;60200924
-25;Aspern Nord;0;60201631
-25;Aspern Nord;1;60201630
-25;Aspern Nord;2;60200778
-25;Aspern Nord;3;60201278
-25;Aspern Nord;4;60200473
-25;Aspern Nord;5;60200749
-25;Aspern Nord;6;60200701
-25;Aspern Nord;7;60200288
-25;Aspern Nord;8;60201031
-25;Aspern Nord;9;60200236
-25;Aspern Nord;10;60200081
-25;Aspern Nord;11;60200631
-25;Aspern Nord;12;60200238
-25;Aspern Nord;13;60200627
-25;Aspern Nord;14;60201735
-25;Aspern Nord;15;60200607
-25;Aspern Nord;16;60201141
-25;Aspern Nord;17;60200633
-25;Aspern Nord;18;60200716
-25;Aspern Nord;19;60200938
-25;Aspern Nord;20;60201786
-25;Aspern Nord;21;60201595
-25;Aspern Nord;22;60200966
-25;Aspern Nord;23;60200965
-25;Aspern Nord;24;60201048
-25;Aspern Nord;25;60201922
-25;Aspern Nord;26;60200596
-25;Aspern Nord;27;60201963
-25;Aspern Nord;28;60200910
 25;Aspern, Oberdorfstraße;0;60200334
 25;Aspern, Oberdorfstraße;1;60200551
 25;Aspern, Oberdorfstraße;2;60200369
@@ -1811,37 +1161,20 @@ line;headsign;seq;diva
 25B;Gerasdorf Postamt;2;60201689
 25B;Gerasdorf Postamt;3;60200133
 25B;Gerasdorf Postamt;4;60201307
-25B;Gerasdorf Postamt;5;60201159
-25B;Stallarngasse;0;60201359
-25B;Stallarngasse;1;60201688
-25B;Stallarngasse;2;60201689
-25B;Stallarngasse;3;60200133
-25B;Stallarngasse;4;60201307
-25B;Süßenbrunner Platz;0;60201159
+25B;Gerasdorf Postamt;5;60201357
+25B;Gerasdorf Postamt;6;60201159
+25B;Süßenbrunn;0;60201359
+25B;Süßenbrunn;1;60201688
+25B;Süßenbrunn;2;60201689
+25B;Süßenbrunn;3;60200133
+25B;Süßenbrunn;4;60201307
+25B;Süßenbrunn;5;60201357
+25B;Süßenbrunner Platz;0;60201357
 25B;Süßenbrunner Platz;1;60201307
 25B;Süßenbrunner Platz;2;60200133
 25B;Süßenbrunner Platz;3;60201688
 25B;Süßenbrunner Platz;4;60201689
 25B;Süßenbrunner Platz;5;60201359
-26;Aspern, Oberdorfstraße;0;60200334
-26;Aspern, Oberdorfstraße;1;60200551
-26;Aspern, Oberdorfstraße;2;60200369
-26;Aspern, Oberdorfstraße;3;60200607
-26;Aspern, Oberdorfstraße;4;60201735
-26;Aspern, Oberdorfstraße;5;60200627
-26;Aspern, Oberdorfstraße;6;60200238
-26;Aspern, Oberdorfstraße;7;60200631
-26;Aspern, Oberdorfstraße;8;60200081
-26;Aspern, Oberdorfstraße;9;60200236
-26;Aspern, Oberdorfstraße;10;60201031
-26;Aspern, Oberdorfstraße;11;60200288
-26;Aspern, Oberdorfstraße;12;60200701
-26;Aspern, Oberdorfstraße;13;60200749
-26;Aspern, Oberdorfstraße;14;60200473
-26;Aspern, Oberdorfstraße;15;60201278
-26;Aspern, Oberdorfstraße;16;60200778
-26;Aspern, Oberdorfstraße;17;60201630
-26;Aspern, Oberdorfstraße;18;60201631
 26;Floridsdorf;0;60200487
 26;Floridsdorf;1;60200039
 26;Floridsdorf;2;60200038
@@ -1858,8 +1191,23 @@ line;headsign;seq;diva
 26;Floridsdorf;13;60200369
 26;Floridsdorf;14;60200551
 26;Floridsdorf;15;60200334
-26;Floridsdorfer Markt;0;60200334
-26;Floridsdorfer Markt;1;60201186
+26;Floridsdorfer Markt;0;60200487
+26;Floridsdorfer Markt;1;60200039
+26;Floridsdorfer Markt;2;60200038
+26;Floridsdorfer Markt;3;60201048
+26;Floridsdorfer Markt;4;60200965
+26;Floridsdorfer Markt;5;60200966
+26;Floridsdorfer Markt;6;60201595
+26;Floridsdorfer Markt;7;60201786
+26;Floridsdorfer Markt;8;60200938
+26;Floridsdorfer Markt;9;60200716
+26;Floridsdorfer Markt;10;60200633
+26;Floridsdorfer Markt;11;60201141
+26;Floridsdorfer Markt;12;60200607
+26;Floridsdorfer Markt;13;60200369
+26;Floridsdorfer Markt;14;60200551
+26;Floridsdorfer Markt;15;60200334
+26;Floridsdorfer Markt;16;60201186
 26;Hausfeldstraße;0;60200260
 26;Hausfeldstraße;1;60201135
 26;Hausfeldstraße;2;60200102
@@ -1899,13 +1247,6 @@ line;headsign;seq;diva
 26;Kagran;12;60200607
 26;Kagran;13;60201735
 26;Kagran;14;60200627
-26;Nordbrücke;0;60200260
-26;Nordbrücke;1;60201135
-26;Nordbrücke;2;60200102
-26;Nordbrücke;3;60201495
-26;Nordbrücke;4;60200548
-26;Nordbrücke;5;60200699
-26;Nordbrücke;6;60200943
 26;Strebersdorf, Meriangasse;0;60200487
 26;Strebersdorf, Meriangasse;1;60200039
 26;Strebersdorf, Meriangasse;2;60200038
@@ -1975,14 +1316,6 @@ line;headsign;seq;diva
 26A;Kagran;20;60200134
 26A;Kagran;21;60200238
 26A;Kagran;22;60200627
-26E;Floridsdorf;0;60200607
-26E;Floridsdorf;1;60200369
-26E;Floridsdorf;2;60200551
-26E;Floridsdorf;3;60200334
-26E;Josef-Baumann-Gasse;0;60200334
-26E;Josef-Baumann-Gasse;1;60200551
-26E;Josef-Baumann-Gasse;2;60200369
-26E;Josef-Baumann-Gasse;3;60200607
 27;Aspern Nord;0;60200260
 27;Aspern Nord;1;60201135
 27;Aspern Nord;2;60200102
@@ -2007,36 +1340,23 @@ line;headsign;seq;diva
 27;Aspern Nord;21;60201922
 27;Aspern Nord;22;60200596
 27;Aspern Nord;23;60201963
-27;Aspern Nord;24;60201964
-27;Aspern Nord;25;60200910
-27;Floridsdorf;0;60200260
-27;Floridsdorf;1;60201135
-27;Floridsdorf;2;60200102
-27;Floridsdorf;3;60201495
-27;Floridsdorf;4;60200548
-27;Floridsdorf;5;60200699
-27;Floridsdorf;6;60200943
-27;Floridsdorf;7;60200050
-27;Floridsdorf;8;60200334
-27;Floridsdorfer Markt;0;60200334
-27;Floridsdorfer Markt;1;60201186
+27;Aspern Nord;24;60200910
 27;Kagran;0;60200910
-27;Kagran;1;60201964
-27;Kagran;2;60201963
-27;Kagran;3;60200596
-27;Kagran;4;60201922
-27;Kagran;5;60201048
-27;Kagran;6;60200965
-27;Kagran;7;60200966
-27;Kagran;8;60201595
-27;Kagran;9;60201786
-27;Kagran;10;60200938
-27;Kagran;11;60200716
-27;Kagran;12;60200633
-27;Kagran;13;60201141
-27;Kagran;14;60200607
-27;Kagran;15;60201735
-27;Kagran;16;60200627
+27;Kagran;1;60201963
+27;Kagran;2;60200596
+27;Kagran;3;60201922
+27;Kagran;4;60201048
+27;Kagran;5;60200965
+27;Kagran;6;60200966
+27;Kagran;7;60201595
+27;Kagran;8;60201786
+27;Kagran;9;60200938
+27;Kagran;10;60200716
+27;Kagran;11;60200633
+27;Kagran;12;60201141
+27;Kagran;13;60200607
+27;Kagran;14;60201735
+27;Kagran;15;60200627
 27;Nordbrücke;0;60200260
 27;Nordbrücke;1;60201135
 27;Nordbrücke;2;60200102
@@ -2045,31 +1365,30 @@ line;headsign;seq;diva
 27;Nordbrücke;5;60200699
 27;Nordbrücke;6;60200943
 27;Strebersdorf, Meriangasse;0;60200910
-27;Strebersdorf, Meriangasse;1;60201964
-27;Strebersdorf, Meriangasse;2;60201963
-27;Strebersdorf, Meriangasse;3;60200596
-27;Strebersdorf, Meriangasse;4;60201922
-27;Strebersdorf, Meriangasse;5;60201048
-27;Strebersdorf, Meriangasse;6;60200965
-27;Strebersdorf, Meriangasse;7;60200966
-27;Strebersdorf, Meriangasse;8;60201595
-27;Strebersdorf, Meriangasse;9;60201786
-27;Strebersdorf, Meriangasse;10;60200938
-27;Strebersdorf, Meriangasse;11;60200716
-27;Strebersdorf, Meriangasse;12;60200633
-27;Strebersdorf, Meriangasse;13;60201141
-27;Strebersdorf, Meriangasse;14;60200607
-27;Strebersdorf, Meriangasse;15;60200369
-27;Strebersdorf, Meriangasse;16;60200551
-27;Strebersdorf, Meriangasse;17;60200334
-27;Strebersdorf, Meriangasse;18;60200050
-27;Strebersdorf, Meriangasse;19;60200943
-27;Strebersdorf, Meriangasse;20;60200699
-27;Strebersdorf, Meriangasse;21;60200548
-27;Strebersdorf, Meriangasse;22;60201495
-27;Strebersdorf, Meriangasse;23;60200102
-27;Strebersdorf, Meriangasse;24;60201135
-27;Strebersdorf, Meriangasse;25;60200260
+27;Strebersdorf, Meriangasse;1;60201963
+27;Strebersdorf, Meriangasse;2;60200596
+27;Strebersdorf, Meriangasse;3;60201922
+27;Strebersdorf, Meriangasse;4;60201048
+27;Strebersdorf, Meriangasse;5;60200965
+27;Strebersdorf, Meriangasse;6;60200966
+27;Strebersdorf, Meriangasse;7;60201595
+27;Strebersdorf, Meriangasse;8;60201786
+27;Strebersdorf, Meriangasse;9;60200938
+27;Strebersdorf, Meriangasse;10;60200716
+27;Strebersdorf, Meriangasse;11;60200633
+27;Strebersdorf, Meriangasse;12;60201141
+27;Strebersdorf, Meriangasse;13;60200607
+27;Strebersdorf, Meriangasse;14;60200369
+27;Strebersdorf, Meriangasse;15;60200551
+27;Strebersdorf, Meriangasse;16;60200334
+27;Strebersdorf, Meriangasse;17;60200050
+27;Strebersdorf, Meriangasse;18;60200943
+27;Strebersdorf, Meriangasse;19;60200699
+27;Strebersdorf, Meriangasse;20;60200548
+27;Strebersdorf, Meriangasse;21;60201495
+27;Strebersdorf, Meriangasse;22;60200102
+27;Strebersdorf, Meriangasse;23;60201135
+27;Strebersdorf, Meriangasse;24;60200260
 27A;Hermann-Gebauer-Straße;0;60200627
 27A;Hermann-Gebauer-Straße;1;60200984
 27A;Hermann-Gebauer-Straße;2;60201141
@@ -2137,30 +1456,17 @@ line;headsign;seq;diva
 27B;Satzingerweg;1;60200951
 27B;Satzingerweg;2;60201942
 27B;Satzingerweg;3;60201943
-28A;Breitenlee Schule;0;60200271
-28A;Breitenlee Schule;1;60200771
-28A;Breitenlee Schule;2;60201151
-28A;Breitenlee Schule;3;60200617
-28A;Breitenlee Schule;4;60201858
-28A;Breitenlee Schule;5;60201122
-28A;Breitenlee Schule;6;60201675
-28A;Breitenlee Schule;7;60201408
-28A;Breitenlee Schule;8;60200533
-28A;Breitenlee Schule;9;60200561
-28A;Breitenlee Schule;10;60201774
-28A;Breitenlee Schule;11;60201752
-28A;Eipeldauer Straße;0;60201752
-28A;Eipeldauer Straße;1;60200165
-28A;Eipeldauer Straße;2;60200588
-28A;Eipeldauer Straße;3;60200561
-28A;Eipeldauer Straße;4;60200533
-28A;Eipeldauer Straße;5;60201408
-28A;Eipeldauer Straße;6;60201675
-28A;Eipeldauer Straße;7;60201122
-28A;Eipeldauer Straße;8;60201858
-28A;Eipeldauer Straße;9;60200617
-28A;Eipeldauer Straße;10;60201151
-28A;Eipeldauer Straße;11;60200271
+28A;Breitenlee Schule;0;60200771
+28A;Breitenlee Schule;1;60201151
+28A;Breitenlee Schule;2;60200617
+28A;Breitenlee Schule;3;60201858
+28A;Breitenlee Schule;4;60201122
+28A;Breitenlee Schule;5;60201675
+28A;Breitenlee Schule;6;60201408
+28A;Breitenlee Schule;7;60200533
+28A;Breitenlee Schule;8;60200561
+28A;Breitenlee Schule;9;60201774
+28A;Breitenlee Schule;10;60201752
 28A;Leopoldauer Platz;0;60201752
 28A;Leopoldauer Platz;1;60200165
 28A;Leopoldauer Platz;2;60200588
@@ -2248,26 +1554,6 @@ line;headsign;seq;diva
 2A;Obere Augartenstraße;3;60201365
 2A;Obere Augartenstraße;4;60200824
 2A;Obere Augartenstraße;5;60200961
-2A;Schwarzenbergplatz;0;60201198
-2A;Schwarzenbergplatz;1;60201145
-2A;Schwarzenbergplatz;2;60201129
-2A;Schwarzenbergplatz;3;60201033
-2A;Schwarzenbergplatz;4;60201090
-2A;Schwarzenbergplatz;5;60200506
-2A;Schwarzenbergplatz;6;60200873
-2A;Schwarzenbergplatz;7;60200020
-2A;Schwarzenbergplatz;8;60200734
-2A;Schwarzenbergplatz;9;60201193
-2A;Schwedenplatz;0;60201193
-2A;Schwedenplatz;1;60200975
-2A;Schwedenplatz;2;60200020
-2A;Schwedenplatz;3;60201022
-2A;Schwedenplatz;4;60200457
-2A;Schwedenplatz;5;60200415
-2A;Schwedenplatz;6;60200157
-2A;Schwedenplatz;7;60201320
-2A;Schwedenplatz;8;60201119
-2A;Schwedenplatz;9;60201198
 2A;Stephansplatz;0;60200961
 2A;Stephansplatz;1;60201431
 2A;Stephansplatz;2;60200824
@@ -2368,27 +1654,8 @@ line;headsign;seq;diva
 31;Floridsdorf;9;60201554
 31;Floridsdorf;10;60201186
 31;Floridsdorf;11;60200334
-31;Floridsdorfer Markt;0;60201308
-31;Floridsdorfer Markt;1;60201419
-31;Floridsdorfer Markt;2;60200132
-31;Floridsdorfer Markt;3;60200471
-31;Floridsdorfer Markt;4;60200388
-31;Floridsdorfer Markt;5;60200203
-31;Floridsdorfer Markt;6;60200431
-31;Floridsdorfer Markt;7;60201229
-31;Floridsdorfer Markt;8;60200176
-31;Floridsdorfer Markt;9;60201554
-31;Floridsdorfer Markt;10;60201186
-31;Friedrich-Engels-Platz;0;60201182
-31;Friedrich-Engels-Platz;1;60200962
-31;Friedrich-Engels-Platz;2;60200961
-31;Friedrich-Engels-Platz;3;60200380
-31;Friedrich-Engels-Platz;4;60201444
-31;Friedrich-Engels-Platz;5;60200389
-31;Friedrich-Engels-Platz;6;60201470
-31;Friedrich-Engels-Platz;7;60201667
-31;Friedrich-Engels-Platz;8;60200569
-31;Friedrich-Engels-Platz;9;60200363
+31;Floridsdorfer Markt;0;60200334
+31;Floridsdorfer Markt;1;60201186
 31;Schottenring;0;60201308
 31;Schottenring;1;60201419
 31;Schottenring;2;60200132
@@ -2439,47 +1706,6 @@ line;headsign;seq;diva
 31;Stammersdorf;22;60200132
 31;Stammersdorf;23;60201419
 31;Stammersdorf;24;60201308
-31;Wallensteinplatz;0;60201308
-31;Wallensteinplatz;1;60201419
-31;Wallensteinplatz;2;60200132
-31;Wallensteinplatz;3;60200471
-31;Wallensteinplatz;4;60200388
-31;Wallensteinplatz;5;60200203
-31;Wallensteinplatz;6;60200431
-31;Wallensteinplatz;7;60201229
-31;Wallensteinplatz;8;60200176
-31;Wallensteinplatz;9;60201554
-31;Wallensteinplatz;10;60201186
-31;Wallensteinplatz;11;60200334
-31;Wallensteinplatz;12;60200848
-31;Wallensteinplatz;13;60200554
-31;Wallensteinplatz;14;60200235
-31;Wallensteinplatz;15;60200363
-31;Wallensteinplatz;16;60200569
-31;Wallensteinplatz;17;60201667
-31;Wallensteinplatz;18;60201470
-31;Wallensteinplatz;19;60200389
-31;Wallensteinplatz;20;60201444
-31;Wallensteinplatz;21;60201443
-31;Wexstraße;0;60201308
-31;Wexstraße;1;60201419
-31;Wexstraße;2;60200132
-31;Wexstraße;3;60200471
-31;Wexstraße;4;60200388
-31;Wexstraße;5;60200203
-31;Wexstraße;6;60200431
-31;Wexstraße;7;60201229
-31;Wexstraße;8;60200176
-31;Wexstraße;9;60201554
-31;Wexstraße;10;60201186
-31;Wexstraße;11;60200334
-31;Wexstraße;12;60200848
-31;Wexstraße;13;60200554
-31;Wexstraße;14;60200235
-31;Wexstraße;15;60200363
-31;Wexstraße;16;60200569
-31;Wexstraße;17;60201667
-31;Wexstraße;18;60201470
 31A;Großjedlersdorf, Jochbergengasse;0;60200633
 31A;Großjedlersdorf, Jochbergengasse;1;60200632
 31A;Großjedlersdorf, Jochbergengasse;2;60201862
@@ -2496,17 +1722,6 @@ line;headsign;seq;diva
 31A;Großjedlersdorf, Jochbergengasse;13;60200431
 31A;Großjedlersdorf, Jochbergengasse;14;60200483
 31A;Großjedlersdorf, Jochbergengasse;15;60200598
-31A;Heinrich-von-Buol-Gasse;0;60200598
-31A;Heinrich-von-Buol-Gasse;1;60201660
-31A;Heinrich-von-Buol-Gasse;2;60200483
-31A;Heinrich-von-Buol-Gasse;3;60200431
-31A;Heinrich-von-Buol-Gasse;4;60200130
-31A;Heinrich-von-Buol-Gasse;5;60201268
-31A;Heinrich-von-Buol-Gasse;6;60201133
-31A;Heinrich-von-Buol-Gasse;7;60201248
-31A;Heinrich-von-Buol-Gasse;8;60201851
-31A;Heinrich-von-Buol-Gasse;9;60200325
-31A;Heinrich-von-Buol-Gasse;10;60200495
 31A;Kagraner Platz;0;60200598
 31A;Kagraner Platz;1;60201660
 31A;Kagraner Platz;2;60200483
@@ -2525,17 +1740,6 @@ line;headsign;seq;diva
 31A;Kagraner Platz;15;60201862
 31A;Kagraner Platz;16;60200632
 31A;Kagraner Platz;17;60200633
-32A;Großjedlersdorf;0;60201333
-32A;Großjedlersdorf;1;60201135
-32A;Großjedlersdorf;2;60200260
-32A;Großjedlersdorf;3;60201335
-32A;Großjedlersdorf;4;60201777
-32A;Großjedlersdorf;5;60201314
-32A;Großjedlersdorf;6;60201541
-32A;Großjedlersdorf;7;60200598
-32A;Großjedlersdorf;8;60201660
-32A;Großjedlersdorf;9;60200483
-32A;Großjedlersdorf;10;60200431
 32A;Leopoldau;0;60201333
 32A;Leopoldau;1;60201135
 32A;Leopoldau;2;60200260
@@ -2562,28 +1766,6 @@ line;headsign;seq;diva
 32A;Leopoldau;23;60200002
 32A;Leopoldau;24;60200758
 32A;Leopoldau;25;60200769
-32A;Steinamangergasse;0;60200769
-32A;Steinamangergasse;1;60200587
-32A;Steinamangergasse;2;60200757
-32A;Steinamangergasse;3;60200758
-32A;Steinamangergasse;4;60201873
-32A;Steinamangergasse;5;60200002
-32A;Steinamangergasse;6;60200574
-32A;Steinamangergasse;7;60200218
-32A;Steinamangergasse;8;60200249
-32A;Steinamangergasse;9;60201540
-32A;Steinamangergasse;10;60200024
-32A;Steinamangergasse;11;60200546
-32A;Steinamangergasse;12;60201076
-32A;Steinamangergasse;13;60201103
-32A;Steinamangergasse;14;60200388
-32A;Steinamangergasse;15;60201621
-32A;Steinamangergasse;16;60200128
-32A;Steinamangergasse;17;60200483
-32A;Steinamangergasse;18;60201660
-32A;Steinamangergasse;19;60200598
-32A;Steinamangergasse;20;60201541
-32A;Steinamangergasse;21;60201314
 32A;Strebersdorf;0;60200769
 32A;Strebersdorf;1;60200587
 32A;Strebersdorf;2;60200757
@@ -2674,24 +1856,6 @@ line;headsign;seq;diva
 34A;Strebersdorf;16;60201429
 34A;Strebersdorf;17;60201567
 34A;Strebersdorf;18;60201333
-35A;Nußdorfer Straße;0;60201142
-35A;Nußdorfer Straße;1;60200206
-35A;Nußdorfer Straße;2;60200931
-35A;Nußdorfer Straße;3;60200010
-35A;Nußdorfer Straße;4;60200687
-35A;Nußdorfer Straße;5;60201336
-35A;Nußdorfer Straße;6;60200648
-35A;Nußdorfer Straße;7;60200404
-35A;Nußdorfer Straße;8;60200443
-35A;Nußdorfer Straße;9;60200714
-35A;Nußdorfer Straße;10;60201108
-35A;Nußdorfer Straße;11;60200336
-35A;Nußdorfer Straße;12;60200723
-35A;Nußdorfer Straße;13;60200972
-35A;Nußdorfer Straße;14;60200376
-35A;Nußdorfer Straße;15;60200474
-35A;Nußdorfer Straße;16;60200405
-35A;Nußdorfer Straße;17;60200950
 35A;Salmannsdorf;0;60201062
 35A;Salmannsdorf;1;60200950
 35A;Salmannsdorf;2;60201462
@@ -2797,33 +1961,6 @@ line;headsign;seq;diva
 36B;Leopoldau;16;60201884
 36B;Leopoldau;17;60201885
 36B;Leopoldau;18;60200769
-36B;Petritschgasse;0;60200769
-36B;Petritschgasse;1;60201885
-36B;Petritschgasse;2;60201884
-36B;Petritschgasse;3;60201886
-36B;Petritschgasse;4;60201887
-37;Gersthof, Herbeckstraße;0;60200540
-37;Gersthof, Herbeckstraße;1;60201008
-37;Gersthof, Herbeckstraße;2;60200109
-37;Gersthof, Herbeckstraße;3;60201030
-37;Gersthof, Herbeckstraße;4;60200135
-37;Gersthof, Herbeckstraße;5;60200438
-37;Gersthof, Herbeckstraße;6;60200405
-37;Gersthof, Herbeckstraße;7;60200950
-37;Gersthof, Herbeckstraße;8;60201570
-37;Gersthof, Herbeckstraße;9;60201510
-37;Gersthof, Herbeckstraße;10;60200874
-37;Gersthof, Herbeckstraße;11;60201920
-37;Gersthof, Herbeckstraße;12;60201921
-37;Gersthof, Herbeckstraße;13;60201426
-37;Gersthof, Herbeckstraße;14;60201272
-37;Gersthof, Herbeckstraße;15;60201526
-37;Gersthof, Herbeckstraße;16;60200393
-37;Gersthof, Herbeckstraße;17;60201210
-37;Gersthof, Herbeckstraße;18;60200026
-37;Gersthof, Herbeckstraße;19;60200502
-37;Gersthof, Herbeckstraße;20;60200467
-37;Gersthof, Herbeckstraße;21;60200502
 37;Hohe Warte;0;60201184
 37;Hohe Warte;1;60201197
 37;Hohe Warte;2;60201288
@@ -2928,26 +2065,6 @@ line;headsign;seq;diva
 38;Marsanogasse;7;60200474
 38;Marsanogasse;8;60200950
 38;Marsanogasse;9;60201570
-38;Pötzleinsdorf;0;60200426
-38;Pötzleinsdorf;1;60200061
-38;Pötzleinsdorf;2;60200992
-38;Pötzleinsdorf;3;60201252
-38;Pötzleinsdorf;4;60200959
-38;Pötzleinsdorf;5;60201253
-38;Pötzleinsdorf;6;60200376
-38;Pötzleinsdorf;7;60200474
-38;Pötzleinsdorf;8;60200950
-38;Pötzleinsdorf;9;60201570
-38;Pötzleinsdorf;10;60201510
-38;Pötzleinsdorf;11;60200732
-38;Pötzleinsdorf;12;60200843
-38;Pötzleinsdorf;13;60200101
-38;Pötzleinsdorf;14;60201461
-38;Pötzleinsdorf;15;60200393
-38;Pötzleinsdorf;16;60201397
-38;Pötzleinsdorf;17;60200287
-38;Pötzleinsdorf;18;60201202
-38;Pötzleinsdorf;19;60201056
 38;Schottentor;0;60200426
 38;Schottentor;1;60200061
 38;Schottentor;2;60200992
@@ -2963,20 +2080,6 @@ line;headsign;seq;diva
 38;Schottentor;12;60201226
 38;Schottentor;13;60201197
 38;Schottentor;14;60201184
-38A;Cobenzl Parkplatz;0;60200491
-38A;Cobenzl Parkplatz;1;60201702
-38A;Cobenzl Parkplatz;2;60200717
-38A;Cobenzl Parkplatz;3;60200428
-38A;Cobenzl Parkplatz;4;60200309
-38A;Cobenzl Parkplatz;5;60200080
-38A;Cobenzl Parkplatz;6;60200925
-38A;Cobenzl Parkplatz;7;60200168
-38A;Cobenzl Parkplatz;8;60200426
-38A;Cobenzl Parkplatz;9;60200963
-38A;Cobenzl Parkplatz;10;60200312
-38A;Cobenzl Parkplatz;11;60200210
-38A;Cobenzl Parkplatz;12;60201436
-38A;Cobenzl Parkplatz;13;60200209
 38A;Heiligenstadt;0;60200634
 38A;Heiligenstadt;1;60201343
 38A;Heiligenstadt;2;60200713
@@ -3115,7 +2218,7 @@ line;headsign;seq;diva
 3A;Oper/Karlsplatz;7;60201102
 3A;Oper/Karlsplatz;8;60201193
 3A;Oper/Karlsplatz;9;60200975
-3A;Schottenring;0;60200245
+3A;Schottenring;0;60200975
 3A;Schottenring;1;60201102
 3A;Schottenring;2;60201320
 3A;Schottenring;3;60200544
@@ -3123,18 +2226,6 @@ line;headsign;seq;diva
 3A;Schottenring;5;60201090
 3A;Schottenring;6;60200195
 3A;Schottenring;7;60201182
-3A;Stubentor;0;60201182
-3A;Stubentor;1;60201129
-3A;Stubentor;2;60200213
-3A;Stubentor;3;60201144
-3A;Stubentor;4;60200544
-3A;Stubentor;5;60200157
-3A;Stubentor;6;60201320
-3A;Stubentor;7;60201102
-3A;Stubentor;8;60200245
-40;Gersthof;0;60200502
-40;Gersthof;1;60200026
-40;Gersthof;2;60200393
 40;Gersthof, Herbeckstraße;0;60201184
 40;Gersthof, Herbeckstraße;1;60201197
 40;Gersthof, Herbeckstraße;2;60201288
@@ -3202,22 +2293,6 @@ line;headsign;seq;diva
 40A;Schottentor;14;60201654
 40A;Schottentor;15;60200195
 40A;Schottentor;16;60201184
-40A;Währinger Straße-Volksoper;0;60200304
-40A;Währinger Straße-Volksoper;1;60200253
-40A;Währinger Straße-Volksoper;2;60200557
-40A;Währinger Straße-Volksoper;3;60200251
-40A;Währinger Straße-Volksoper;4;60200803
-40A;Währinger Straße-Volksoper;5;60200420
-40A;Währinger Straße-Volksoper;6;60200215
-40A;Währinger Straße-Volksoper;7;60201509
-40A;Währinger Straße-Volksoper;8;60200448
-40A;Währinger Straße-Volksoper;9;60201323
-40A;Währinger Straße-Volksoper;10;60201510
-41;Gersthof;0;60201056
-41;Gersthof;1;60201202
-41;Gersthof;2;60200287
-41;Gersthof;3;60201397
-41;Gersthof;4;60200393
 41;Pötzleinsdorf;0;60201184
 41;Pötzleinsdorf;1;60201197
 41;Pötzleinsdorf;2;60201288
@@ -3268,18 +2343,6 @@ line;headsign;seq;diva
 41A;Pötzleinsdorf;3;60201057
 41A;Pötzleinsdorf;4;60200673
 41A;Pötzleinsdorf;5;60201056
-41E;Gersthof;0;60201510
-41E;Gersthof;1;60200732
-41E;Gersthof;2;60200843
-41E;Gersthof;3;60200101
-41E;Gersthof;4;60201461
-41E;Gersthof;5;60200393
-41E;Währinger Straße-Volksoper;0;60200393
-41E;Währinger Straße-Volksoper;1;60201461
-41E;Währinger Straße-Volksoper;2;60200101
-41E;Währinger Straße-Volksoper;3;60200843
-41E;Währinger Straße-Volksoper;4;60200732
-41E;Währinger Straße-Volksoper;5;60201510
 42;Antonigasse;0;60201184
 42;Antonigasse;1;60201197
 42;Antonigasse;2;60201288
@@ -3324,20 +2387,6 @@ line;headsign;seq;diva
 42A;Hernals;12;60201099
 42A;Hernals;13;60200508
 42A;Hernals;14;60200505
-42A;Schafberg/Werfelstraße;0;60200505
-42A;Schafberg/Werfelstraße;1;60201682
-42A;Schafberg/Werfelstraße;2;60201099
-42A;Schafberg/Werfelstraße;3;60200217
-42A;Schafberg/Werfelstraße;4;60200393
-42A;Schafberg/Werfelstraße;5;60201526
-42A;Schafberg/Werfelstraße;6;60200217
-42A;Schafberg/Werfelstraße;7;60200976
-42A;Schafberg/Werfelstraße;8;60200718
-42A;Schafberg/Werfelstraße;9;60200395
-42A;Schafberg/Werfelstraße;10;60201208
-42A;Schafberg/Werfelstraße;11;60200711
-42A;Schafberg/Werfelstraße;12;60201396
-42A;Schafberg/Werfelstraße;13;60201467
 42A;Schafberghöhe;0;60200505
 42A;Schafberghöhe;1;60201682
 42A;Schafberghöhe;2;60201099
@@ -3354,33 +2403,11 @@ line;headsign;seq;diva
 42A;Schafberghöhe;13;60201467
 42A;Schafberghöhe;14;60201155
 42A;Schafberghöhe;15;60201156
-43;Dornbach;0;60201184
-43;Dornbach;1;60200742
-43;Dornbach;2;60200747
-43;Dornbach;3;60201267
-43;Dornbach;4;60200178
-43;Dornbach;5;60200027
-43;Dornbach;6;60200988
-43;Dornbach;7;60200276
-43;Dornbach;8;60201115
-43;Dornbach;9;60200508
-43;Dornbach;10;60200505
-43;Dornbach;11;60200450
 43;Hernals;0;60200935
 43;Hernals;1;60200525
 43;Hernals;2;60200241
 43;Hernals;3;60200450
 43;Hernals;4;60200505
-43;Hernals, Wattgasse;0;60201184
-43;Hernals, Wattgasse;1;60200742
-43;Hernals, Wattgasse;2;60200747
-43;Hernals, Wattgasse;3;60201267
-43;Hernals, Wattgasse;4;60200178
-43;Hernals, Wattgasse;5;60200027
-43;Hernals, Wattgasse;6;60200988
-43;Hernals, Wattgasse;7;60200276
-43;Hernals, Wattgasse;8;60201115
-43;Hernals, Wattgasse;9;60200508
 43;Neuwaldegg;0;60201184
 43;Neuwaldegg;1;60200742
 43;Neuwaldegg;2;60200747
@@ -3411,38 +2438,6 @@ line;headsign;seq;diva
 43;Schottentor;12;60200747
 43;Schottentor;13;60200742
 43;Schottentor;14;60201184
-43;Zimmermannplatz;0;60200935
-43;Zimmermannplatz;1;60200525
-43;Zimmermannplatz;2;60200241
-43;Zimmermannplatz;3;60200450
-43;Zimmermannplatz;4;60200505
-43;Zimmermannplatz;5;60200508
-43;Zimmermannplatz;6;60201115
-43;Zimmermannplatz;7;60200276
-43;Zimmermannplatz;8;60200988
-43;Zimmermannplatz;9;60200027
-43;Zimmermannplatz;10;60202912
-43A;Cobenzl Parkplatz;0;60200935
-43A;Cobenzl Parkplatz;1;60201806
-43A;Cobenzl Parkplatz;2;60200392
-43A;Cobenzl Parkplatz;3;60200936
-43A;Cobenzl Parkplatz;4;60200085
-43A;Cobenzl Parkplatz;5;60200672
-43A;Cobenzl Parkplatz;6;60201246
-43A;Cobenzl Parkplatz;7;60200521
-43A;Cobenzl Parkplatz;8;60200488
-43A;Cobenzl Parkplatz;9;60201800
-43A;Cobenzl Parkplatz;10;60200209
-43A;Dornbach;0;60200935
-43A;Dornbach;1;60200525
-43A;Dornbach;2;60200241
-43A;Dornbach;3;60200450
-43A;Hernals, Wattgasse;0;60200935
-43A;Hernals, Wattgasse;1;60200525
-43A;Hernals, Wattgasse;2;60200241
-43A;Hernals, Wattgasse;3;60200450
-43A;Hernals, Wattgasse;4;60200505
-43A;Hernals, Wattgasse;5;60200508
 43A;Neuwaldegg;0;60200521
 43A;Neuwaldegg;1;60201246
 43A;Neuwaldegg;2;60200672
@@ -3459,34 +2454,6 @@ line;headsign;seq;diva
 43A;Obere Waldandacht;5;60200672
 43A;Obere Waldandacht;6;60201246
 43A;Obere Waldandacht;7;60200521
-43B;Hütteldorf;0;60200010
-43B;Hütteldorf;1;60200931
-43B;Hütteldorf;2;60200206
-43B;Hütteldorf;3;60200672
-43B;Hütteldorf;4;60200085
-43B;Hütteldorf;5;60200842
-43B;Hütteldorf;6;60201822
-43B;Hütteldorf;7;60201821
-43B;Hütteldorf;8;60201400
-43B;Hütteldorf;9;60200189
-43B;Hütteldorf;10;60200200
-43B;Hütteldorf;11;60200355
-43B;Hütteldorf;12;60200123
-43B;Hütteldorf;13;60200560
-43B;Neustift, Agnesgasse;0;60200560
-43B;Neustift, Agnesgasse;1;60200123
-43B;Neustift, Agnesgasse;2;60200355
-43B;Neustift, Agnesgasse;3;60200200
-43B;Neustift, Agnesgasse;4;60200189
-43B;Neustift, Agnesgasse;5;60201400
-43B;Neustift, Agnesgasse;6;60201821
-43B;Neustift, Agnesgasse;7;60201822
-43B;Neustift, Agnesgasse;8;60200842
-43B;Neustift, Agnesgasse;9;60200085
-43B;Neustift, Agnesgasse;10;60200672
-43B;Neustift, Agnesgasse;11;60200206
-43B;Neustift, Agnesgasse;12;60200931
-43B;Neustift, Agnesgasse;13;60200010
 44;Joachimsthalerplatz;0;60200840
 44;Joachimsthalerplatz;1;60201489
 44;Joachimsthalerplatz;2;60200597
@@ -3582,33 +2549,6 @@ line;headsign;seq;diva
 45A;Ottakring;3;60200840
 45A;Ottakring;4;60201303
 45A;Ottakring;5;60200981
-46;Hütteldorf, Bujattigasse;0;60200246
-46;Hütteldorf, Bujattigasse;1;60200777
-46;Hütteldorf, Bujattigasse;2;60201340
-46;Hütteldorf, Bujattigasse;3;60201181
-46;Hütteldorf, Bujattigasse;4;60201372
-46;Hütteldorf, Bujattigasse;5;60200172
-46;Hütteldorf, Bujattigasse;6;60200783
-46;Hütteldorf, Bujattigasse;7;60201374
-46;Hütteldorf, Bujattigasse;8;60201190
-46;Hütteldorf, Bujattigasse;9;60200981
-46;Hütteldorf, Bujattigasse;10;60200840
-46;Hütteldorf, Bujattigasse;11;60201489
-46;Hütteldorf, Bujattigasse;12;60200597
-46;Hütteldorf, Bujattigasse;13;60200445
-46;Hütteldorf, Bujattigasse;14;60201317
-46;Hütteldorf, Bujattigasse;15;60200754
-46;Hütteldorf, Bujattigasse;16;60201035
-46;Hütteldorf, Bujattigasse;17;60200166
-46;Hütteldorf, Bujattigasse;18;60200780
-46;Hütteldorf, Bujattigasse;19;60200472
-46;Hütteldorf, Bujattigasse;20;60201014
-46;Hütteldorf, Bujattigasse;21;60201438
-46;Hütteldorf, Bujattigasse;22;60200534
-46;Hütteldorf, Bujattigasse;23;60200358
-46;Hütteldorf, Bujattigasse;24;60201613
-46;Hütteldorf, Bujattigasse;25;60200107
-46;Hütteldorf, Bujattigasse;26;60200184
 46;Joachimsthalerplatz;0;60200246
 46;Joachimsthalerplatz;1;60200777
 46;Joachimsthalerplatz;2;60201340
@@ -3622,16 +2562,6 @@ line;headsign;seq;diva
 46;Joachimsthalerplatz;10;60200840
 46;Joachimsthalerplatz;11;60201489
 46;Joachimsthalerplatz;12;60200597
-46;Josefstädter Straße;0;60200597
-46;Josefstädter Straße;1;60201489
-46;Josefstädter Straße;2;60200840
-46;Josefstädter Straße;3;60200981
-46;Josefstädter Straße;4;60201190
-46;Josefstädter Straße;5;60201374
-46;Josefstädter Straße;6;60200783
-46;Josefstädter Straße;7;60200172
-46;Josefstädter Straße;8;60201372
-46;Josefstädter Straße;9;60200615
 46;Parlament/Volkstheater;0;60200597
 46;Parlament/Volkstheater;1;60201489
 46;Parlament/Volkstheater;2;60200840
@@ -3678,11 +2608,6 @@ line;headsign;seq;diva
 46B;Ottakring;7;60200840
 46B;Ottakring;8;60201303
 46B;Ottakring;9;60200981
-46B;Ottakringer Bad;0;60200981
-46B;Ottakringer Bad;1;60200840
-46B;Ottakringer Bad;2;60200372
-46B;Ottakringer Bad;3;60201318
-46B;Ottakringer Bad;4;60200983
 46B;Wilhelminenberg;0;60200981
 46B;Wilhelminenberg;1;60200840
 46B;Wilhelminenberg;2;60200372
@@ -3733,94 +2658,6 @@ line;headsign;seq;diva
 47B;Hütteldorf;4;60200107
 47B;Hütteldorf;5;60201789
 47B;Hütteldorf;6;60200560
-48A;Gutraterplatz;0;60201052
-48A;Gutraterplatz;1;60201049
-48A;Gutraterplatz;2;60201082
-48A;Gutraterplatz;3;60201188
-48A;Gutraterplatz;4;60201439
-48A;Gutraterplatz;5;60201691
-48A;Gutraterplatz;6;60200597
-48A;Gutraterplatz;7;60201489
-48A;Gutraterplatz;8;60200981
-48A;Gutraterplatz;9;60200445
-48A;Kellermanngasse;0;60201052
-48A;Kellermanngasse;1;60201049
-48A;Kellermanngasse;2;60201082
-48A;Kellermanngasse;3;60201188
-48A;Kellermanngasse;4;60201439
-48A;Kellermanngasse;5;60201691
-48A;Kellermanngasse;6;60200597
-48A;Kellermanngasse;7;60201489
-48A;Kellermanngasse;8;60200981
-48A;Kellermanngasse;9;60200445
-48A;Kellermanngasse;10;60201664
-48A;Kellermanngasse;11;60200179
-48A;Kellermanngasse;12;60200197
-48A;Kellermanngasse;13;60201428
-48A;Kellermanngasse;14;60200792
-48A;Kellermanngasse;15;60200188
-48A;Kellermanngasse;16;60200644
-48A;Kellermanngasse;17;60201531
-48A;Kellermanngasse;18;60200920
-48A;Kellermanngasse;19;60200664
-48A;Klinik Penzing;0;60200246
-48A;Klinik Penzing;1;60201430
-48A;Klinik Penzing;2;60200664
-48A;Klinik Penzing;3;60200921
-48A;Klinik Penzing;4;60201532
-48A;Klinik Penzing;5;60200645
-48A;Klinik Penzing;6;60200705
-48A;Klinik Penzing;7;60200680
-48A;Klinik Penzing;8;60200704
-48A;Klinik Penzing;9;60200179
-48A;Klinik Penzing;10;60201037
-48A;Klinik Penzing;11;60201013
-48A;Klinik Penzing;12;60200445
-48A;Klinik Penzing;13;60200981
-48A;Klinik Penzing;14;60201489
-48A;Klinik Penzing;15;60200597
-48A;Klinik Penzing;16;60201691
-48A;Klinik Penzing;17;60201439
-48A;Klinik Penzing;18;60201188
-48A;Klinik Penzing;19;60201082
-48A;Klinik Penzing;20;60201049
-48A;Klinik Penzing;21;60201052
-48A;Parlament/Volkstheater;0;60201052
-48A;Parlament/Volkstheater;1;60201049
-48A;Parlament/Volkstheater;2;60201082
-48A;Parlament/Volkstheater;3;60201188
-48A;Parlament/Volkstheater;4;60201439
-48A;Parlament/Volkstheater;5;60201691
-48A;Parlament/Volkstheater;6;60200597
-48A;Parlament/Volkstheater;7;60201489
-48A;Parlament/Volkstheater;8;60200981
-48A;Parlament/Volkstheater;9;60200445
-48A;Parlament/Volkstheater;10;60201664
-48A;Parlament/Volkstheater;11;60200179
-48A;Parlament/Volkstheater;12;60200197
-48A;Parlament/Volkstheater;13;60201428
-48A;Parlament/Volkstheater;14;60200792
-48A;Parlament/Volkstheater;15;60200188
-48A;Parlament/Volkstheater;16;60200644
-48A;Parlament/Volkstheater;17;60201531
-48A;Parlament/Volkstheater;18;60200920
-48A;Parlament/Volkstheater;19;60201152
-48A;Parlament/Volkstheater;20;60201430
-48A;Parlament/Volkstheater;21;60200246
-49;Breitensee;0;60200246
-49;Breitensee;1;60201430
-49;Breitensee;2;60201325
-49;Breitensee;3;60201237
-49;Breitensee;4;60201088
-49;Breitensee;5;60201533
-49;Breitensee;6;60200646
-49;Breitensee;7;60201413
-49;Breitensee;8;60200458
-49;Breitensee;9;60201200
-49;Breitensee;10;60200556
-49;Breitensee;11;60200606
-49;Breitensee;12;60201035
-49;Breitensee;13;60200166
 49;Hütteldorf, Bujattigasse;0;60200246
 49;Hütteldorf, Bujattigasse;1;60201430
 49;Hütteldorf, Bujattigasse;2;60201325
@@ -3898,30 +2735,6 @@ line;headsign;seq;diva
 49;Parlament/Volkstheater;21;60201325
 49;Parlament/Volkstheater;22;60201430
 49;Parlament/Volkstheater;23;60200246
-49;Winckelmannstraße;0;60200184
-49;Winckelmannstraße;1;60201734
-49;Winckelmannstraße;2;60200107
-49;Winckelmannstraße;3;60201613
-49;Winckelmannstraße;4;60200358
-49;Winckelmannstraße;5;60200534
-49;Winckelmannstraße;6;60201438
-49;Winckelmannstraße;7;60201014
-49;Winckelmannstraße;8;60200472
-49;Winckelmannstraße;9;60200780
-49;Winckelmannstraße;10;60200166
-49;Winckelmannstraße;11;60201035
-49;Winckelmannstraße;12;60200606
-49;Winckelmannstraße;13;60200556
-49;Winckelmannstraße;14;60201200
-49;Winckelmannstraße;15;60200458
-49;Winckelmannstraße;16;60201413
-49;Winckelmannstraße;17;60201468
-49;Winckelmannstraße;18;60201566
-49;Winckelmannstraße;19;60201306
-49;Winckelmannstraße;20;60200712
-49;Winckelmannstraße;21;60201132
-49;Winckelmannstraße;22;60200067
-49;Winckelmannstraße;23;60201493
 49A;Hütteldorf;0;60201261
 49A;Hütteldorf;1;60201826
 49A;Hütteldorf;2;60200216
@@ -3976,17 +2789,6 @@ line;headsign;seq;diva
 4A;Karlsplatz;9;60201813
 4A;Karlsplatz;10;60201193
 4A;Karlsplatz;11;60200657
-4A;Rasumofskygasse;0;60200657
-4A;Rasumofskygasse;1;60201193
-4A;Rasumofskygasse;2;60201813
-4A;Rasumofskygasse;3;60200804
-4A;Rasumofskygasse;4;60200044
-4A;Rasumofskygasse;5;60200929
-4A;Rasumofskygasse;6;60201548
-4A;Rasumofskygasse;7;60201450
-4A;Rasumofskygasse;8;60201104
-4A;Rasumofskygasse;9;60200397
-4A;Rasumofskygasse;10;60201041
 4A;Wittelsbachstraße;0;60200657
 4A;Wittelsbachstraße;1;60201193
 4A;Wittelsbachstraße;2;60201813
@@ -3999,25 +2801,6 @@ line;headsign;seq;diva
 4A;Wittelsbachstraße;9;60200397
 4A;Wittelsbachstraße;10;60201041
 4A;Wittelsbachstraße;11;60201497
-5;Augasse;0;60201040
-5;Augasse;1;60200941
-5;Augasse;2;60200051
-5;Augasse;3;60200944
-5;Augasse;4;60201077
-5;Augasse;5;60201443
-5;Augasse;6;60201444
-5;Augasse;7;60200357
-5;Augasse;8;60200345
-5;Augasse;9;60200034
-5;Augasse;10;60200099
-5;Josefstädter Straße;0;60201468
-5;Josefstädter Straße;1;60200643
-5;Josefstädter Straße;2;60201328
-5;Josefstädter Straße;3;60200646
-5;Josefstädter Straße;4;60200644
-5;Josefstädter Straße;5;60200645
-5;Josefstädter Straße;6;60201558
-5;Josefstädter Straße;7;60200615
 5;Praterstern;0;60201468
 5;Praterstern;1;60200643
 5;Praterstern;2;60201328
@@ -4207,41 +2990,6 @@ line;headsign;seq;diva
 52;Baumgarten;15;60200434
 52;Baumgarten;16;60200113
 52;Baumgarten;17;60200358
-52;Parlament/Volkstheater;0;60200358
-52;Parlament/Volkstheater;1;60200113
-52;Parlament/Volkstheater;2;60200434
-52;Parlament/Volkstheater;3;60201517
-52;Parlament/Volkstheater;4;60200442
-52;Parlament/Volkstheater;5;60200819
-52;Parlament/Volkstheater;6;60200055
-52;Parlament/Volkstheater;7;60200302
-52;Parlament/Volkstheater;8;60201084
-52;Parlament/Volkstheater;9;60201158
-52;Parlament/Volkstheater;10;60200067
-52;Parlament/Volkstheater;11;60201132
-52;Parlament/Volkstheater;12;60200712
-52;Parlament/Volkstheater;13;60201306
-52;Parlament/Volkstheater;14;60201566
-52;Parlament/Volkstheater;15;60201468
-52;Parlament/Volkstheater;16;60201413
-52;Parlament/Volkstheater;17;60200646
-52;Parlament/Volkstheater;18;60201533
-52;Parlament/Volkstheater;19;60201088
-52;Parlament/Volkstheater;20;60201237
-52;Parlament/Volkstheater;21;60201325
-52;Parlament/Volkstheater;22;60201430
-52;Parlament/Volkstheater;23;60200246
-52;Rudolfsheim, Anschützgasse;0;60200358
-52;Rudolfsheim, Anschützgasse;1;60200113
-52;Rudolfsheim, Anschützgasse;2;60200434
-52;Rudolfsheim, Anschützgasse;3;60201517
-52;Rudolfsheim, Anschützgasse;4;60200442
-52;Rudolfsheim, Anschützgasse;5;60200819
-52;Rudolfsheim, Anschützgasse;6;60200055
-52;Rudolfsheim, Anschützgasse;7;60200302
-52;Rudolfsheim, Anschützgasse;8;60201084
-52;Rudolfsheim, Anschützgasse;9;60201158
-52;Rudolfsheim, Anschützgasse;10;60200067
 52;Wattmanngasse;0;60200358
 52;Wattmanngasse;1;60200113
 52;Wattmanngasse;2;60200434
@@ -4298,20 +3046,6 @@ line;headsign;seq;diva
 52A;Jägerwaldsiedlung;6;60201240
 52A;Jägerwaldsiedlung;7;60200266
 52A;Jägerwaldsiedlung;8;60200625
-52B;Feuerwache Am Steinhof;0;60200560
-52B;Feuerwache Am Steinhof;1;60200123
-52B;Feuerwache Am Steinhof;2;60200355
-52B;Feuerwache Am Steinhof;3;60200200
-52B;Feuerwache Am Steinhof;4;60200189
-52B;Feuerwache Am Steinhof;5;60201400
-52B;Feuerwache Am Steinhof;6;60200243
-52B;Feuerwache Am Steinhof;7;60200275
-52B;Feuerwache Am Steinhof;8;60200449
-52B;Feuerwache Am Steinhof;9;60200566
-52B;Feuerwache Am Steinhof;10;60200057
-52B;Feuerwache Am Steinhof;11;60201243
-52B;Feuerwache Am Steinhof;12;60201796
-52B;Feuerwache Am Steinhof;13;60200311
 52B;Hütteldorf;0;60201243
 52B;Hütteldorf;1;60200057
 52B;Hütteldorf;2;60200566
@@ -4341,24 +3075,22 @@ line;headsign;seq;diva
 53A;Hütteldorf;1;60201960
 53A;Hütteldorf;2;60200385
 53A;Hütteldorf;3;60200410
-53A;Hütteldorf;4;60201505
-53A;Hütteldorf;5;60201075
-53A;Hütteldorf;6;60201420
-53A;Hütteldorf;7;60201384
-53A;Hütteldorf;8;60201189
-53A;Hütteldorf;9;60201707
-53A;Hütteldorf;10;60201422
-53A;Hütteldorf;11;60201044
-53A;Hütteldorf;12;60201785
-53A;Hütteldorf;13;60200956
-53A;Hütteldorf;14;60201044
-53A;Hütteldorf;15;60201109
-53A;Hütteldorf;16;60201504
-53A;Hütteldorf;17;60201201
-53A;Hütteldorf;18;60200577
-53A;Hütteldorf;19;60201227
-53A;Hütteldorf;20;60200036
-53A;Hütteldorf;21;60200560
+53A;Hütteldorf;4;60201075
+53A;Hütteldorf;5;60201420
+53A;Hütteldorf;6;60201384
+53A;Hütteldorf;7;60201189
+53A;Hütteldorf;8;60201707
+53A;Hütteldorf;9;60201422
+53A;Hütteldorf;10;60201044
+53A;Hütteldorf;11;60200956
+53A;Hütteldorf;12;60201044
+53A;Hütteldorf;13;60201109
+53A;Hütteldorf;14;60201504
+53A;Hütteldorf;15;60201201
+53A;Hütteldorf;16;60200577
+53A;Hütteldorf;17;60201227
+53A;Hütteldorf;18;60200036
+53A;Hütteldorf;19;60200560
 53A;Stock im Weg;0;60200560
 53A;Stock im Weg;1;60200036
 53A;Stock im Weg;2;60201227
@@ -4366,19 +3098,17 @@ line;headsign;seq;diva
 53A;Stock im Weg;4;60201201
 53A;Stock im Weg;5;60201504
 53A;Stock im Weg;6;60201109
-53A;Stock im Weg;7;60201785
-53A;Stock im Weg;8;60200956
-53A;Stock im Weg;9;60201044
-53A;Stock im Weg;10;60201422
-53A;Stock im Weg;11;60200549
-53A;Stock im Weg;12;60200412
-53A;Stock im Weg;13;60201384
-53A;Stock im Weg;14;60201420
-53A;Stock im Weg;15;60201075
-53A;Stock im Weg;16;60201505
-53A;Stock im Weg;17;60200410
-53A;Stock im Weg;18;60200385
-53A;Stock im Weg;19;60200401
+53A;Stock im Weg;7;60200956
+53A;Stock im Weg;8;60201044
+53A;Stock im Weg;9;60201422
+53A;Stock im Weg;10;60200549
+53A;Stock im Weg;11;60200412
+53A;Stock im Weg;12;60201384
+53A;Stock im Weg;13;60201420
+53A;Stock im Weg;14;60201075
+53A;Stock im Weg;15;60200410
+53A;Stock im Weg;16;60200385
+53A;Stock im Weg;17;60200401
 54A;Hörndlwald;0;60200956
 54A;Hörndlwald;1;60201044
 54A;Hörndlwald;2;60201109
@@ -4399,8 +3129,7 @@ line;headsign;seq;diva
 54A;Ober St. Veit;6;60200066
 54A;Ober St. Veit;7;60201504
 54A;Ober St. Veit;8;60201109
-54A;Ober St. Veit;9;60201785
-54A;Ober St. Veit;10;60200956
+54A;Ober St. Veit;9;60200956
 54B;Ober St. Veit;0;60201185
 54B;Ober St. Veit;1;60200401
 54B;Ober St. Veit;2;60201220
@@ -4408,8 +3137,7 @@ line;headsign;seq;diva
 54B;Ober St. Veit;4;60200066
 54B;Ober St. Veit;5;60201504
 54B;Ober St. Veit;6;60201109
-54B;Ober St. Veit;7;60201785
-54B;Ober St. Veit;8;60200956
+54B;Ober St. Veit;7;60200956
 54B;St. Veiter Tor;0;60200956
 54B;St. Veiter Tor;1;60201044
 54B;St. Veiter Tor;2;60201109
@@ -4522,47 +3250,23 @@ line;headsign;seq;diva
 57A;Burgring;9;60200529
 57A;Burgring;10;60200293
 57A;Burgring;11;60200662
-57A;Burgring;12;60200737
-57A;Burgring;13;60201812
-57A;Burgring;14;60200396
-57A;Burgring;15;60200190
-57A;Gumpendorfer Straße;0;60200067
-57A;Gumpendorfer Straße;1;60201459
-57A;Gumpendorfer Straße;2;60200545
-57A;Gumpendorfer Straße;3;60200159
-57A;Gumpendorfer Straße;4;60201324
-57A;Gumpendorfer Straße;5;60200052
-57A;Gumpendorfer Straße;6;60200436
-57A;Pilgramgasse;0;60200067
-57A;Pilgramgasse;1;60201459
-57A;Pilgramgasse;2;60200545
-57A;Pilgramgasse;3;60200159
-57A;Pilgramgasse;4;60201324
-57A;Pilgramgasse;5;60200052
-57A;Pilgramgasse;6;60200436
-57A;Pilgramgasse;7;60201275
-57A;Pilgramgasse;8;60200175
-57A;Pilgramgasse;9;60200529
-57A;Pilgramgasse;10;60200293
-57A;Pilgramgasse;11;60200662
-57A;Pilgramgasse;12;60201018
+57A;Burgring;12;60200396
+57A;Burgring;13;60200190
 57A;Rudolfsheim, Anschützgasse;0;60200190
 57A;Rudolfsheim, Anschützgasse;1;60200835
 57A;Rudolfsheim, Anschützgasse;2;60200396
-57A;Rudolfsheim, Anschützgasse;3;60201812
-57A;Rudolfsheim, Anschützgasse;4;60200737
-57A;Rudolfsheim, Anschützgasse;5;60200662
-57A;Rudolfsheim, Anschützgasse;6;60200293
-57A;Rudolfsheim, Anschützgasse;7;60200529
-57A;Rudolfsheim, Anschützgasse;8;60200175
-57A;Rudolfsheim, Anschützgasse;9;60201275
-57A;Rudolfsheim, Anschützgasse;10;60200436
-57A;Rudolfsheim, Anschützgasse;11;60200052
-57A;Rudolfsheim, Anschützgasse;12;60201324
-57A;Rudolfsheim, Anschützgasse;13;60200159
-57A;Rudolfsheim, Anschützgasse;14;60200545
-57A;Rudolfsheim, Anschützgasse;15;60201719
-57A;Rudolfsheim, Anschützgasse;16;60200067
+57A;Rudolfsheim, Anschützgasse;3;60200662
+57A;Rudolfsheim, Anschützgasse;4;60200293
+57A;Rudolfsheim, Anschützgasse;5;60200529
+57A;Rudolfsheim, Anschützgasse;6;60200175
+57A;Rudolfsheim, Anschützgasse;7;60201275
+57A;Rudolfsheim, Anschützgasse;8;60200436
+57A;Rudolfsheim, Anschützgasse;9;60200052
+57A;Rudolfsheim, Anschützgasse;10;60201324
+57A;Rudolfsheim, Anschützgasse;11;60200159
+57A;Rudolfsheim, Anschützgasse;12;60200545
+57A;Rudolfsheim, Anschützgasse;13;60201719
+57A;Rudolfsheim, Anschützgasse;14;60200067
 58A;Atzgersdorf;0;60200520
 58A;Atzgersdorf;1;60200045
 58A;Atzgersdorf;2;60201550
@@ -4634,16 +3338,6 @@ line;headsign;seq;diva
 58B;Hietzing;15;60201550
 58B;Hietzing;16;60200045
 58B;Hietzing;17;60200520
-59A;Margaretenplatz/Schönbrunner Straße;0;60201015
-59A;Margaretenplatz/Schönbrunner Straße;1;60200865
-59A;Margaretenplatz/Schönbrunner Straße;2;60200103
-59A;Margaretenplatz/Schönbrunner Straße;3;60200470
-59A;Margaretenplatz/Schönbrunner Straße;4;60201469
-59A;Margaretenplatz/Schönbrunner Straße;5;60200077
-59A;Margaretenplatz/Schönbrunner Straße;6;60200269
-59A;Margaretenplatz/Schönbrunner Straße;7;60201086
-59A;Margaretenplatz/Schönbrunner Straße;8;60200104
-59A;Margaretenplatz/Schönbrunner Straße;9;60200829
 59A;Meidling;0;60200975
 59A;Meidling;1;60200193
 59A;Meidling;2;60201168
@@ -4658,8 +3352,7 @@ line;headsign;seq;diva
 59A;Meidling;11;60200470
 59A;Meidling;12;60200103
 59A;Meidling;13;60200865
-59A;Meidling;14;60201262
-59A;Meidling;15;60201015
+59A;Meidling;14;60201015
 59A;Oper/Karlsplatz;0;60201015
 59A;Oper/Karlsplatz;1;60200865
 59A;Oper/Karlsplatz;2;60200103
@@ -4744,29 +3437,19 @@ line;headsign;seq;diva
 5B;Heiligenstadt;2;60201876
 5B;Heiligenstadt;3;60200494
 5B;Heiligenstadt;4;60201891
-5B;Heiligenstadt;5;60200961
-5B;Heiligenstadt;6;60200380
-5B;Heiligenstadt;7;60201443
-5B;Heiligenstadt;8;60200170
-5B;Heiligenstadt;9;60201667
-5B;Heiligenstadt;10;60201470
-5B;Heiligenstadt;11;60200692
-5B;Heiligenstadt;12;60200254
-5B;Heiligenstadt;13;60200493
-5B;Heiligenstadt;14;60200897
-5B;Heiligenstadt;15;60201351
-5B;Heiligenstadt;16;60200491
-5B;Jägerstraße;0;60200491
-5B;Jägerstraße;1;60201702
-5B;Jägerstraße;2;60200717
-5B;Jägerstraße;3;60201703
-5B;Jägerstraße;4;60200891
-5B;Jägerstraße;5;60201351
-5B;Jägerstraße;6;60200493
-5B;Jägerstraße;7;60200254
-5B;Jägerstraße;8;60200692
-5B;Jägerstraße;9;60201470
-5B;Jägerstraße;10;60201667
+5B;Heiligenstadt;5;60201431
+5B;Heiligenstadt;6;60200961
+5B;Heiligenstadt;7;60200380
+5B;Heiligenstadt;8;60201443
+5B;Heiligenstadt;9;60200170
+5B;Heiligenstadt;10;60201667
+5B;Heiligenstadt;11;60201470
+5B;Heiligenstadt;12;60200692
+5B;Heiligenstadt;13;60200254
+5B;Heiligenstadt;14;60200493
+5B;Heiligenstadt;15;60200897
+5B;Heiligenstadt;16;60201351
+5B;Heiligenstadt;17;60200491
 5B;Praterstern;0;60200491
 5B;Praterstern;1;60201702
 5B;Praterstern;2;60200717
@@ -4806,21 +3489,6 @@ line;headsign;seq;diva
 6;Burggasse-Stadthalle;15;60201468
 6;Burggasse-Stadthalle;16;60201413
 6;Burggasse-Stadthalle;17;60200188
-6;Dörfelstraße;0;60200382
-6;Dörfelstraße;1;60201910
-6;Dörfelstraße;2;60200001
-6;Dörfelstraße;3;60200384
-6;Dörfelstraße;4;60201095
-6;Dörfelstraße;5;60201058
-6;Dörfelstraße;6;60200914
-6;Dörfelstraße;7;60201598
-6;Dörfelstraße;8;60201060
-6;Dörfelstraße;9;60200849
-6;Dörfelstraße;10;60200267
-6;Dörfelstraße;11;60200844
-6;Dörfelstraße;12;60200368
-6;Dörfelstraße;13;60200103
-6;Dörfelstraße;14;60200865
 6;Geiereckstraße;0;60200188
 6;Geiereckstraße;1;60201413
 6;Geiereckstraße;2;60201468
@@ -4839,97 +3507,12 @@ line;headsign;seq;diva
 6;Geiereckstraße;15;60200001
 6;Geiereckstraße;16;60201910
 6;Geiereckstraße;17;60200382
-6;Leebgasse/Siccardsburggasse;0;60200188
-6;Leebgasse/Siccardsburggasse;1;60201413
-6;Leebgasse/Siccardsburggasse;2;60201468
-6;Leebgasse/Siccardsburggasse;3;60200833
-6;Leebgasse/Siccardsburggasse;4;60200436
-6;Leebgasse/Siccardsburggasse;5;60200827
-6;Leebgasse/Siccardsburggasse;6;60200077
-6;Leebgasse/Siccardsburggasse;7;60200267
-6;Leebgasse/Siccardsburggasse;8;60200849
-6;Leebgasse/Siccardsburggasse;9;60201060
-6;Leebgasse/Siccardsburggasse;10;60201598
-6;Leebgasse/Siccardsburggasse;11;60200914
-6;Leebgasse/Siccardsburggasse;12;60202500
 6;Quellenplatz;0;60200382
 6;Quellenplatz;1;60201910
 6;Quellenplatz;2;60200001
 6;Quellenplatz;3;60200384
 6;Quellenplatz;4;60201095
 6;Quellenplatz;5;60201058
-6;Reumannplatz;0;60202500
-6;Reumannplatz;1;60201058
-6;Reumannplatz;2;60201095
-6;Urban-Loritz-Platz;0;60200382
-6;Urban-Loritz-Platz;1;60201910
-6;Urban-Loritz-Platz;2;60200001
-6;Urban-Loritz-Platz;3;60200384
-6;Urban-Loritz-Platz;4;60201095
-6;Urban-Loritz-Platz;5;60201058
-6;Urban-Loritz-Platz;6;60200914
-6;Urban-Loritz-Platz;7;60201598
-6;Urban-Loritz-Platz;8;60201060
-6;Urban-Loritz-Platz;9;60200849
-6;Urban-Loritz-Platz;10;60200267
-6;Urban-Loritz-Platz;11;60200077
-6;Urban-Loritz-Platz;12;60200827
-6;Urban-Loritz-Platz;13;60200436
-6;Urban-Loritz-Platz;14;60200833
-6;Urban-Loritz-Platz;15;60201468
-6;Urban-Loritz-Platz;16;60201413
-60;Baumgarten;0;60201105
-60;Baumgarten;1;60200637
-60;Baumgarten;2;60201695
-60;Baumgarten;3;60200070
-60;Baumgarten;4;60200854
-60;Baumgarten;5;60200343
-60;Baumgarten;6;60201255
-60;Baumgarten;7;60201100
-60;Baumgarten;8;60200504
-60;Baumgarten;9;60200539
-60;Baumgarten;10;60201283
-60;Baumgarten;11;60200589
-60;Baumgarten;12;60201304
-60;Baumgarten;13;60200408
-60;Baumgarten;14;60200233
-60;Baumgarten;15;60201176
-60;Baumgarten;16;60201005
-60;Baumgarten;17;60201158
-60;Baumgarten;18;60201084
-60;Baumgarten;19;60200302
-60;Baumgarten;20;60200055
-60;Baumgarten;21;60200819
-60;Baumgarten;22;60200442
-60;Baumgarten;23;60201517
-60;Baumgarten;24;60200434
-60;Baumgarten;25;60200113
-60;Baumgarten;26;60200358
-60;Hietzing;0;60200539
-60;Hietzing;1;60201283
-60;Hietzing;2;60200589
-60;Hietzing;3;60201304
-60;Hietzing;4;60200408
-60;Hietzing;5;60200233
-60;Hietzing;6;60200520
-60;Penzinger Straße;0;60201105
-60;Penzinger Straße;1;60200637
-60;Penzinger Straße;2;60201695
-60;Penzinger Straße;3;60200070
-60;Penzinger Straße;4;60200854
-60;Penzinger Straße;5;60200343
-60;Penzinger Straße;6;60201255
-60;Penzinger Straße;7;60201100
-60;Penzinger Straße;8;60200504
-60;Penzinger Straße;9;60200539
-60;Penzinger Straße;10;60201283
-60;Penzinger Straße;11;60200589
-60;Penzinger Straße;12;60201304
-60;Penzinger Straße;13;60200408
-60;Penzinger Straße;14;60200233
-60;Penzinger Straße;15;60200520
-60;Penzinger Straße;16;60201176
-60;Penzinger Straße;17;60201005
 60;Rodaun;0;60201468
 60;Rodaun;1;60201566
 60;Rodaun;2;60201306
@@ -5105,32 +3688,28 @@ line;headsign;seq;diva
 61B;Vösendorf-Siebenhirten;6;60200671
 61B;Vösendorf-Siebenhirten;7;60201235
 61B;Vösendorf-Siebenhirten;8;60200947
-62;Lainz, Wolkersbergenstraße;0;60200975
-62;Lainz, Wolkersbergenstraße;1;60201094
-62;Lainz, Wolkersbergenstraße;2;60200996
-62;Lainz, Wolkersbergenstraße;3;60200859
-62;Lainz, Wolkersbergenstraße;4;60200604
-62;Lainz, Wolkersbergenstraße;5;60200755
-62;Lainz, Wolkersbergenstraße;6;60200689
-62;Lainz, Wolkersbergenstraße;7;60200849
-62;Lainz, Wolkersbergenstraße;8;60200267
-62;Lainz, Wolkersbergenstraße;9;60200844
-62;Lainz, Wolkersbergenstraße;10;60200368
-62;Lainz, Wolkersbergenstraße;11;60200103
-62;Lainz, Wolkersbergenstraße;12;60200865
-62;Lainz, Wolkersbergenstraße;13;60201015
-62;Lainz, Wolkersbergenstraße;14;60201477
-62;Lainz, Wolkersbergenstraße;15;60201276
-62;Lainz, Wolkersbergenstraße;16;60200511
-62;Lainz, Wolkersbergenstraße;17;60201174
-62;Lainz, Wolkersbergenstraße;18;60201114
-62;Lainz, Wolkersbergenstraße;19;60200096
-62;Lainz, Wolkersbergenstraße;20;60201453
-62;Lainz, Wolkersbergenstraße;21;60200539
-62;Lainz, Wolkersbergenstraße;22;60200504
-62;Lainz, Wolkersbergenstraße;23;60200710
-62;Lainz, Wolkersbergenstraße;24;60201424
-62;Lainz, Wolkersbergenstraße;25;60201505
+62;Lainz, Wolkersbergenstraße;0;60201346
+62;Lainz, Wolkersbergenstraße;1;60201349
+62;Lainz, Wolkersbergenstraße;2;60200145
+62;Lainz, Wolkersbergenstraße;3;60200689
+62;Lainz, Wolkersbergenstraße;4;60200849
+62;Lainz, Wolkersbergenstraße;5;60200267
+62;Lainz, Wolkersbergenstraße;6;60200844
+62;Lainz, Wolkersbergenstraße;7;60200368
+62;Lainz, Wolkersbergenstraße;8;60200103
+62;Lainz, Wolkersbergenstraße;9;60200865
+62;Lainz, Wolkersbergenstraße;10;60201015
+62;Lainz, Wolkersbergenstraße;11;60201477
+62;Lainz, Wolkersbergenstraße;12;60201276
+62;Lainz, Wolkersbergenstraße;13;60200511
+62;Lainz, Wolkersbergenstraße;14;60201174
+62;Lainz, Wolkersbergenstraße;15;60201114
+62;Lainz, Wolkersbergenstraße;16;60200096
+62;Lainz, Wolkersbergenstraße;17;60201453
+62;Lainz, Wolkersbergenstraße;18;60200539
+62;Lainz, Wolkersbergenstraße;19;60200504
+62;Lainz, Wolkersbergenstraße;20;60200710
+62;Lainz, Wolkersbergenstraße;21;60201424
 62;Murlingengasse;0;60201453
 62;Murlingengasse;1;60200096
 62;Murlingengasse;2;60201114
@@ -5142,112 +3721,34 @@ line;headsign;seq;diva
 62;Murlingengasse;8;60201015
 62;Murlingengasse;9;60200865
 62;Murlingengasse;10;60200895
-62;Oper/Karlsplatz;0;60201505
-62;Oper/Karlsplatz;1;60201424
-62;Oper/Karlsplatz;2;60200710
-62;Oper/Karlsplatz;3;60200504
-62;Oper/Karlsplatz;4;60200539
-62;Oper/Karlsplatz;5;60201453
-62;Oper/Karlsplatz;6;60200096
-62;Oper/Karlsplatz;7;60201114
-62;Oper/Karlsplatz;8;60201174
-62;Oper/Karlsplatz;9;60200511
-62;Oper/Karlsplatz;10;60200035
-62;Oper/Karlsplatz;11;60201276
-62;Oper/Karlsplatz;12;60201477
-62;Oper/Karlsplatz;13;60201015
-62;Oper/Karlsplatz;14;60200865
-62;Oper/Karlsplatz;15;60200103
-62;Oper/Karlsplatz;16;60200368
-62;Oper/Karlsplatz;17;60200844
-62;Oper/Karlsplatz;18;60200267
-62;Oper/Karlsplatz;19;60200849
-62;Oper/Karlsplatz;20;60200689
-62;Oper/Karlsplatz;21;60200755
-62;Oper/Karlsplatz;22;60200604
-62;Oper/Karlsplatz;23;60200859
-62;Oper/Karlsplatz;24;60200996
-62;Oper/Karlsplatz;25;60201094
-62;Oper/Karlsplatz;26;60200657
-62;Oper/Karlsplatz;27;60200975
-62;Quartier Belvedere;0;60201505
-62;Quartier Belvedere;1;60201424
-62;Quartier Belvedere;2;60200710
-62;Quartier Belvedere;3;60200504
-62;Quartier Belvedere;4;60200539
-62;Quartier Belvedere;5;60201453
-62;Quartier Belvedere;6;60200096
-62;Quartier Belvedere;7;60201114
-62;Quartier Belvedere;8;60201174
-62;Quartier Belvedere;9;60200511
-62;Quartier Belvedere;10;60200035
-62;Quartier Belvedere;11;60201276
-62;Quartier Belvedere;12;60201477
-62;Quartier Belvedere;13;60201015
-62;Quartier Belvedere;14;60200865
-62;Quartier Belvedere;15;60200103
-62;Quartier Belvedere;16;60200368
-62;Quartier Belvedere;17;60200844
-62;Quartier Belvedere;18;60200267
-62;Quartier Belvedere;19;60200849
-62;Quartier Belvedere;20;60200689
-62;Quartier Belvedere;21;60200145
-62;Quartier Belvedere;22;60201349
-62;Quartier Belvedere;23;60201346
-62;Speising, Hermesstraße;0;60200975
-62;Speising, Hermesstraße;1;60201094
-62;Speising, Hermesstraße;2;60200996
-62;Speising, Hermesstraße;3;60200859
-62;Speising, Hermesstraße;4;60200604
-62;Speising, Hermesstraße;5;60200755
-62;Speising, Hermesstraße;6;60200689
-62;Speising, Hermesstraße;7;60200849
-62;Speising, Hermesstraße;8;60200267
-62;Speising, Hermesstraße;9;60200844
-62;Speising, Hermesstraße;10;60200368
-62;Speising, Hermesstraße;11;60200103
-62;Speising, Hermesstraße;12;60200865
-62;Speising, Hermesstraße;13;60201015
-62;Speising, Hermesstraße;14;60201477
-62;Speising, Hermesstraße;15;60201276
-62;Speising, Hermesstraße;16;60200511
-62;Speising, Hermesstraße;17;60201174
-62;Speising, Hermesstraße;18;60201114
-62;Speising, Hermesstraße;19;60200096
-62;Speising, Hermesstraße;20;60201453
-62;Speising, Hermesstraße;21;60200539
-62;Speising, Hermesstraße;22;60200504
-62;Stefan-Fadinger-Platz;0;60201505
-62;Stefan-Fadinger-Platz;1;60201424
-62;Stefan-Fadinger-Platz;2;60200710
-62;Stefan-Fadinger-Platz;3;60200504
-62;Stefan-Fadinger-Platz;4;60200539
-62;Stefan-Fadinger-Platz;5;60201453
-62;Stefan-Fadinger-Platz;6;60200096
-62;Stefan-Fadinger-Platz;7;60201114
-62;Stefan-Fadinger-Platz;8;60201174
-62;Stefan-Fadinger-Platz;9;60200511
-62;Stefan-Fadinger-Platz;10;60200035
-62;Stefan-Fadinger-Platz;11;60201276
-62;Stefan-Fadinger-Platz;12;60201477
-62;Stefan-Fadinger-Platz;13;60201015
-62;Stefan-Fadinger-Platz;14;60200865
-62;Stefan-Fadinger-Platz;15;60200103
-62;Stefan-Fadinger-Platz;16;60200368
-62;Stefan-Fadinger-Platz;17;60200844
-62;Stefan-Fadinger-Platz;18;60200267
-62;Stefan-Fadinger-Platz;19;60200849
-62;Stefan-Fadinger-Platz;20;60201060
-62;Stefan-Fadinger-Platz;21;60200225
-62;Stefan-Fadinger-Platz;22;60201392
-62;Stefan-Fadinger-Platz;23;60201494
-62;Stefan-Fadinger-Platz;24;60201312
-62;Wattmanngasse;0;60201505
-62;Wattmanngasse;1;60201424
-62;Wattmanngasse;2;60200710
-62;Wattmanngasse;3;60200504
-62;Wattmanngasse;4;60200539
-62;Wattmanngasse;5;60201453
+62;Quartier Belvedere;0;60201424
+62;Quartier Belvedere;1;60200710
+62;Quartier Belvedere;2;60200504
+62;Quartier Belvedere;3;60200539
+62;Quartier Belvedere;4;60201453
+62;Quartier Belvedere;5;60200096
+62;Quartier Belvedere;6;60201114
+62;Quartier Belvedere;7;60201174
+62;Quartier Belvedere;8;60200511
+62;Quartier Belvedere;9;60200035
+62;Quartier Belvedere;10;60201276
+62;Quartier Belvedere;11;60201477
+62;Quartier Belvedere;12;60201015
+62;Quartier Belvedere;13;60200865
+62;Quartier Belvedere;14;60200103
+62;Quartier Belvedere;15;60200368
+62;Quartier Belvedere;16;60200844
+62;Quartier Belvedere;17;60200267
+62;Quartier Belvedere;18;60200849
+62;Quartier Belvedere;19;60200689
+62;Quartier Belvedere;20;60200145
+62;Quartier Belvedere;21;60201349
+62;Quartier Belvedere;22;60201346
+62;Wattmanngasse;0;60201424
+62;Wattmanngasse;1;60200710
+62;Wattmanngasse;2;60200504
+62;Wattmanngasse;3;60200539
+62;Wattmanngasse;4;60201453
 62A;Liesing;0;60201262
 62A;Liesing;1;60201015
 62A;Liesing;2;60201160
@@ -5349,20 +3850,6 @@ line;headsign;seq;diva
 64A;Atzgersdorf, Ziedlergasse;15;60200199
 64A;Atzgersdorf, Ziedlergasse;16;60200570
 64A;Atzgersdorf, Ziedlergasse;17;60201908
-64A;Hetmanekgasse;0;60201908
-64A;Hetmanekgasse;1;60201935
-64A;Hetmanekgasse;2;60200728
-64A;Hetmanekgasse;3;60200421
-64A;Hetmanekgasse;4;60201171
-64A;Hetmanekgasse;5;60200898
-64A;Hetmanekgasse;6;60201499
-64A;Hetmanekgasse;7;60201319
-64A;Hetmanekgasse;8;60201117
-64A;Hetmanekgasse;9;60200413
-64A;Hetmanekgasse;10;60200867
-64A;Hetmanekgasse;11;60200923
-64A;Hetmanekgasse;12;60201730
-64A;Hetmanekgasse;13;60200150
 64A;Liesing;0;60201908
 64A;Liesing;1;60201935
 64A;Liesing;2;60200728
@@ -5470,11 +3957,6 @@ line;headsign;seq;diva
 66A;Liesing;27;60201125
 66A;Liesing;28;60200703
 66A;Liesing;29;60200788
-66A;Raxstraße, Betriebsgarage;0;60201095
-66A;Raxstraße, Betriebsgarage;1;60201191
-66A;Raxstraße, Betriebsgarage;2;60200760
-66A;Raxstraße, Betriebsgarage;3;60200761
-66A;Raxstraße, Betriebsgarage;4;60202924
 66A;Reumannplatz;0;60200788
 66A;Reumannplatz;1;60200850
 66A;Reumannplatz;2;60200793
@@ -5609,19 +4091,6 @@ line;headsign;seq;diva
 67B;Alterlaa;25;60201195
 67B;Alterlaa;26;60201319
 67B;Alterlaa;27;60201499
-67B;Inzersdorf, Großmarkt;0;60200014
-67B;Inzersdorf, Großmarkt;1;60201327
-67B;Inzersdorf, Großmarkt;2;60201481
-67B;Inzersdorf, Großmarkt;3;60200524
-67B;Inzersdorf, Großmarkt;4;60201342
-67B;Inzersdorf, Großmarkt;5;60200432
-67B;Inzersdorf, Großmarkt;6;60200971
-67B;Inzersdorf, Großmarkt;7;60201239
-67B;Inzersdorf, Großmarkt;8;60200722
-67B;Inzersdorf, Großmarkt;9;60201742
-67B;Inzersdorf, Großmarkt;10;60201775
-67B;Inzersdorf, Großmarkt;11;60201686
-67B;Inzersdorf, Großmarkt;12;60200581
 67B;Inzersdorf, Kolpingstraße;0;60201499
 67B;Inzersdorf, Kolpingstraße;1;60201319
 67B;Inzersdorf, Kolpingstraße;2;60201195
@@ -5643,17 +4112,16 @@ line;headsign;seq;diva
 68A;Laaer Berg;9;60200729
 68A;Laaer Berg;10;60201803
 68A;Reumannplatz;0;60201803
-68A;Reumannplatz;1;60201804
-68A;Reumannplatz;2;60201805
-68A;Reumannplatz;3;60200315
-68A;Reumannplatz;4;60200721
-68A;Reumannplatz;5;60201245
-68A;Reumannplatz;6;60201377
-68A;Reumannplatz;7;60201414
-68A;Reumannplatz;8;60201787
-68A;Reumannplatz;9;60200272
-68A;Reumannplatz;10;60201441
-68A;Reumannplatz;11;60201095
+68A;Reumannplatz;1;60200729
+68A;Reumannplatz;2;60200315
+68A;Reumannplatz;3;60200721
+68A;Reumannplatz;4;60201245
+68A;Reumannplatz;5;60201377
+68A;Reumannplatz;6;60201414
+68A;Reumannplatz;7;60201787
+68A;Reumannplatz;8;60200272
+68A;Reumannplatz;9;60201441
+68A;Reumannplatz;10;60201095
 68B;Oberlaa;0;60201095
 68B;Oberlaa;1;60201441
 68B;Oberlaa;2;60200272
@@ -5679,14 +4147,6 @@ line;headsign;seq;diva
 68B;Reumannplatz;9;60200272
 68B;Reumannplatz;10;60201441
 68B;Reumannplatz;11;60201095
-69A;Gräßlplatz;0;60201349
-69A;Gräßlplatz;1;60201363
-69A;Gräßlplatz;2;60201405
-69A;Gräßlplatz;3;60201016
-69A;Gräßlplatz;4;60200084
-69A;Gräßlplatz;5;60200658
-69A;Gräßlplatz;6;60200798
-69A;Gräßlplatz;7;60200435
 69A;Hauptbahnhof;0;60201260
 69A;Hauptbahnhof;1;60201756
 69A;Hauptbahnhof;2;60200147
@@ -5765,48 +4225,44 @@ line;headsign;seq;diva
 71;Fickeysstraße;5;60201523
 71;Fickeysstraße;6;60201522
 71;Fickeysstraße;7;60201521
-71;Fickeysstraße;8;60201520
-71;Fickeysstraße;9;60201463
-71;Fickeysstraße;10;60200314
+71;Fickeysstraße;8;60201463
+71;Fickeysstraße;9;60200314
 71;Hauptwerkstätte;0;60200314
 71;Hauptwerkstätte;1;60201463
-71;Hauptwerkstätte;2;60201520
-71;Hauptwerkstätte;3;60201521
-71;Hauptwerkstätte;4;60201522
-71;Hauptwerkstätte;5;60201525
+71;Hauptwerkstätte;2;60201521
+71;Hauptwerkstätte;3;60201522
+71;Hauptwerkstätte;4;60201525
 71;Kaiserebersdorf, Zinnergasse;0;60201182
 71;Kaiserebersdorf, Zinnergasse;1;60200195
 71;Kaiserebersdorf, Zinnergasse;2;60201184
 71;Kaiserebersdorf, Zinnergasse;3;60200192
-71;Kaiserebersdorf, Zinnergasse;4;60200994
-71;Kaiserebersdorf, Zinnergasse;5;60200246
-71;Kaiserebersdorf, Zinnergasse;6;60200190
-71;Kaiserebersdorf, Zinnergasse;7;60200975
-71;Kaiserebersdorf, Zinnergasse;8;60201193
-71;Kaiserebersdorf, Zinnergasse;9;60201795
-71;Kaiserebersdorf, Zinnergasse;10;60201407
-71;Kaiserebersdorf, Zinnergasse;11;60201091
-71;Kaiserebersdorf, Zinnergasse;12;60200688
-71;Kaiserebersdorf, Zinnergasse;13;60200461
-71;Kaiserebersdorf, Zinnergasse;14;60201425
-71;Kaiserebersdorf, Zinnergasse;15;60200805
-71;Kaiserebersdorf, Zinnergasse;16;60200885
-71;Kaiserebersdorf, Zinnergasse;17;60200399
-71;Kaiserebersdorf, Zinnergasse;18;60200702
-71;Kaiserebersdorf, Zinnergasse;19;60200425
-71;Kaiserebersdorf, Zinnergasse;20;60200160
-71;Kaiserebersdorf, Zinnergasse;21;60201260
-71;Kaiserebersdorf, Zinnergasse;22;60200314
-71;Kaiserebersdorf, Zinnergasse;23;60201463
-71;Kaiserebersdorf, Zinnergasse;24;60201520
-71;Kaiserebersdorf, Zinnergasse;25;60201521
-71;Kaiserebersdorf, Zinnergasse;26;60201522
-71;Kaiserebersdorf, Zinnergasse;27;60201523
-71;Kaiserebersdorf, Zinnergasse;28;60201669
-71;Kaiserebersdorf, Zinnergasse;29;60201670
-71;Kaiserebersdorf, Zinnergasse;30;60201671
-71;Kaiserebersdorf, Zinnergasse;31;60201418
-71;Kaiserebersdorf, Zinnergasse;32;60200639
+71;Kaiserebersdorf, Zinnergasse;4;60200246
+71;Kaiserebersdorf, Zinnergasse;5;60200190
+71;Kaiserebersdorf, Zinnergasse;6;60200975
+71;Kaiserebersdorf, Zinnergasse;7;60201193
+71;Kaiserebersdorf, Zinnergasse;8;60201795
+71;Kaiserebersdorf, Zinnergasse;9;60201407
+71;Kaiserebersdorf, Zinnergasse;10;60201091
+71;Kaiserebersdorf, Zinnergasse;11;60200688
+71;Kaiserebersdorf, Zinnergasse;12;60200461
+71;Kaiserebersdorf, Zinnergasse;13;60201425
+71;Kaiserebersdorf, Zinnergasse;14;60200805
+71;Kaiserebersdorf, Zinnergasse;15;60200885
+71;Kaiserebersdorf, Zinnergasse;16;60200399
+71;Kaiserebersdorf, Zinnergasse;17;60200702
+71;Kaiserebersdorf, Zinnergasse;18;60200425
+71;Kaiserebersdorf, Zinnergasse;19;60200160
+71;Kaiserebersdorf, Zinnergasse;20;60201260
+71;Kaiserebersdorf, Zinnergasse;21;60200314
+71;Kaiserebersdorf, Zinnergasse;22;60201463
+71;Kaiserebersdorf, Zinnergasse;23;60201521
+71;Kaiserebersdorf, Zinnergasse;24;60201522
+71;Kaiserebersdorf, Zinnergasse;25;60201523
+71;Kaiserebersdorf, Zinnergasse;26;60201669
+71;Kaiserebersdorf, Zinnergasse;27;60201670
+71;Kaiserebersdorf, Zinnergasse;28;60201671
+71;Kaiserebersdorf, Zinnergasse;29;60201418
+71;Kaiserebersdorf, Zinnergasse;30;60200639
 71;Schottenring;0;60200639
 71;Schottenring;1;60201418
 71;Schottenring;2;60201671
@@ -5815,31 +4271,29 @@ line;headsign;seq;diva
 71;Schottenring;5;60201523
 71;Schottenring;6;60201522
 71;Schottenring;7;60201521
-71;Schottenring;8;60201520
-71;Schottenring;9;60201463
-71;Schottenring;10;60200314
-71;Schottenring;11;60201260
-71;Schottenring;12;60200160
-71;Schottenring;13;60200425
-71;Schottenring;14;60200702
-71;Schottenring;15;60200399
-71;Schottenring;16;60200885
-71;Schottenring;17;60200805
-71;Schottenring;18;60201425
-71;Schottenring;19;60200461
-71;Schottenring;20;60200688
-71;Schottenring;21;60201091
-71;Schottenring;22;60201407
-71;Schottenring;23;60201795
-71;Schottenring;24;60201193
-71;Schottenring;25;60200975
-71;Schottenring;26;60200190
-71;Schottenring;27;60200246
-71;Schottenring;28;60200994
-71;Schottenring;29;60200192
-71;Schottenring;30;60201184
-71;Schottenring;31;60200195
-71;Schottenring;32;60201182
+71;Schottenring;8;60201463
+71;Schottenring;9;60200314
+71;Schottenring;10;60201260
+71;Schottenring;11;60200160
+71;Schottenring;12;60200425
+71;Schottenring;13;60200702
+71;Schottenring;14;60200399
+71;Schottenring;15;60200885
+71;Schottenring;16;60200805
+71;Schottenring;17;60201425
+71;Schottenring;18;60200461
+71;Schottenring;19;60200688
+71;Schottenring;20;60201091
+71;Schottenring;21;60201407
+71;Schottenring;22;60201795
+71;Schottenring;23;60201193
+71;Schottenring;24;60200975
+71;Schottenring;25;60200190
+71;Schottenring;26;60200246
+71;Schottenring;27;60200192
+71;Schottenring;28;60201184
+71;Schottenring;29;60200195
+71;Schottenring;30;60201182
 71;Schwarzenbergplatz;0;60200639
 71;Schwarzenbergplatz;1;60201418
 71;Schwarzenbergplatz;2;60201671
@@ -5848,49 +4302,22 @@ line;headsign;seq;diva
 71;Schwarzenbergplatz;5;60201523
 71;Schwarzenbergplatz;6;60201522
 71;Schwarzenbergplatz;7;60201521
-71;Schwarzenbergplatz;8;60201520
-71;Schwarzenbergplatz;9;60201463
-71;Schwarzenbergplatz;10;60200314
-71;Schwarzenbergplatz;11;60201260
-71;Schwarzenbergplatz;12;60200160
-71;Schwarzenbergplatz;13;60200425
-71;Schwarzenbergplatz;14;60200702
-71;Schwarzenbergplatz;15;60200399
-71;Schwarzenbergplatz;16;60200885
-71;Schwarzenbergplatz;17;60200805
-71;Schwarzenbergplatz;18;60201425
-71;Schwarzenbergplatz;19;60200461
-71;Schwarzenbergplatz;20;60200688
-71;Schwarzenbergplatz;21;60201091
-71;Schwarzenbergplatz;22;60201407
-71;Schwarzenbergplatz;23;60201795
-71;Schwarzenbergplatz;24;60201193
-71;St. Marx;0;60201193
-71;St. Marx;1;60201795
-71;St. Marx;2;60201407
-71;St. Marx;3;60201091
-71;St. Marx;4;60200688
-71;St. Marx;5;60200461
-71;St. Marx;6;60201425
-71;Zentralfriedhof 3.Tor;0;60201193
-71;Zentralfriedhof 3.Tor;1;60201795
-71;Zentralfriedhof 3.Tor;2;60201407
-71;Zentralfriedhof 3.Tor;3;60201091
-71;Zentralfriedhof 3.Tor;4;60200688
-71;Zentralfriedhof 3.Tor;5;60200461
-71;Zentralfriedhof 3.Tor;6;60201425
-71;Zentralfriedhof 3.Tor;7;60200805
-71;Zentralfriedhof 3.Tor;8;60200885
-71;Zentralfriedhof 3.Tor;9;60200399
-71;Zentralfriedhof 3.Tor;10;60200702
-71;Zentralfriedhof 3.Tor;11;60200425
-71;Zentralfriedhof 3.Tor;12;60200160
-71;Zentralfriedhof 3.Tor;13;60201260
-71;Zentralfriedhof 3.Tor;14;60200314
-71;Zentralfriedhof 3.Tor;15;60201463
-71;Zentralfriedhof 3.Tor;16;60201520
-71;Zentralfriedhof 3.Tor;17;60201521
-71;Zentralfriedhof 3.Tor;18;60201522
+71;Schwarzenbergplatz;8;60201463
+71;Schwarzenbergplatz;9;60200314
+71;Schwarzenbergplatz;10;60201260
+71;Schwarzenbergplatz;11;60200160
+71;Schwarzenbergplatz;12;60200425
+71;Schwarzenbergplatz;13;60200702
+71;Schwarzenbergplatz;14;60200399
+71;Schwarzenbergplatz;15;60200885
+71;Schwarzenbergplatz;16;60200805
+71;Schwarzenbergplatz;17;60201425
+71;Schwarzenbergplatz;18;60200461
+71;Schwarzenbergplatz;19;60200688
+71;Schwarzenbergplatz;20;60201091
+71;Schwarzenbergplatz;21;60201407
+71;Schwarzenbergplatz;22;60201795
+71;Schwarzenbergplatz;23;60201193
 71A;Schwechat Bahnhof;0;60201522
 71A;Schwechat Bahnhof;1;60201523
 71A;Schwechat Bahnhof;2;60201699
@@ -5923,33 +4350,6 @@ line;headsign;seq;diva
 71B;Zentralfriedhof 3.Tor;8;60201699
 71B;Zentralfriedhof 3.Tor;9;60201523
 71B;Zentralfriedhof 3.Tor;10;60201522
-71E;Kaiserebersdorf, Zinnergasse;0;60201260
-71E;Kaiserebersdorf, Zinnergasse;1;60200314
-71E;Kaiserebersdorf, Zinnergasse;2;60201463
-71E;Kaiserebersdorf, Zinnergasse;3;60201520
-71E;Kaiserebersdorf, Zinnergasse;4;60201521
-71E;Kaiserebersdorf, Zinnergasse;5;60201522
-71E;Kaiserebersdorf, Zinnergasse;6;60200167
-71E;Kaiserebersdorf, Zinnergasse;7;60201472
-71E;Kaiserebersdorf, Zinnergasse;8;60200638
-71E;Kaiserebersdorf, Zinnergasse;9;60200991
-71E;Kaiserebersdorf, Zinnergasse;10;60200469
-71E;Kaiserebersdorf, Zinnergasse;11;60200902
-71E;Kaiserebersdorf, Zinnergasse;12;60200639
-71E;Simmering;0;60200639
-71E;Simmering;1;60201418
-71E;Simmering;2;60201671
-71E;Simmering;3;60201684
-71E;Simmering;4;60200294
-71E;Simmering;5;60201525
-71E;Simmering;6;60201699
-71E;Simmering;7;60201523
-71E;Simmering;8;60201522
-71E;Simmering;9;60201521
-71E;Simmering;10;60201520
-71E;Simmering;11;60201463
-71E;Simmering;12;60200314
-71E;Simmering;13;60201260
 72A;Gasometer;0;60200479
 72A;Gasometer;1;60201162
 72A;Gasometer;2;60200043
@@ -6070,15 +4470,6 @@ line;headsign;seq;diva
 73B;Zentralfriedhof 3.Tor;11;60201472
 73B;Zentralfriedhof 3.Tor;12;60200167
 73B;Zentralfriedhof 3.Tor;13;60201522
-74A;Mitte-Landstraße;0;60200763
-74A;Mitte-Landstraße;1;60201425
-74A;Mitte-Landstraße;2;60201061
-74A;Mitte-Landstraße;3;60200292
-74A;Mitte-Landstraße;4;60200110
-74A;Mitte-Landstraße;5;60201450
-74A;Mitte-Landstraße;6;60201104
-74A;Mitte-Landstraße;7;60201471
-74A;Mitte-Landstraße;8;60200743
 74A;St. Marx S/Leberstr.;0;60200245
 74A;St. Marx S/Leberstr.;1;60200743
 74A;St. Marx S/Leberstr.;2;60201471
@@ -6093,146 +4484,113 @@ line;headsign;seq;diva
 74A;St. Marx S/Leberstr.;11;60200538
 74A;St. Marx S/Leberstr.;12;60200763
 74A;Stubentor;0;60200763
-74A;Stubentor;1;60201425
-74A;Stubentor;2;60201061
-74A;Stubentor;3;60200292
-74A;Stubentor;4;60200110
-74A;Stubentor;5;60201450
-74A;Stubentor;6;60201104
-74A;Stubentor;7;60201471
-74A;Stubentor;8;60200743
-74A;Stubentor;9;60200245
+74A;Stubentor;1;60201061
+74A;Stubentor;2;60200292
+74A;Stubentor;3;60200110
+74A;Stubentor;4;60201450
+74A;Stubentor;5;60201104
+74A;Stubentor;6;60201471
+74A;Stubentor;7;60200743
+74A;Stubentor;8;60200245
 76A;Albern;0;60200425
-76A;Albern;1;60201264
-76A;Albern;2;60201070
-76A;Albern;3;60200465
-76A;Albern;4;60200131
-76A;Albern;5;60200957
-76A;Albern;6;60201259
-76A;Albern;7;60200464
-76A;Albern;8;60200146
-76A;Albern;9;60201487
-76A;Albern;10;60200463
-76A;Albern;11;60200831
-76A;Albern;12;60200141
-76A;Albern;13;60200017
-76A;Albern;14;60201535
-76A;Albern;15;60201692
-76A;Albern;16;60201588
-76A;Albern;17;60201589
-76A;Albern;18;60200015
+76A;Albern;1;60201757
+76A;Albern;2;60200702
+76A;Albern;3;60201264
+76A;Albern;4;60201070
+76A;Albern;5;60200465
+76A;Albern;6;60200131
+76A;Albern;7;60200957
+76A;Albern;8;60201259
+76A;Albern;9;60200464
+76A;Albern;10;60200146
+76A;Albern;11;60201487
+76A;Albern;12;60200463
+76A;Albern;13;60200831
+76A;Albern;14;60200141
+76A;Albern;15;60200017
+76A;Albern;16;60201535
+76A;Albern;17;60201692
+76A;Albern;18;60201588
+76A;Albern;19;60201589
+76A;Albern;20;60200015
 76A;Alberner Hafen;0;60200425
-76A;Alberner Hafen;1;60201264
-76A;Alberner Hafen;2;60201070
-76A;Alberner Hafen;3;60200465
-76A;Alberner Hafen;4;60200131
-76A;Alberner Hafen;5;60200957
-76A;Alberner Hafen;6;60201259
-76A;Alberner Hafen;7;60200464
-76A;Alberner Hafen;8;60200146
-76A;Alberner Hafen;9;60201487
-76A;Alberner Hafen;10;60200463
-76A;Alberner Hafen;11;60200831
-76A;Alberner Hafen;12;60200141
-76A;Alberner Hafen;13;60200017
-76A;Alberner Hafen;14;60201535
-76A;Alberner Hafen;15;60201692
-76A;Alberner Hafen;16;60201588
-76A;Alberner Hafen;17;60201589
-76A;Alberner Hafen;18;60200015
-76A;Alberner Hafen;19;60200825
-76A;Alberner Hafen;20;60200016
-76A;Enkplatz;0;60200015
-76A;Enkplatz;1;60201589
-76A;Enkplatz;2;60201588
-76A;Enkplatz;3;60201692
-76A;Enkplatz;4;60201535
-76A;Enkplatz;5;60200017
-76A;Enkplatz;6;60200141
-76A;Enkplatz;7;60200831
-76A;Enkplatz;8;60200463
-76A;Enkplatz;9;60201487
-76A;Enkplatz;10;60200146
-76A;Enkplatz;11;60200464
-76A;Enkplatz;12;60201259
-76A;Enkplatz;13;60200957
-76A;Enkplatz;14;60200131
-76A;Enkplatz;15;60200465
-76A;Enkplatz;16;60201070
-76A;Enkplatz;17;60201264
-76A;Enkplatz;18;60200715
-76A;Enkplatz;19;60200425
+76A;Alberner Hafen;1;60201757
+76A;Alberner Hafen;2;60200702
+76A;Alberner Hafen;3;60201264
+76A;Alberner Hafen;4;60201070
+76A;Alberner Hafen;5;60200465
+76A;Alberner Hafen;6;60200131
+76A;Alberner Hafen;7;60200957
+76A;Alberner Hafen;8;60201259
+76A;Alberner Hafen;9;60200464
+76A;Alberner Hafen;10;60200146
+76A;Alberner Hafen;11;60201487
+76A;Alberner Hafen;12;60200463
+76A;Alberner Hafen;13;60200831
+76A;Alberner Hafen;14;60200141
+76A;Alberner Hafen;15;60200017
+76A;Alberner Hafen;16;60201535
+76A;Alberner Hafen;17;60201692
+76A;Alberner Hafen;18;60201588
+76A;Alberner Hafen;19;60201589
+76A;Alberner Hafen;20;60200015
+76A;Alberner Hafen;21;60200825
+76A;Alberner Hafen;22;60200016
 76A;Enkplatz/Grillgasse;0;60200465
 76A;Enkplatz/Grillgasse;1;60201070
 76A;Enkplatz/Grillgasse;2;60201264
 76A;Enkplatz/Grillgasse;3;60200715
 76A;Enkplatz/Grillgasse;4;60200425
 76A;Haidestraße;0;60200425
-76A;Haidestraße;1;60201264
-76A;Haidestraße;2;60201070
-76A;Haidestraße;3;60200465
+76A;Haidestraße;1;60201757
+76A;Haidestraße;2;60200702
+76A;Haidestraße;3;60201264
+76A;Haidestraße;4;60201070
+76A;Haidestraße;5;60200465
 76B;Albern;0;60200425
-76B;Albern;1;60200702
-76B;Albern;2;60201264
-76B;Albern;3;60201070
-76B;Albern;4;60200465
-76B;Albern;5;60200131
-76B;Albern;6;60200957
-76B;Albern;7;60201259
-76B;Albern;8;60200464
-76B;Albern;9;60200146
-76B;Albern;10;60201487
-76B;Albern;11;60200463
-76B;Albern;12;60201476
-76B;Albern;13;60201457
-76B;Albern;14;60201478
-76B;Albern;15;60200087
-76B;Albern;16;60200639
-76B;Albern;17;60200907
-76B;Albern;18;60200018
-76B;Albern;19;60200015
+76B;Albern;1;60201757
+76B;Albern;2;60200702
+76B;Albern;3;60201264
+76B;Albern;4;60201070
+76B;Albern;5;60200465
+76B;Albern;6;60200131
+76B;Albern;7;60200957
+76B;Albern;8;60201259
+76B;Albern;9;60200464
+76B;Albern;10;60200146
+76B;Albern;11;60201487
+76B;Albern;12;60200463
+76B;Albern;13;60201476
+76B;Albern;14;60201457
+76B;Albern;15;60201478
+76B;Albern;16;60200087
+76B;Albern;17;60200639
+76B;Albern;18;60200907
+76B;Albern;19;60200018
+76B;Albern;20;60200015
 76B;Alberner Hafen;0;60200425
-76B;Alberner Hafen;1;60200702
-76B;Alberner Hafen;2;60201264
-76B;Alberner Hafen;3;60201070
-76B;Alberner Hafen;4;60200465
-76B;Alberner Hafen;5;60200131
-76B;Alberner Hafen;6;60200957
-76B;Alberner Hafen;7;60201259
-76B;Alberner Hafen;8;60200464
-76B;Alberner Hafen;9;60200146
-76B;Alberner Hafen;10;60201487
-76B;Alberner Hafen;11;60200463
-76B;Alberner Hafen;12;60201476
-76B;Alberner Hafen;13;60201457
-76B;Alberner Hafen;14;60201478
-76B;Alberner Hafen;15;60200087
-76B;Alberner Hafen;16;60200639
-76B;Alberner Hafen;17;60200907
-76B;Alberner Hafen;18;60200018
-76B;Alberner Hafen;19;60200015
-76B;Alberner Hafen;20;60200825
-76B;Alberner Hafen;21;60200016
-76B;Enkplatz;0;60200015
-76B;Enkplatz;1;60200018
-76B;Enkplatz;2;60200907
-76B;Enkplatz;3;60200639
-76B;Enkplatz;4;60200087
-76B;Enkplatz;5;60201478
-76B;Enkplatz;6;60201457
-76B;Enkplatz;7;60201476
-76B;Enkplatz;8;60200463
-76B;Enkplatz;9;60201487
-76B;Enkplatz;10;60200146
-76B;Enkplatz;11;60200464
-76B;Enkplatz;12;60201259
-76B;Enkplatz;13;60200957
-76B;Enkplatz;14;60200131
-76B;Enkplatz;15;60200465
-76B;Enkplatz;16;60201070
-76B;Enkplatz;17;60201264
-76B;Enkplatz;18;60200715
-76B;Enkplatz;19;60200425
+76B;Alberner Hafen;1;60201757
+76B;Alberner Hafen;2;60200702
+76B;Alberner Hafen;3;60201264
+76B;Alberner Hafen;4;60201070
+76B;Alberner Hafen;5;60200465
+76B;Alberner Hafen;6;60200131
+76B;Alberner Hafen;7;60200957
+76B;Alberner Hafen;8;60201259
+76B;Alberner Hafen;9;60200464
+76B;Alberner Hafen;10;60200146
+76B;Alberner Hafen;11;60201487
+76B;Alberner Hafen;12;60200463
+76B;Alberner Hafen;13;60201476
+76B;Alberner Hafen;14;60201457
+76B;Alberner Hafen;15;60201478
+76B;Alberner Hafen;16;60200087
+76B;Alberner Hafen;17;60200639
+76B;Alberner Hafen;18;60200907
+76B;Alberner Hafen;19;60200018
+76B;Alberner Hafen;20;60200015
+76B;Alberner Hafen;21;60200825
+76B;Alberner Hafen;22;60200016
 76B;Enkplatz/Grillgasse;0;60200015
 76B;Enkplatz/Grillgasse;1;60200018
 76B;Enkplatz/Grillgasse;2;60200907
@@ -6253,30 +4611,6 @@ line;headsign;seq;diva
 76B;Enkplatz/Grillgasse;17;60201264
 76B;Enkplatz/Grillgasse;18;60200715
 76B;Enkplatz/Grillgasse;19;60200425
-77A;Donaumarina;0;60201199
-77A;Donaumarina;1;60200821
-77A;Donaumarina;2;60200282
-77A;Ernst-Happel-Stadion;0;60201199
-77A;Ernst-Happel-Stadion;1;60200821
-77A;Ernst-Happel-Stadion;2;60201296
-77A;Lusthaus;0;60201091
-77A;Lusthaus;1;60200346
-77A;Lusthaus;2;60200292
-77A;Lusthaus;3;60201728
-77A;Lusthaus;4;60200075
-77A;Lusthaus;5;60200653
-77A;Lusthaus;6;60200765
-77A;Lusthaus;7;60200283
-77A;Lusthaus;8;60201199
-77A;Lusthaus;9;60200821
-77A;Lusthaus;10;60200282
-77A;Lusthaus;11;60201039
-77A;Lusthaus;12;60201896
-77A;Lusthaus;13;60201874
-77A;Lusthaus;14;60201301
-77A;Lusthaus;15;60201867
-77A;Lusthaus;16;60200818
-77A;Lusthaus;17;60200453
 77A;Neu Marx;0;60201091
 77A;Neu Marx;1;60200346
 77A;Neu Marx;2;60200292
@@ -6303,23 +4637,6 @@ line;headsign;seq;diva
 77A;Rennweg;10;60200461
 77A;Rennweg;11;60200688
 77A;Rennweg;12;60201091
-77A;Schlachthausgasse;0;60200282
-77A;Schlachthausgasse;1;60200821
-77A;Schlachthausgasse;2;60201199
-77A;Stadlauer Brücke;0;60201091
-77A;Stadlauer Brücke;1;60200346
-77A;Stadlauer Brücke;2;60200292
-77A;Stadlauer Brücke;3;60201728
-77A;Stadlauer Brücke;4;60200075
-77A;Stadlauer Brücke;5;60200653
-77A;Stadlauer Brücke;6;60200765
-77A;Stadlauer Brücke;7;60200283
-77A;Stadlauer Brücke;8;60201199
-77A;Stadlauer Brücke;9;60200821
-77A;Stadlauer Brücke;10;60200282
-77A;Stadlauer Brücke;11;60201039
-77A;Stadlauer Brücke;12;60201896
-77A;Stadlauer Brücke;13;60201874
 78A;Lusthaus;0;60201894
 78A;Lusthaus;1;60201895
 78A;Lusthaus;2;60200282
@@ -6430,19 +4747,6 @@ line;headsign;seq;diva
 79B;Kaiserebersdorf, Münnichplatz;17;60200087
 79B;Kaiserebersdorf, Münnichplatz;18;60200639
 79B;Kaiserebersdorf, Münnichplatz;19;60200907
-79B;Kraftwerk Freudenau;0;60200919
-79B;Kraftwerk Freudenau;1;60200282
-79B;Kraftwerk Freudenau;2;60201039
-79B;Kraftwerk Freudenau;3;60201896
-79B;Kraftwerk Freudenau;4;60201874
-79B;Kraftwerk Freudenau;5;60201301
-79B;Kraftwerk Freudenau;6;60200088
-79B;Kraftwerk Freudenau;7;60200320
-79B;Kraftwerk Freudenau;8;60200182
-79B;Kraftwerk Freudenau;9;60200512
-79B;Kraftwerk Freudenau;10;60201496
-79B;Kraftwerk Freudenau;11;60200207
-79B;Kraftwerk Freudenau;12;60200354
 7A;Meidling Hauptstraße;0;60201095
 7A;Meidling Hauptstraße;1;60200086
 7A;Meidling Hauptstraße;2;60200510
@@ -6497,17 +4801,6 @@ line;headsign;seq;diva
 80A;Franzensbrücke;6;60200609
 80A;Franzensbrücke;7;60200730
 80A;Franzensbrücke;8;60200348
-80A;Neu Marx;0;60201040
-80A;Neu Marx;1;60200730
-80A;Neu Marx;2;60200609
-80A;Neu Marx;3;60201497
-80A;Neu Marx;4;60200359
-80A;Neu Marx;5;60200821
-80A;Neu Marx;6;60201199
-80A;Neu Marx;7;60201315
-80A;Neu Marx;8;60201321
-80A;Neu Marx;9;60201331
-80A;Neu Marx;10;60201339
 80A;Praterstern;0;60201199
 80A;Praterstern;1;60200821
 80A;Praterstern;2;60201206
@@ -6745,21 +5038,6 @@ line;headsign;seq;diva
 8A;Meidling, Eichenstraße;10;60200542
 8A;Meidling, Eichenstraße;11;60201015
 8A;Meidling, Eichenstraße;12;60201262
-9;Antonigasse;0;60201468
-9;Antonigasse;1;60201413
-9;Antonigasse;2;60200458
-9;Antonigasse;3;60201200
-9;Antonigasse;4;60200440
-9;Antonigasse;5;60200197
-9;Antonigasse;6;60200704
-9;Antonigasse;7;60201374
-9;Antonigasse;8;60200602
-9;Antonigasse;9;60201115
-9;Antonigasse;10;60200276
-9;Antonigasse;11;60200149
-9;Antonigasse;12;60201426
-9;Antonigasse;13;60201272
-9;Antonigasse;14;60200073
 9;Gersthof, Wallrißstraße;0;60201468
 9;Gersthof, Wallrißstraße;1;60201413
 9;Gersthof, Wallrißstraße;2;60200458
@@ -6777,17 +5055,16 @@ line;headsign;seq;diva
 9;Gersthof, Wallrißstraße;14;60201526
 9;Gersthof, Wallrißstraße;15;60200393
 9;Gersthof, Wallrißstraße;16;60201446
-9;Hernals, Wattgasse;0;60201468
-9;Hernals, Wattgasse;1;60201413
-9;Hernals, Wattgasse;2;60200458
-9;Hernals, Wattgasse;3;60201200
-9;Hernals, Wattgasse;4;60200440
-9;Hernals, Wattgasse;5;60200197
-9;Hernals, Wattgasse;6;60200704
-9;Hernals, Wattgasse;7;60201374
-9;Hernals, Wattgasse;8;60200602
-9;Hernals, Wattgasse;9;60201115
-9;Hernals, Wattgasse;10;60200508
+9;Hernals, Wattgasse;0;60201446
+9;Hernals, Wattgasse;1;60201210
+9;Hernals, Wattgasse;2;60200393
+9;Hernals, Wattgasse;3;60201526
+9;Hernals, Wattgasse;4;60201272
+9;Hernals, Wattgasse;5;60201426
+9;Hernals, Wattgasse;6;60200149
+9;Hernals, Wattgasse;7;60200276
+9;Hernals, Wattgasse;8;60201115
+9;Hernals, Wattgasse;9;60200508
 9;Westbahnhof;0;60201446
 9;Westbahnhof;1;60201210
 9;Westbahnhof;2;60200393
@@ -7087,24 +5364,6 @@ line;headsign;seq;diva
 95A;Aspern Nord;25;60201808
 95A;Aspern Nord;26;60200862
 95A;Aspern Nord;27;60200910
-95A;Erzherzog-Karl-Straße;0;60200910
-95A;Erzherzog-Karl-Straße;1;60200862
-95A;Erzherzog-Karl-Straße;2;60201809
-95A;Erzherzog-Karl-Straße;3;60200720
-95A;Erzherzog-Karl-Straße;4;60201258
-95A;Erzherzog-Karl-Straße;5;60201004
-95A;Erzherzog-Karl-Straße;6;60200596
-95A;Erzherzog-Karl-Straße;7;60201922
-95A;Erzherzog-Karl-Straße;8;60201048
-95A;Erzherzog-Karl-Straße;9;60201681
-95A;Erzherzog-Karl-Straße;10;60200403
-95A;Erzherzog-Karl-Straße;11;60200896
-95A;Erzherzog-Karl-Straße;12;60200531
-95A;Erzherzog-Karl-Straße;13;60200530
-95A;Erzherzog-Karl-Straße;14;60200528
-95A;Erzherzog-Karl-Straße;15;60201435
-95A;Erzherzog-Karl-Straße;16;60200387
-95A;Erzherzog-Karl-Straße;17;60200288
 95A;Großer Biberhaufen;0;60200910
 95A;Großer Biberhaufen;1;60200862
 95A;Großer Biberhaufen;2;60201809
@@ -7157,24 +5416,6 @@ line;headsign;seq;diva
 95B;Hausfeldstraße;7;60200038
 95B;Hausfeldstraße;8;60200039
 95B;Hausfeldstraße;9;60200487
-95B;Hirschstetten;0;60200487
-95B;Hirschstetten;1;60200039
-95B;Hirschstetten;2;60200038
-95B;Hirschstetten;3;60201048
-95B;Hirschstetten;4;60201681
-95B;Hirschstetten;5;60200403
-95B;Hirschstetten;6;60200896
-95B;Hirschstetten;7;60200531
-95B;Hirschstetten;8;60200532
-95B;Hirschstetten Ort;0;60200487
-95B;Hirschstetten Ort;1;60200039
-95B;Hirschstetten Ort;2;60200038
-95B;Hirschstetten Ort;3;60201048
-95B;Hirschstetten Ort;4;60201681
-95B;Hirschstetten Ort;5;60200403
-95B;Hirschstetten Ort;6;60200896
-95B;Hirschstetten Ort;7;60200531
-95B;Hirschstetten Ort;8;60200530
 96A;Erzherzog-Karl-Straße;0;60201164
 96A;Erzherzog-Karl-Straße;1;60201163
 96A;Erzherzog-Karl-Straße;2;60200649
@@ -7373,15 +5614,13 @@ line;headsign;seq;diva
 9A;Meidling Hauptstraße;7;60200028
 9A;Meidling Hauptstraße;8;60201126
 9A;Meidling Hauptstraße;9;60200863
-BB;Aßmayergasse;0;60200759
-BB;Aßmayergasse;1;60200918
-BB;Aßmayergasse;2;60200585
-BB;Aßmayergasse;3;60200444
-BB;Aßmayergasse;4;60201214
-BB;Aßmayergasse;5;60201160
-BB;Aßmayergasse;6;60201015
-BB;Aßmayergasse;7;60200865
-BB;Aßmayergasse;8;60200103
+BB;Aßmayergasse;0;60200585
+BB;Aßmayergasse;1;60200444
+BB;Aßmayergasse;2;60201214
+BB;Aßmayergasse;3;60201160
+BB;Aßmayergasse;4;60201015
+BB;Aßmayergasse;5;60200865
+BB;Aßmayergasse;6;60200103
 BB;Baden Josefsplatz;0;60200975
 BB;Baden Josefsplatz;1;60201094
 BB;Baden Josefsplatz;2;60200996
@@ -7402,9 +5641,24 @@ BB;Baden Josefsplatz;16;60200444
 BB;Baden Josefsplatz;17;60200585
 BB;Baden Josefsplatz;18;60200918
 BB;Baden Josefsplatz;19;60200759
-BB;Inzersdorf Lokalbahn;0;60200759
-BB;Inzersdorf Lokalbahn;1;60200918
-BB;Inzersdorf Lokalbahn;2;60200585
+BB;Inzersdorf Lokalbahn;0;60200975
+BB;Inzersdorf Lokalbahn;1;60201094
+BB;Inzersdorf Lokalbahn;2;60200996
+BB;Inzersdorf Lokalbahn;3;60200859
+BB;Inzersdorf Lokalbahn;4;60200604
+BB;Inzersdorf Lokalbahn;5;60200755
+BB;Inzersdorf Lokalbahn;6;60200689
+BB;Inzersdorf Lokalbahn;7;60200849
+BB;Inzersdorf Lokalbahn;8;60200267
+BB;Inzersdorf Lokalbahn;9;60200844
+BB;Inzersdorf Lokalbahn;10;60200368
+BB;Inzersdorf Lokalbahn;11;60200103
+BB;Inzersdorf Lokalbahn;12;60200865
+BB;Inzersdorf Lokalbahn;13;60201015
+BB;Inzersdorf Lokalbahn;14;60201160
+BB;Inzersdorf Lokalbahn;15;60201214
+BB;Inzersdorf Lokalbahn;16;60200444
+BB;Inzersdorf Lokalbahn;17;60200585
 BB;Oper;0;60200759
 BB;Oper;1;60200918
 BB;Oper;2;60200585
@@ -7426,26 +5680,6 @@ BB;Oper;17;60200996
 BB;Oper;18;60201094
 BB;Oper;19;60200657
 BB;Oper;20;60200975
-BB;Vösendorf Siebenhirten;0;60200975
-BB;Vösendorf Siebenhirten;1;60201094
-BB;Vösendorf Siebenhirten;2;60200996
-BB;Vösendorf Siebenhirten;3;60200859
-BB;Vösendorf Siebenhirten;4;60200604
-BB;Vösendorf Siebenhirten;5;60200755
-BB;Vösendorf Siebenhirten;6;60200689
-BB;Vösendorf Siebenhirten;7;60200849
-BB;Vösendorf Siebenhirten;8;60200267
-BB;Vösendorf Siebenhirten;9;60200844
-BB;Vösendorf Siebenhirten;10;60200368
-BB;Vösendorf Siebenhirten;11;60200103
-BB;Vösendorf Siebenhirten;12;60200865
-BB;Vösendorf Siebenhirten;13;60201015
-BB;Vösendorf Siebenhirten;14;60201160
-BB;Vösendorf Siebenhirten;15;60201214
-BB;Vösendorf Siebenhirten;16;60200444
-BB;Vösendorf Siebenhirten;17;60200585
-BB;Vösendorf Siebenhirten;18;60200918
-BB;Vösendorf Siebenhirten;19;60200759
 BB;Wiener Neudorf;0;60200975
 BB;Wiener Neudorf;1;60201094
 BB;Wiener Neudorf;2;60200996
@@ -7508,21 +5742,6 @@ D;Augasse;7;60201068
 D;Augasse;8;60201062
 D;Augasse;9;60200786
 D;Augasse;10;60200099
-D;Börse;0;60201910
-D;Börse;1;60201912
-D;Börse;2;60201016
-D;Börse;3;60200905
-D;Börse;4;60201346
-D;Börse;5;60201173
-D;Börse;6;60201025
-D;Börse;7;60200446
-D;Börse;8;60201193
-D;Börse;9;60200975
-D;Börse;10;60200190
-D;Börse;11;60200246
-D;Börse;12;60200192
-D;Börse;13;60201184
-D;Börse;14;60200195
 D;Fickeysstraße;0;60201910
 D;Fickeysstraße;1;60200382
 D;Fickeysstraße;2;60200484
@@ -7566,31 +5785,6 @@ D;Nußdorf, Beethovengang;27;60200428
 D;Nußdorf, Beethovengang;28;60201231
 D;Nußdorf, Beethovengang;29;60200948
 D;Nußdorf, Beethovengang;30;60200116
-D;Schwarzenbergplatz;0;60201910
-D;Schwarzenbergplatz;1;60201912
-D;Schwarzenbergplatz;2;60201016
-D;Schwarzenbergplatz;3;60200905
-D;Schwarzenbergplatz;4;60201346
-D;Schwarzenbergplatz;5;60201173
-D;Schwarzenbergplatz;6;60201025
-D;Schwarzenbergplatz;7;60200446
-D;Schwarzenbergplatz;8;60201193
-E3;Breitensee;0;60201468
-E3;Breitensee;1;60201413
-E3;Breitensee;2;60200458
-E3;Breitensee;3;60201200
-E3;Breitensee;4;60200556
-E3;Breitensee;5;60200606
-E3;Breitensee;6;60201035
-E3;Breitensee;7;60200166
-E3;Westbahnhof;0;60200166
-E3;Westbahnhof;1;60201035
-E3;Westbahnhof;2;60200606
-E3;Westbahnhof;3;60200556
-E3;Westbahnhof;4;60201200
-E3;Westbahnhof;5;60200458
-E3;Westbahnhof;6;60201413
-E3;Westbahnhof;7;60201468
 N17;Unterlaa;0;60200014
 N17;Unterlaa;1;60201327
 N17;Unterlaa;2;60201481
@@ -7606,160 +5800,6 @@ N17;Unterlaa;11;60200600
 N17;Unterlaa;12;60201411
 N17;Unterlaa;13;60200794
 N17;Unterlaa;14;60201409
-N20;Eßling Schule;0;60200260
-N20;Eßling Schule;1;60201135
-N20;Eßling Schule;2;60200102
-N20;Eßling Schule;3;60201495
-N20;Eßling Schule;4;60200548
-N20;Eßling Schule;5;60200699
-N20;Eßling Schule;6;60200943
-N20;Eßling Schule;7;60200050
-N20;Eßling Schule;8;60200334
-N20;Eßling Schule;9;60200551
-N20;Eßling Schule;10;60200369
-N20;Eßling Schule;11;60200607
-N20;Eßling Schule;12;60201141
-N20;Eßling Schule;13;60200633
-N20;Eßling Schule;14;60201313
-N20;Eßling Schule;15;60200627
-N20;Eßling Schule;16;60200238
-N20;Eßling Schule;17;60200568
-N20;Eßling Schule;18;60200236
-N20;Eßling Schule;19;60201031
-N20;Eßling Schule;20;60200288
-N20;Eßling Schule;21;60200701
-N20;Eßling Schule;22;60200749
-N20;Eßling Schule;23;60200473
-N20;Eßling Schule;24;60201278
-N20;Eßling Schule;25;60200778
-N20;Eßling Schule;26;60201631
-N20;Eßling Schule;27;60201247
-N20;Eßling Schule;28;60200811
-N20;Eßling Schule;29;60201143
-N20;Eßling Schule;30;60200337
-N20;Eßling Schule;31;60200751
-N20;Eßling Schule;32;60200682
-N20;Eßling Schule;33;60200297
-N20;Eßling, Stadtgrenze;0;60200260
-N20;Eßling, Stadtgrenze;1;60201135
-N20;Eßling, Stadtgrenze;2;60200102
-N20;Eßling, Stadtgrenze;3;60201495
-N20;Eßling, Stadtgrenze;4;60200548
-N20;Eßling, Stadtgrenze;5;60200699
-N20;Eßling, Stadtgrenze;6;60200943
-N20;Eßling, Stadtgrenze;7;60200050
-N20;Eßling, Stadtgrenze;8;60200334
-N20;Eßling, Stadtgrenze;9;60200551
-N20;Eßling, Stadtgrenze;10;60200369
-N20;Eßling, Stadtgrenze;11;60200607
-N20;Eßling, Stadtgrenze;12;60201141
-N20;Eßling, Stadtgrenze;13;60200633
-N20;Eßling, Stadtgrenze;14;60201313
-N20;Eßling, Stadtgrenze;15;60200627
-N20;Eßling, Stadtgrenze;16;60200238
-N20;Eßling, Stadtgrenze;17;60200568
-N20;Eßling, Stadtgrenze;18;60200236
-N20;Eßling, Stadtgrenze;19;60201031
-N20;Eßling, Stadtgrenze;20;60200288
-N20;Eßling, Stadtgrenze;21;60200701
-N20;Eßling, Stadtgrenze;22;60200749
-N20;Eßling, Stadtgrenze;23;60200473
-N20;Eßling, Stadtgrenze;24;60201278
-N20;Eßling, Stadtgrenze;25;60200778
-N20;Eßling, Stadtgrenze;26;60201631
-N20;Eßling, Stadtgrenze;27;60201247
-N20;Eßling, Stadtgrenze;28;60200811
-N20;Eßling, Stadtgrenze;29;60201143
-N20;Eßling, Stadtgrenze;30;60200337
-N20;Eßling, Stadtgrenze;31;60200751
-N20;Eßling, Stadtgrenze;32;60200682
-N20;Eßling, Stadtgrenze;33;60200297
-N20;Eßling, Stadtgrenze;34;60201662
-N20;Eßling, Stadtgrenze;35;60201026
-N20;Eßling, Stadtgrenze;36;60200281
-N20;Eßling, Stadtgrenze;37;60200441
-N20;Kagran;0;60200260
-N20;Kagran;1;60201135
-N20;Kagran;2;60200102
-N20;Kagran;3;60201495
-N20;Kagran;4;60200548
-N20;Kagran;5;60200699
-N20;Kagran;6;60200943
-N20;Kagran;7;60200050
-N20;Kagran;8;60200334
-N20;Kagran;9;60200551
-N20;Kagran;10;60200369
-N20;Kagran;11;60200607
-N20;Kagran;12;60201141
-N20;Kagran;13;60200633
-N20;Kagran;14;60201313
-N20;Kagran;15;60200627
-N20;Strebersdorf, Meriangasse;0;60200441
-N20;Strebersdorf, Meriangasse;1;60200281
-N20;Strebersdorf, Meriangasse;2;60201026
-N20;Strebersdorf, Meriangasse;3;60201662
-N20;Strebersdorf, Meriangasse;4;60200297
-N20;Strebersdorf, Meriangasse;5;60200682
-N20;Strebersdorf, Meriangasse;6;60200751
-N20;Strebersdorf, Meriangasse;7;60200337
-N20;Strebersdorf, Meriangasse;8;60201143
-N20;Strebersdorf, Meriangasse;9;60200811
-N20;Strebersdorf, Meriangasse;10;60201247
-N20;Strebersdorf, Meriangasse;11;60200089
-N20;Strebersdorf, Meriangasse;12;60201631
-N20;Strebersdorf, Meriangasse;13;60201630
-N20;Strebersdorf, Meriangasse;14;60200778
-N20;Strebersdorf, Meriangasse;15;60201278
-N20;Strebersdorf, Meriangasse;16;60200473
-N20;Strebersdorf, Meriangasse;17;60200749
-N20;Strebersdorf, Meriangasse;18;60200701
-N20;Strebersdorf, Meriangasse;19;60200288
-N20;Strebersdorf, Meriangasse;20;60201031
-N20;Strebersdorf, Meriangasse;21;60200236
-N20;Strebersdorf, Meriangasse;22;60200568
-N20;Strebersdorf, Meriangasse;23;60200134
-N20;Strebersdorf, Meriangasse;24;60200238
-N20;Strebersdorf, Meriangasse;25;60200627
-N20;Strebersdorf, Meriangasse;26;60201313
-N20;Strebersdorf, Meriangasse;27;60200633
-N20;Strebersdorf, Meriangasse;28;60201141
-N20;Strebersdorf, Meriangasse;29;60200607
-N20;Strebersdorf, Meriangasse;30;60200369
-N20;Strebersdorf, Meriangasse;31;60200551
-N20;Strebersdorf, Meriangasse;32;60200334
-N20;Strebersdorf, Meriangasse;33;60200050
-N20;Strebersdorf, Meriangasse;34;60200943
-N20;Strebersdorf, Meriangasse;35;60200699
-N20;Strebersdorf, Meriangasse;36;60200548
-N20;Strebersdorf, Meriangasse;37;60201495
-N20;Strebersdorf, Meriangasse;38;60200102
-N20;Strebersdorf, Meriangasse;39;60201135
-N20;Strebersdorf, Meriangasse;40;60200260
-N23;Hausfeldstraße;0;60200633
-N23;Hausfeldstraße;1;60200716
-N23;Hausfeldstraße;2;60200008
-N23;Hausfeldstraße;3;60201027
-N23;Hausfeldstraße;4;60201360
-N23;Hausfeldstraße;5;60200530
-N23;Hausfeldstraße;6;60200531
-N23;Hausfeldstraße;7;60200896
-N23;Hausfeldstraße;8;60200403
-N23;Hausfeldstraße;9;60201048
-N23;Hausfeldstraße;10;60200038
-N23;Hausfeldstraße;11;60200039
-N23;Hausfeldstraße;12;60200487
-N23;Kagraner Platz;0;60200487
-N23;Kagraner Platz;1;60200039
-N23;Kagraner Platz;2;60200090
-N23;Kagraner Platz;3;60200403
-N23;Kagraner Platz;4;60200896
-N23;Kagraner Platz;5;60200531
-N23;Kagraner Platz;6;60200530
-N23;Kagraner Platz;7;60201360
-N23;Kagraner Platz;8;60201027
-N23;Kagraner Platz;9;60200008
-N23;Kagraner Platz;10;60200716
-N23;Kagraner Platz;11;60200633
 N24;Am Heidjöchl;0;60200633
 N24;Am Heidjöchl;1;60200716
 N24;Am Heidjöchl;2;60200008
@@ -7786,35 +5826,6 @@ N24;Kagraner Platz;10;60201539
 N24;Kagraner Platz;11;60200839
 N24;Kagraner Platz;12;60200716
 N24;Kagraner Platz;13;60200633
-N25;Schwedenplatz;0;60201859
-N25;Schwedenplatz;1;60200748
-N25;Schwedenplatz;2;60200239
-N25;Schwedenplatz;3;60201151
-N25;Schwedenplatz;4;60200771
-N25;Schwedenplatz;5;60201216
-N25;Schwedenplatz;6;60201657
-N25;Schwedenplatz;7;60200155
-N25;Schwedenplatz;8;60201050
-N25;Schwedenplatz;9;60200785
-N25;Schwedenplatz;10;60200955
-N25;Schwedenplatz;11;60200572
-N25;Schwedenplatz;12;60201674
-N25;Schwedenplatz;13;60201673
-N25;Schwedenplatz;14;60201860
-N25;Schwedenplatz;15;60200632
-N25;Schwedenplatz;16;60200633
-N25;Schwedenplatz;17;60201313
-N25;Schwedenplatz;18;60200627
-N25;Schwedenplatz;19;60200238
-N25;Schwedenplatz;20;60200631
-N25;Schwedenplatz;21;60200031
-N25;Schwedenplatz;22;60200618
-N25;Schwedenplatz;23;60200641
-N25;Schwedenplatz;24;60200234
-N25;Schwedenplatz;25;60201433
-N25;Schwedenplatz;26;60201040
-N25;Schwedenplatz;27;60200916
-N25;Schwedenplatz;28;60201198
 N29;Floridsdorf;0;60201497
 N29;Floridsdorf;1;60201071
 N29;Floridsdorf;2;60200513
@@ -7941,24 +5952,25 @@ N35;Nußdorfer Straße;14;60200376
 N35;Nußdorfer Straße;15;60200474
 N35;Nußdorfer Straße;16;60200405
 N35;Nußdorfer Straße;17;60200950
-N35;Salmannsdorf;0;60200950
-N35;Salmannsdorf;1;60201462
-N35;Salmannsdorf;2;60201509
-N35;Salmannsdorf;3;60200474
-N35;Salmannsdorf;4;60200376
-N35;Salmannsdorf;5;60200723
-N35;Salmannsdorf;6;60200336
-N35;Salmannsdorf;7;60201108
-N35;Salmannsdorf;8;60200714
-N35;Salmannsdorf;9;60200443
-N35;Salmannsdorf;10;60200404
-N35;Salmannsdorf;11;60200648
-N35;Salmannsdorf;12;60201336
-N35;Salmannsdorf;13;60200687
-N35;Salmannsdorf;14;60200010
-N35;Salmannsdorf;15;60200931
-N35;Salmannsdorf;16;60200206
-N35;Salmannsdorf;17;60201142
+N35;Salmannsdorf;0;60201062
+N35;Salmannsdorf;1;60200950
+N35;Salmannsdorf;2;60201462
+N35;Salmannsdorf;3;60201509
+N35;Salmannsdorf;4;60200474
+N35;Salmannsdorf;5;60200376
+N35;Salmannsdorf;6;60200723
+N35;Salmannsdorf;7;60200336
+N35;Salmannsdorf;8;60201108
+N35;Salmannsdorf;9;60200714
+N35;Salmannsdorf;10;60200443
+N35;Salmannsdorf;11;60200404
+N35;Salmannsdorf;12;60200648
+N35;Salmannsdorf;13;60201336
+N35;Salmannsdorf;14;60200687
+N35;Salmannsdorf;15;60200010
+N35;Salmannsdorf;16;60200931
+N35;Salmannsdorf;17;60200206
+N35;Salmannsdorf;18;60201142
 N36;Nußdorf;0;60200950
 N36;Nußdorf;1;60200786
 N36;Nußdorf;2;60201062
@@ -8015,43 +6027,6 @@ N38;Schottentor;12;60200371
 N38;Schottentor;13;60200112
 N38;Schottentor;14;60201169
 N38;Schottentor;15;60201184
-N41;Pötzleinsdorf;0;60201184
-N41;Pötzleinsdorf;1;60201197
-N41;Pötzleinsdorf;2;60201288
-N41;Pötzleinsdorf;3;60201510
-N41;Pötzleinsdorf;4;60200732
-N41;Pötzleinsdorf;5;60200843
-N41;Pötzleinsdorf;6;60200101
-N41;Pötzleinsdorf;7;60201461
-N41;Pötzleinsdorf;8;60200393
-N41;Pötzleinsdorf;9;60201397
-N41;Pötzleinsdorf;10;60200287
-N41;Pötzleinsdorf;11;60201202
-N41;Pötzleinsdorf;12;60201056
-N41;Schottentor;0;60201056
-N41;Schottentor;1;60201202
-N41;Schottentor;2;60200287
-N41;Schottentor;3;60201397
-N41;Schottentor;4;60200393
-N41;Schottentor;5;60201461
-N41;Schottentor;6;60200101
-N41;Schottentor;7;60200843
-N41;Schottentor;8;60200732
-N41;Schottentor;9;60201510
-N41;Schottentor;10;60201288
-N41;Schottentor;11;60201226
-N41;Schottentor;12;60201197
-N41;Schottentor;13;60201184
-N43;Hernals, Wattgasse;0;60201184
-N43;Hernals, Wattgasse;1;60200742
-N43;Hernals, Wattgasse;2;60200747
-N43;Hernals, Wattgasse;3;60201267
-N43;Hernals, Wattgasse;4;60200178
-N43;Hernals, Wattgasse;5;60200027
-N43;Hernals, Wattgasse;6;60200988
-N43;Hernals, Wattgasse;7;60200276
-N43;Hernals, Wattgasse;8;60201115
-N43;Hernals, Wattgasse;9;60200508
 N43;Neuwaldegg;0;60201184
 N43;Neuwaldegg;1;60200742
 N43;Neuwaldegg;2;60200747
@@ -8082,157 +6057,6 @@ N43;Schottentor;11;60201267
 N43;Schottentor;12;60200747
 N43;Schottentor;13;60200742
 N43;Schottentor;14;60201184
-N46;Joachimsthalerplatz;0;60200975
-N46;Joachimsthalerplatz;1;60200246
-N46;Joachimsthalerplatz;2;60200777
-N46;Joachimsthalerplatz;3;60201340
-N46;Joachimsthalerplatz;4;60201181
-N46;Joachimsthalerplatz;5;60201372
-N46;Joachimsthalerplatz;6;60200172
-N46;Joachimsthalerplatz;7;60200783
-N46;Joachimsthalerplatz;8;60201374
-N46;Joachimsthalerplatz;9;60201190
-N46;Joachimsthalerplatz;10;60200981
-N46;Joachimsthalerplatz;11;60200840
-N46;Joachimsthalerplatz;12;60201489
-N46;Joachimsthalerplatz;13;60200597
-N46;Oper/Karlsplatz;0;60201049
-N46;Oper/Karlsplatz;1;60201065
-N46;Oper/Karlsplatz;2;60201439
-N46;Oper/Karlsplatz;3;60201691
-N46;Oper/Karlsplatz;4;60200597
-N46;Oper/Karlsplatz;5;60201489
-N46;Oper/Karlsplatz;6;60201303
-N46;Oper/Karlsplatz;7;60200981
-N46;Oper/Karlsplatz;8;60201190
-N46;Oper/Karlsplatz;9;60201374
-N46;Oper/Karlsplatz;10;60200783
-N46;Oper/Karlsplatz;11;60200172
-N46;Oper/Karlsplatz;12;60201372
-N46;Oper/Karlsplatz;13;60201181
-N46;Oper/Karlsplatz;14;60201340
-N46;Oper/Karlsplatz;15;60200777
-N46;Oper/Karlsplatz;16;60201430
-N46;Oper/Karlsplatz;17;60200835
-N46;Oper/Karlsplatz;18;60200657
-N46;Oper/Karlsplatz;19;60200975
-N46;Otto-Wagner-Areal;0;60200975
-N46;Otto-Wagner-Areal;1;60200246
-N46;Otto-Wagner-Areal;2;60200777
-N46;Otto-Wagner-Areal;3;60201340
-N46;Otto-Wagner-Areal;4;60201181
-N46;Otto-Wagner-Areal;5;60201372
-N46;Otto-Wagner-Areal;6;60200172
-N46;Otto-Wagner-Areal;7;60200783
-N46;Otto-Wagner-Areal;8;60201374
-N46;Otto-Wagner-Areal;9;60201190
-N46;Otto-Wagner-Areal;10;60200981
-N46;Otto-Wagner-Areal;11;60200840
-N46;Otto-Wagner-Areal;12;60201489
-N46;Otto-Wagner-Areal;13;60200597
-N46;Otto-Wagner-Areal;14;60201691
-N46;Otto-Wagner-Areal;15;60201439
-N46;Otto-Wagner-Areal;16;60201188
-N46;Otto-Wagner-Areal;17;60201082
-N46;Otto-Wagner-Areal;18;60201049
-N49;Herzmanskystraße;0;60201035
-N49;Herzmanskystraße;1;60200166
-N49;Herzmanskystraße;2;60200780
-N49;Herzmanskystraße;3;60200472
-N49;Herzmanskystraße;4;60201014
-N49;Herzmanskystraße;5;60201438
-N49;Herzmanskystraße;6;60200534
-N49;Herzmanskystraße;7;60200358
-N49;Herzmanskystraße;8;60201613
-N49;Herzmanskystraße;9;60201789
-N49;Herzmanskystraße;10;60200560
-N49;Herzmanskystraße;11;60200123
-N49;Herzmanskystraße;12;60200184
-N49;Herzmanskystraße;13;60201501
-N49;Herzmanskystraße;14;60201416
-N49;Herzmanskystraße;15;60201146
-N49;Herzmanskystraße;16;60201482
-N49;Herzmanskystraße;17;60201855
-N49;Herzmanskystraße;18;60200360
-N49;Herzmanskystraße;19;60200106
-N49;Herzmanskystraße;20;60201483
-N49;Herzmanskystraße;21;60202004
-N49;Hütteldorf, Bujattigasse;0;60200975
-N49;Hütteldorf, Bujattigasse;1;60201430
-N49;Hütteldorf, Bujattigasse;2;60201325
-N49;Hütteldorf, Bujattigasse;3;60201237
-N49;Hütteldorf, Bujattigasse;4;60201088
-N49;Hütteldorf, Bujattigasse;5;60201533
-N49;Hütteldorf, Bujattigasse;6;60200646
-N49;Hütteldorf, Bujattigasse;7;60201413
-N49;Hütteldorf, Bujattigasse;8;60201468
-N49;Hütteldorf, Bujattigasse;9;60201413
-N49;Hütteldorf, Bujattigasse;10;60200458
-N49;Hütteldorf, Bujattigasse;11;60201200
-N49;Hütteldorf, Bujattigasse;12;60200556
-N49;Hütteldorf, Bujattigasse;13;60200606
-N49;Hütteldorf, Bujattigasse;14;60201035
-N49;Hütteldorf, Bujattigasse;15;60200166
-N49;Hütteldorf, Bujattigasse;16;60200780
-N49;Hütteldorf, Bujattigasse;17;60200472
-N49;Hütteldorf, Bujattigasse;18;60201014
-N49;Hütteldorf, Bujattigasse;19;60201438
-N49;Hütteldorf, Bujattigasse;20;60200534
-N49;Hütteldorf, Bujattigasse;21;60200358
-N49;Hütteldorf, Bujattigasse;22;60201613
-N49;Hütteldorf, Bujattigasse;23;60201789
-N49;Hütteldorf, Bujattigasse;24;60200560
-N49;Hütteldorf, Bujattigasse;25;60200123
-N49;Hütteldorf, Bujattigasse;26;60200184
-N49;Hütteldorfer Straße;0;60202004
-N49;Hütteldorfer Straße;1;60200459
-N49;Hütteldorfer Straße;2;60200106
-N49;Hütteldorfer Straße;3;60200360
-N49;Hütteldorfer Straße;4;60201855
-N49;Hütteldorfer Straße;5;60201482
-N49;Hütteldorfer Straße;6;60201146
-N49;Hütteldorfer Straße;7;60201416
-N49;Hütteldorfer Straße;8;60201501
-N49;Hütteldorfer Straße;9;60200184
-N49;Hütteldorfer Straße;10;60200123
-N49;Hütteldorfer Straße;11;60200560
-N49;Hütteldorfer Straße;12;60201613
-N49;Hütteldorfer Straße;13;60200358
-N49;Hütteldorfer Straße;14;60200534
-N49;Hütteldorfer Straße;15;60201438
-N49;Hütteldorfer Straße;16;60201014
-N49;Hütteldorfer Straße;17;60200472
-N49;Hütteldorfer Straße;18;60200780
-N49;Hütteldorfer Straße;19;60200166
-N49;Hütteldorfer Straße;20;60201035
-N49;Oper/Karlsplatz;0;60200184
-N49;Oper/Karlsplatz;1;60200123
-N49;Oper/Karlsplatz;2;60200560
-N49;Oper/Karlsplatz;3;60201613
-N49;Oper/Karlsplatz;4;60200358
-N49;Oper/Karlsplatz;5;60200534
-N49;Oper/Karlsplatz;6;60201438
-N49;Oper/Karlsplatz;7;60201014
-N49;Oper/Karlsplatz;8;60200472
-N49;Oper/Karlsplatz;9;60200780
-N49;Oper/Karlsplatz;10;60200166
-N49;Oper/Karlsplatz;11;60201035
-N49;Oper/Karlsplatz;12;60200606
-N49;Oper/Karlsplatz;13;60200556
-N49;Oper/Karlsplatz;14;60201200
-N49;Oper/Karlsplatz;15;60200458
-N49;Oper/Karlsplatz;16;60201413
-N49;Oper/Karlsplatz;17;60201468
-N49;Oper/Karlsplatz;18;60201413
-N49;Oper/Karlsplatz;19;60200646
-N49;Oper/Karlsplatz;20;60201533
-N49;Oper/Karlsplatz;21;60201088
-N49;Oper/Karlsplatz;22;60201237
-N49;Oper/Karlsplatz;23;60201325
-N49;Oper/Karlsplatz;24;60201430
-N49;Oper/Karlsplatz;25;60200835
-N49;Oper/Karlsplatz;26;60200657
-N49;Oper/Karlsplatz;27;60200975
 N54;Ober St. Veit;0;60201468
 N54;Ober St. Veit;1;60201306
 N54;Ober St. Veit;2;60200712
@@ -8261,24 +6085,6 @@ N54;Westbahnhof;8;60201132
 N54;Westbahnhof;9;60200712
 N54;Westbahnhof;10;60200437
 N54;Westbahnhof;11;60201468
-N6;Enkplatz;0;60201468
-N6;Enkplatz;1;60200436
-N6;Enkplatz;2;60201725
-N6;Enkplatz;3;60200379
-N6;Enkplatz;4;60200077
-N6;Enkplatz;5;60200267
-N6;Enkplatz;6;60200849
-N6;Enkplatz;7;60201598
-N6;Enkplatz;8;60200914
-N6;Enkplatz;9;60201058
-N6;Enkplatz;10;60201095
-N6;Enkplatz;11;60200384
-N6;Enkplatz;12;60200001
-N6;Enkplatz;13;60201910
-N6;Enkplatz;14;60200382
-N6;Enkplatz;15;60200484
-N6;Enkplatz;16;60201263
-N6;Enkplatz;17;60200425
 N6;Enkplatz/Grillgasse;0;60201468
 N6;Enkplatz/Grillgasse;1;60200436
 N6;Enkplatz/Grillgasse;2;60201725
@@ -8316,101 +6122,6 @@ N6;Westbahnhof;15;60200077
 N6;Westbahnhof;16;60200379
 N6;Westbahnhof;17;60200436
 N6;Westbahnhof;18;60201468
-N60;Hietzing;0;60201105
-N60;Hietzing;1;60200637
-N60;Hietzing;2;60201695
-N60;Hietzing;3;60200095
-N60;Hietzing;4;60201107
-N60;Hietzing;5;60201127
-N60;Hietzing;6;60200854
-N60;Hietzing;7;60200343
-N60;Hietzing;8;60201255
-N60;Hietzing;9;60201100
-N60;Hietzing;10;60200504
-N60;Hietzing;11;60200539
-N60;Hietzing;12;60201283
-N60;Hietzing;13;60200589
-N60;Hietzing;14;60201304
-N60;Hietzing;15;60200408
-N60;Hietzing;16;60200233
-N60;Hietzing;17;60200520
-N60;Maurer Hauptplatz;0;60200975
-N60;Maurer Hauptplatz;1;60200190
-N60;Maurer Hauptplatz;2;60200246
-N60;Maurer Hauptplatz;3;60200192
-N60;Maurer Hauptplatz;4;60201184
-N60;Maurer Hauptplatz;5;60200195
-N60;Maurer Hauptplatz;6;60201182
-N60;Maurer Hauptplatz;7;60201198
-N60;Maurer Hauptplatz;8;60200245
-N60;Maurer Hauptplatz;9;60201193
-N60;Maurer Hauptplatz;10;60200975
-N60;Maurer Hauptplatz;11;60200657
-N60;Maurer Hauptplatz;12;60200670
-N60;Maurer Hauptplatz;13;60201018
-N60;Maurer Hauptplatz;14;60201659
-N60;Maurer Hauptplatz;15;60200827
-N60;Maurer Hauptplatz;16;60201725
-N60;Maurer Hauptplatz;17;60200820
-N60;Maurer Hauptplatz;18;60200863
-N60;Maurer Hauptplatz;19;60201211
-N60;Maurer Hauptplatz;20;60200520
-N60;Maurer Hauptplatz;21;60200233
-N60;Maurer Hauptplatz;22;60200408
-N60;Maurer Hauptplatz;23;60201304
-N60;Maurer Hauptplatz;24;60200589
-N60;Maurer Hauptplatz;25;60201283
-N60;Maurer Hauptplatz;26;60200539
-N60;Maurer Hauptplatz;27;60200504
-N60;Maurer Hauptplatz;28;60201100
-N60;Maurer Hauptplatz;29;60201255
-N60;Maurer Hauptplatz;30;60200343
-N60;Maurer Hauptplatz;31;60201417
-N60;Maurer Hauptplatz;32;60200854
-N60;Oper/Karlsplatz;0;60200854
-N60;Oper/Karlsplatz;1;60200343
-N60;Oper/Karlsplatz;2;60201255
-N60;Oper/Karlsplatz;3;60201100
-N60;Oper/Karlsplatz;4;60200504
-N60;Oper/Karlsplatz;5;60200539
-N60;Oper/Karlsplatz;6;60201283
-N60;Oper/Karlsplatz;7;60200589
-N60;Oper/Karlsplatz;8;60201304
-N60;Oper/Karlsplatz;9;60200408
-N60;Oper/Karlsplatz;10;60200233
-N60;Oper/Karlsplatz;11;60200520
-N60;Oper/Karlsplatz;12;60201176
-N60;Oper/Karlsplatz;13;60201211
-N60;Oper/Karlsplatz;14;60201118
-N60;Oper/Karlsplatz;15;60200863
-N60;Oper/Karlsplatz;16;60200820
-N60;Oper/Karlsplatz;17;60200706
-N60;Oper/Karlsplatz;18;60200379
-N60;Oper/Karlsplatz;19;60200883
-N60;Oper/Karlsplatz;20;60200041
-N60;Oper/Karlsplatz;21;60201085
-N60;Oper/Karlsplatz;22;60201018
-N60;Oper/Karlsplatz;23;60200670
-N60;Oper/Karlsplatz;24;60200193
-N60;Oper/Karlsplatz;25;60200975
-N60;Rodaun;0;60200520
-N60;Rodaun;1;60200233
-N60;Rodaun;2;60200408
-N60;Rodaun;3;60201304
-N60;Rodaun;4;60200589
-N60;Rodaun;5;60201283
-N60;Rodaun;6;60200539
-N60;Rodaun;7;60200504
-N60;Rodaun;8;60201100
-N60;Rodaun;9;60201255
-N60;Rodaun;10;60200343
-N60;Rodaun;11;60200854
-N60;Rodaun;12;60200852
-N60;Rodaun;13;60201127
-N60;Rodaun;14;60201107
-N60;Rodaun;15;60201656
-N60;Rodaun;16;60201492
-N60;Rodaun;17;60201105
 N61;Liesing;0;60201706
 N61;Liesing;1;60200647
 N61;Liesing;2;60200478
@@ -8453,88 +6164,6 @@ N62;Oper/Karlsplatz;25;60200996
 N62;Oper/Karlsplatz;26;60201094
 N62;Oper/Karlsplatz;27;60200657
 N62;Oper/Karlsplatz;28;60200975
-N65;Liesing;0;60201095
-N65;Liesing;1;60200086
-N65;Liesing;2;60200760
-N65;Liesing;3;60201393
-N65;Liesing;4;60201078
-N65;Liesing;5;60201140
-N65;Liesing;6;60201480
-N65;Liesing;7;60200365
-N65;Liesing;8;60200987
-N65;Liesing;9;60200986
-N65;Liesing;10;60200681
-N65;Liesing;11;60200960
-N65;Liesing;12;60200212
-N65;Liesing;13;60200183
-N65;Liesing;14;60200444
-N65;Liesing;15;60201857
-N65;Liesing;16;60200048
-N65;Liesing;17;60200674
-N65;Liesing;18;60201139
-N65;Liesing;19;60201799
-N65;Liesing;20;60200679
-N65;Liesing;21;60200421
-N65;Liesing;22;60200728
-N65;Liesing;23;60201935
-N65;Liesing;24;60200199
-N65;Liesing;25;60200174
-N65;Liesing;26;60200774
-N65;Liesing;27;60200247
-N65;Liesing;28;60200788
-N65;Quellenplatz;0;60200788
-N65;Quellenplatz;1;60200247
-N65;Quellenplatz;2;60200774
-N65;Quellenplatz;3;60200174
-N65;Quellenplatz;4;60200199
-N65;Quellenplatz;5;60201935
-N65;Quellenplatz;6;60200728
-N65;Quellenplatz;7;60200421
-N65;Quellenplatz;8;60200679
-N65;Quellenplatz;9;60201799
-N65;Quellenplatz;10;60201139
-N65;Quellenplatz;11;60200048
-N65;Quellenplatz;12;60201857
-N65;Quellenplatz;13;60200444
-N65;Quellenplatz;14;60200212
-N65;Quellenplatz;15;60200681
-N65;Quellenplatz;16;60200986
-N65;Quellenplatz;17;60200987
-N65;Quellenplatz;18;60200365
-N65;Quellenplatz;19;60201480
-N65;Quellenplatz;20;60201140
-N65;Quellenplatz;21;60201078
-N65;Quellenplatz;22;60201393
-N65;Quellenplatz;23;60200760
-N65;Quellenplatz;24;60200086
-N65;Quellenplatz;25;60201058
-N65;Reumannplatz;0;60200788
-N65;Reumannplatz;1;60200247
-N65;Reumannplatz;2;60200774
-N65;Reumannplatz;3;60200174
-N65;Reumannplatz;4;60200199
-N65;Reumannplatz;5;60201935
-N65;Reumannplatz;6;60200728
-N65;Reumannplatz;7;60200421
-N65;Reumannplatz;8;60200679
-N65;Reumannplatz;9;60201799
-N65;Reumannplatz;10;60201139
-N65;Reumannplatz;11;60200048
-N65;Reumannplatz;12;60201857
-N65;Reumannplatz;13;60200444
-N65;Reumannplatz;14;60200212
-N65;Reumannplatz;15;60200681
-N65;Reumannplatz;16;60200986
-N65;Reumannplatz;17;60200987
-N65;Reumannplatz;18;60200365
-N65;Reumannplatz;19;60201480
-N65;Reumannplatz;20;60201140
-N65;Reumannplatz;21;60201078
-N65;Reumannplatz;22;60201393
-N65;Reumannplatz;23;60200760
-N65;Reumannplatz;24;60200086
-N65;Reumannplatz;25;60201058
-N65;Reumannplatz;26;60201095
 N66;Liesing;0;60201095
 N66;Liesing;1;60200086
 N66;Liesing;2;60200760
@@ -8564,106 +6193,6 @@ N66;Liesing;25;60200214
 N66;Liesing;26;60200793
 N66;Liesing;27;60201125
 N66;Liesing;28;60200788
-N66;Oper/Karlsplatz;0;60200788
-N66;Oper/Karlsplatz;1;60200850
-N66;Oper/Karlsplatz;2;60200793
-N66;Oper/Karlsplatz;3;60200214
-N66;Oper/Karlsplatz;4;60201128
-N66;Oper/Karlsplatz;5;60200094
-N66;Oper/Karlsplatz;6;60200093
-N66;Oper/Karlsplatz;7;60200694
-N66;Oper/Karlsplatz;8;60200174
-N66;Oper/Karlsplatz;9;60200613
-N66;Oper/Karlsplatz;10;60201171
-N66;Oper/Karlsplatz;11;60200898
-N66;Oper/Karlsplatz;12;60201499
-N66;Oper/Karlsplatz;13;60201319
-N66;Oper/Karlsplatz;14;60201195
-N66;Oper/Karlsplatz;15;60201054
-N66;Oper/Karlsplatz;16;60201586
-N66;Oper/Karlsplatz;17;60201322
-N66;Oper/Karlsplatz;18;60201012
-N66;Oper/Karlsplatz;19;60200580
-N66;Oper/Karlsplatz;20;60200599
-N66;Oper/Karlsplatz;21;60200697
-N66;Oper/Karlsplatz;22;60201239
-N66;Oper/Karlsplatz;23;60200971
-N66;Oper/Karlsplatz;24;60201479
-N66;Oper/Karlsplatz;25;60201230
-N66;Oper/Karlsplatz;26;60201074
-N66;Oper/Karlsplatz;27;60200761
-N66;Oper/Karlsplatz;28;60200760
-N66;Oper/Karlsplatz;29;60200086
-N66;Oper/Karlsplatz;30;60201058
-N66;Oper/Karlsplatz;31;60200136
-N66;Oper/Karlsplatz;32;60201349
-N66;Oper/Karlsplatz;33;60200120
-N66;Oper/Karlsplatz;34;60201366
-N66;Oper/Karlsplatz;35;60201094
-N66;Oper/Karlsplatz;36;60200975
-N66;Reumannplatz;0;60200788
-N66;Reumannplatz;1;60200850
-N66;Reumannplatz;2;60200793
-N66;Reumannplatz;3;60200214
-N66;Reumannplatz;4;60201128
-N66;Reumannplatz;5;60200094
-N66;Reumannplatz;6;60200093
-N66;Reumannplatz;7;60200694
-N66;Reumannplatz;8;60200174
-N66;Reumannplatz;9;60200613
-N66;Reumannplatz;10;60201171
-N66;Reumannplatz;11;60200898
-N66;Reumannplatz;12;60201499
-N66;Reumannplatz;13;60201319
-N66;Reumannplatz;14;60201195
-N66;Reumannplatz;15;60201054
-N66;Reumannplatz;16;60201586
-N66;Reumannplatz;17;60201322
-N66;Reumannplatz;18;60201012
-N66;Reumannplatz;19;60200580
-N66;Reumannplatz;20;60200599
-N66;Reumannplatz;21;60200697
-N66;Reumannplatz;22;60201239
-N66;Reumannplatz;23;60200971
-N66;Reumannplatz;24;60201479
-N66;Reumannplatz;25;60201230
-N66;Reumannplatz;26;60201074
-N66;Reumannplatz;27;60200761
-N66;Reumannplatz;28;60200760
-N66;Reumannplatz;29;60201191
-N66;Reumannplatz;30;60201573
-N66;Reumannplatz;31;60201095
-N67;Altes Landgut;0;60200581
-N67;Altes Landgut;1;60201239
-N67;Altes Landgut;2;60200971
-N67;Altes Landgut;3;60200432
-N67;Altes Landgut;4;60201342
-N67;Altes Landgut;5;60200524
-N67;Altes Landgut;6;60201481
-N67;Altes Landgut;7;60201327
-N67;Altes Landgut;8;60200014
-N67;Altes Landgut;9;60200033
-N67;Inzersdorf, Großmarkt;0;60200033
-N67;Inzersdorf, Großmarkt;1;60200014
-N67;Inzersdorf, Großmarkt;2;60201327
-N67;Inzersdorf, Großmarkt;3;60201481
-N67;Inzersdorf, Großmarkt;4;60200524
-N67;Inzersdorf, Großmarkt;5;60201342
-N67;Inzersdorf, Großmarkt;6;60200432
-N67;Inzersdorf, Großmarkt;7;60200971
-N67;Inzersdorf, Großmarkt;8;60201239
-N67;Inzersdorf, Großmarkt;9;60200697
-N67;Inzersdorf, Großmarkt;10;60200599
-N67;Inzersdorf, Großmarkt;11;60201722
-N67;Inzersdorf, Großmarkt;12;60201370
-N67;Inzersdorf, Großmarkt;13;60201625
-N67;Inzersdorf, Großmarkt;14;60201626
-N67;Inzersdorf, Großmarkt;15;60200228
-N67;Inzersdorf, Großmarkt;16;60200722
-N67;Inzersdorf, Großmarkt;17;60201742
-N67;Inzersdorf, Großmarkt;18;60201775
-N67;Inzersdorf, Großmarkt;19;60201869
-N67;Inzersdorf, Großmarkt;20;60200581
 N68;Oberlaa;0;60201058
 N68;Oberlaa;1;60201095
 N68;Oberlaa;2;60201441
@@ -8690,159 +6219,45 @@ N68;Quellenplatz;8;60201787
 N68;Quellenplatz;9;60200272
 N68;Quellenplatz;10;60201095
 N68;Quellenplatz;11;60201058
-N71;Kaiserebersdorf, Zinnergasse;0;60200975
-N71;Kaiserebersdorf, Zinnergasse;1;60201193
-N71;Kaiserebersdorf, Zinnergasse;2;60201407
-N71;Kaiserebersdorf, Zinnergasse;3;60201091
-N71;Kaiserebersdorf, Zinnergasse;4;60200688
-N71;Kaiserebersdorf, Zinnergasse;5;60200461
-N71;Kaiserebersdorf, Zinnergasse;6;60201425
-N71;Kaiserebersdorf, Zinnergasse;7;60200805
-N71;Kaiserebersdorf, Zinnergasse;8;60200885
-N71;Kaiserebersdorf, Zinnergasse;9;60200399
-N71;Kaiserebersdorf, Zinnergasse;10;60200702
-N71;Kaiserebersdorf, Zinnergasse;11;60200425
-N71;Kaiserebersdorf, Zinnergasse;12;60201260
-N71;Kaiserebersdorf, Zinnergasse;13;60200314
-N71;Kaiserebersdorf, Zinnergasse;14;60201463
-N71;Kaiserebersdorf, Zinnergasse;15;60200332
-N71;Kaiserebersdorf, Zinnergasse;16;60200040
-N71;Kaiserebersdorf, Zinnergasse;17;60200571
-N71;Kaiserebersdorf, Zinnergasse;18;60202006
-N71;Kaiserebersdorf, Zinnergasse;19;60200270
-N71;Kaiserebersdorf, Zinnergasse;20;60200684
-N71;Kaiserebersdorf, Zinnergasse;21;60200991
-N71;Kaiserebersdorf, Zinnergasse;22;60200469
-N71;Kaiserebersdorf, Zinnergasse;23;60200902
-N71;Kaiserebersdorf, Zinnergasse;24;60200639
-N71;Oper/Karlsplatz;0;60200639
-N71;Oper/Karlsplatz;1;60201418
-N71;Oper/Karlsplatz;2;60201671
-N71;Oper/Karlsplatz;3;60201684
-N71;Oper/Karlsplatz;4;60200294
-N71;Oper/Karlsplatz;5;60201525
-N71;Oper/Karlsplatz;6;60201699
-N71;Oper/Karlsplatz;7;60201523
-N71;Oper/Karlsplatz;8;60200167
-N71;Oper/Karlsplatz;9;60201472
-N71;Oper/Karlsplatz;10;60200638
-N71;Oper/Karlsplatz;11;60200270
-N71;Oper/Karlsplatz;12;60202006
-N71;Oper/Karlsplatz;13;60200571
-N71;Oper/Karlsplatz;14;60200040
-N71;Oper/Karlsplatz;15;60200332
-N71;Oper/Karlsplatz;16;60201463
-N71;Oper/Karlsplatz;17;60200314
-N71;Oper/Karlsplatz;18;60201260
-N71;Oper/Karlsplatz;19;60200425
-N71;Oper/Karlsplatz;20;60200702
-N71;Oper/Karlsplatz;21;60200399
-N71;Oper/Karlsplatz;22;60200885
-N71;Oper/Karlsplatz;23;60200805
-N71;Oper/Karlsplatz;24;60201425
-N71;Oper/Karlsplatz;25;60200461
-N71;Oper/Karlsplatz;26;60200688
-N71;Oper/Karlsplatz;27;60201091
-N71;Oper/Karlsplatz;28;60201407
-N71;Oper/Karlsplatz;29;60201193
-N71;Oper/Karlsplatz;30;60200975
-N71;Skodagasse;0;60200639
-N71;Skodagasse;1;60201418
-N71;Skodagasse;2;60201671
-N71;Skodagasse;3;60201684
-N71;Skodagasse;4;60200294
-N71;Skodagasse;5;60201525
-N71;Skodagasse;6;60201699
-N71;Skodagasse;7;60201523
-N71;Skodagasse;8;60200167
-N71;Skodagasse;9;60201472
-N71;Skodagasse;10;60200638
-N71;Skodagasse;11;60200270
-N71;Skodagasse;12;60202006
-N71;Skodagasse;13;60200571
-N71;Skodagasse;14;60200040
-N71;Skodagasse;15;60200332
-N71;Skodagasse;16;60201463
-N71;Skodagasse;17;60200314
-N71;Skodagasse;18;60201260
-N71;Skodagasse;19;60200425
-N71;Skodagasse;20;60200702
-N71;Skodagasse;21;60200399
-N71;Skodagasse;22;60200885
-N71;Skodagasse;23;60200805
-N71;Skodagasse;24;60201425
-N71;Skodagasse;25;60200461
-N71;Skodagasse;26;60200688
-N71;Skodagasse;27;60201091
-N71;Skodagasse;28;60201407
-N71;Skodagasse;29;60201193
-N71;Skodagasse;30;60200975
-N71;Skodagasse;31;60200193
-N71;Skodagasse;32;60201168
-N71;Skodagasse;33;60201047
-N71;Skodagasse;34;60201529
-N71;Skodagasse;35;60200829
-N71;Skodagasse;36;60201018
-N71;Skodagasse;37;60200293
-N71;Skodagasse;38;60200056
-N71;Skodagasse;39;60201088
-N71;Skodagasse;40;60200920
-N71;Skodagasse;41;60200664
-N71;Skodagasse;42;60201017
-N71;Skodagasse;43;60201375
-N71;Skodagasse;44;60200753
-N71;Skodagasse;45;60201267
-N75;Gasometer;0;60200975
-N75;Gasometer;1;60201193
-N75;Gasometer;2;60200743
-N75;Gasometer;3;60201471
-N75;Gasometer;4;60201104
-N75;Gasometer;5;60200993
-N75;Gasometer;6;60200075
-N75;Gasometer;7;60200653
-N75;Gasometer;8;60200765
-N75;Gasometer;9;60200283
-N75;Gasometer;10;60201769
-N75;Gasometer;11;60200289
-N75;Gasometer;12;60201770
-N75;Gasometer;13;60201749
-N75;Oper/Karlsplatz;0;60201749
-N75;Oper/Karlsplatz;1;60201770
-N75;Oper/Karlsplatz;2;60200289
-N75;Oper/Karlsplatz;3;60201769
-N75;Oper/Karlsplatz;4;60200283
-N75;Oper/Karlsplatz;5;60200765
-N75;Oper/Karlsplatz;6;60200653
-N75;Oper/Karlsplatz;7;60200075
-N75;Oper/Karlsplatz;8;60200993
-N75;Oper/Karlsplatz;9;60201104
-N75;Oper/Karlsplatz;10;60201471
-N75;Oper/Karlsplatz;11;60200743
-N75;Oper/Karlsplatz;12;60200245
-N75;Oper/Karlsplatz;13;60201193
-N75;Oper/Karlsplatz;14;60200975
-N81;Praterbrücke;0;60201040
-N81;Praterbrücke;1;60201421
-N81;Praterbrücke;2;60201009
-N81;Praterbrücke;3;60201892
-N81;Praterbrücke;4;60200274
-N81;Praterbrücke;5;60200974
-N81;Praterbrücke;6;60200733
-N81;Praterbrücke;7;60201894
-N81;Praterbrücke;8;60201895
-N81;Praterbrücke;9;60200282
-N81;Praterbrücke;10;60201039
-N81;Praterstern;0;60201039
-N81;Praterstern;1;60200282
-N81;Praterstern;2;60201895
-N81;Praterstern;3;60201894
-N81;Praterstern;4;60200733
-N81;Praterstern;5;60200974
-N81;Praterstern;6;60200274
-N81;Praterstern;7;60201892
-N81;Praterstern;8;60201009
-N81;Praterstern;9;60201421
-N81;Praterstern;10;60201040
+N71;Kaiserebersdorf, Zinnergasse;0;60201267
+N71;Kaiserebersdorf, Zinnergasse;1;60200753
+N71;Kaiserebersdorf, Zinnergasse;2;60201559
+N71;Kaiserebersdorf, Zinnergasse;3;60201340
+N71;Kaiserebersdorf, Zinnergasse;4;60200920
+N71;Kaiserebersdorf, Zinnergasse;5;60201088
+N71;Kaiserebersdorf, Zinnergasse;6;60200056
+N71;Kaiserebersdorf, Zinnergasse;7;60200662
+N71;Kaiserebersdorf, Zinnergasse;8;60200293
+N71;Kaiserebersdorf, Zinnergasse;9;60201018
+N71;Kaiserebersdorf, Zinnergasse;10;60200829
+N71;Kaiserebersdorf, Zinnergasse;11;60200517
+N71;Kaiserebersdorf, Zinnergasse;12;60201047
+N71;Kaiserebersdorf, Zinnergasse;13;60200193
+N71;Kaiserebersdorf, Zinnergasse;14;60200975
+N71;Kaiserebersdorf, Zinnergasse;15;60201193
+N71;Kaiserebersdorf, Zinnergasse;16;60201407
+N71;Kaiserebersdorf, Zinnergasse;17;60201091
+N71;Kaiserebersdorf, Zinnergasse;18;60200688
+N71;Kaiserebersdorf, Zinnergasse;19;60200461
+N71;Kaiserebersdorf, Zinnergasse;20;60201425
+N71;Kaiserebersdorf, Zinnergasse;21;60200805
+N71;Kaiserebersdorf, Zinnergasse;22;60200885
+N71;Kaiserebersdorf, Zinnergasse;23;60200399
+N71;Kaiserebersdorf, Zinnergasse;24;60200702
+N71;Kaiserebersdorf, Zinnergasse;25;60200425
+N71;Kaiserebersdorf, Zinnergasse;26;60201260
+N71;Kaiserebersdorf, Zinnergasse;27;60200314
+N71;Kaiserebersdorf, Zinnergasse;28;60201463
+N71;Kaiserebersdorf, Zinnergasse;29;60200332
+N71;Kaiserebersdorf, Zinnergasse;30;60200040
+N71;Kaiserebersdorf, Zinnergasse;31;60200571
+N71;Kaiserebersdorf, Zinnergasse;32;60202006
+N71;Kaiserebersdorf, Zinnergasse;33;60200270
+N71;Kaiserebersdorf, Zinnergasse;34;60200684
+N71;Kaiserebersdorf, Zinnergasse;35;60200991
+N71;Kaiserebersdorf, Zinnergasse;36;60200469
+N71;Kaiserebersdorf, Zinnergasse;37;60200902
+N71;Kaiserebersdorf, Zinnergasse;38;60200639
 O;Bruno-Marek-Allee;0;60201078
 O;Bruno-Marek-Allee;1;60201393
 O;Bruno-Marek-Allee;2;60200760
@@ -8866,15 +6281,6 @@ O;Bruno-Marek-Allee;19;60201040
 O;Bruno-Marek-Allee;20;60200941
 O;Bruno-Marek-Allee;21;60201918
 O;Bruno-Marek-Allee;22;60201919
-O;Quartier Belvedere;0;60201078
-O;Quartier Belvedere;1;60201393
-O;Quartier Belvedere;2;60200760
-O;Quartier Belvedere;3;60200086
-O;Quartier Belvedere;4;60201058
-O;Quartier Belvedere;5;60200136
-O;Quartier Belvedere;6;60200211
-O;Quartier Belvedere;7;60201349
-O;Quartier Belvedere;8;60201346
 O;Quellenplatz;0;60201078
 O;Quellenplatz;1;60201393
 O;Quellenplatz;2;60200760
@@ -8912,13 +6318,6 @@ O;Wexstraße;4;60200500
 O;Wexstraße;5;60200569
 O;Wexstraße;6;60201667
 O;Wexstraße;7;60201470
-SEV BB;Inzersdorf Lokalbahn;0;60201160
-SEV BB;Inzersdorf Lokalbahn;1;60200444
-SEV BB;Inzersdorf Lokalbahn;2;60200585
-SEV BB;Inzersdorf Lokalbahn;3;60201054
-SEV BB;Schedifkaplatz;0;60201054
-SEV BB;Schedifkaplatz;1;60200444
-SEV BB;Schedifkaplatz;2;60201160
 U1;Alaudagasse;0;60200769
 U1;Alaudagasse;1;60201859
 U1;Alaudagasse;2;60201858
@@ -8941,24 +6340,6 @@ U1;Alaudagasse;18;60201095
 U1;Alaudagasse;19;60201573
 U1;Alaudagasse;20;60200033
 U1;Alaudagasse;21;60200014
-U1;Kagraner Platz;0;60200014
-U1;Kagraner Platz;1;60200033
-U1;Kagraner Platz;2;60201573
-U1;Kagraner Platz;3;60201095
-U1;Kagraner Platz;4;60200666
-U1;Kagraner Platz;5;60201349
-U1;Kagraner Platz;6;60201366
-U1;Kagraner Platz;7;60200657
-U1;Kagraner Platz;8;60201320
-U1;Kagraner Platz;9;60201198
-U1;Kagraner Platz;10;60200916
-U1;Kagraner Platz;11;60201040
-U1;Kagraner Platz;12;60201433
-U1;Kagraner Platz;13;60200234
-U1;Kagraner Platz;14;60200641
-U1;Kagraner Platz;15;60200031
-U1;Kagraner Platz;16;60200627
-U1;Kagraner Platz;17;60200633
 U1;Leopoldau;0;60200949
 U1;Leopoldau;1;60201481
 U1;Leopoldau;2;60200014
@@ -9066,21 +6447,8 @@ U2;Seestadt;17;60201973
 U2;Seestadt;18;60200487
 U2;Seestadt;19;60200910
 U2;Seestadt;20;60200942
-U2E;Donaumarina;0;60201040
-U2E;Donaumarina;1;60201892
-U2E;Donaumarina;2;60201893
-U2E;Donaumarina;3;60201894
-U2E;Donaumarina;4;60200282
-U2E;Praterstern;0;60200282
-U2E;Praterstern;1;60201894
-U2E;Praterstern;2;60201893
-U2E;Praterstern;3;60201892
-U2E;Praterstern;4;60201040
-U3;Hütteldorfer Straße;0;60200981
-U3;Hütteldorfer Straße;1;60201317
-U3;Hütteldorfer Straße;2;60201035
 U3;Ottakring;0;60201260
-U3;Ottakring;1;60200425
+U3;Ottakring;1;60201757
 U3;Ottakring;2;60200399
 U3;Ottakring;3;60201749
 U3;Ottakring;4;60200289
@@ -9119,24 +6487,8 @@ U3;Simmering;15;60201199
 U3;Simmering;16;60200289
 U3;Simmering;17;60201749
 U3;Simmering;18;60200399
-U3;Simmering;19;60200425
+U3;Simmering;19;60201757
 U3;Simmering;20;60201260
-U3;Westbahnhof;0;60201260
-U3;Westbahnhof;1;60200425
-U3;Westbahnhof;2;60200399
-U3;Westbahnhof;3;60201749
-U3;Westbahnhof;4;60200289
-U3;Westbahnhof;5;60201199
-U3;Westbahnhof;6;60200653
-U3;Westbahnhof;7;60201104
-U3;Westbahnhof;8;60200743
-U3;Westbahnhof;9;60200245
-U3;Westbahnhof;10;60201320
-U3;Westbahnhof;11;60200506
-U3;Westbahnhof;12;60201430
-U3;Westbahnhof;13;60200056
-U3;Westbahnhof;14;60201530
-U3;Westbahnhof;15;60201468
 U4;Heiligenstadt;0;60200560
 U4;Heiligenstadt;1;60200956
 U4;Heiligenstadt;2;60201404
@@ -9177,47 +6529,6 @@ U4;Hütteldorf;16;60200161
 U4;Hütteldorf;17;60201404
 U4;Hütteldorf;18;60200956
 U4;Hütteldorf;19;60200560
-U4;Mitte-Landstraße;0;60200560
-U4;Mitte-Landstraße;1;60200956
-U4;Mitte-Landstraße;2;60201404
-U4;Mitte-Landstraße;3;60200161
-U4;Mitte-Landstraße;4;60200520
-U4;Mitte-Landstraße;5;60201211
-U4;Mitte-Landstraße;6;60200863
-U4;Mitte-Landstraße;7;60200820
-U4;Mitte-Landstraße;8;60200827
-U4;Mitte-Landstraße;9;60201018
-U4;Mitte-Landstraße;10;60200670
-U4;Mitte-Landstraße;11;60200657
-U4;Mitte-Landstraße;12;60201305
-U4;Mitte-Landstraße;13;60200743
-U4;Schwedenplatz;0;60200491
-U4;Schwedenplatz;1;60201062
-U4;Schwedenplatz;2;60200357
-U4;Schwedenplatz;3;60201124
-U4;Schwedenplatz;4;60201182
-U4;Schwedenplatz;5;60201198
-U6;Alterlaa;0;60200334
-U6;Alterlaa;1;60201668
-U6;Alterlaa;2;60201705
-U6;Alterlaa;3;60200500
-U6;Alterlaa;4;60201667
-U6;Alterlaa;5;60201062
-U6;Alterlaa;6;60200950
-U6;Alterlaa;7;60201510
-U6;Alterlaa;8;60200874
-U6;Alterlaa;9;60200027
-U6;Alterlaa;10;60200615
-U6;Alterlaa;11;60201372
-U6;Alterlaa;12;60200188
-U6;Alterlaa;13;60201468
-U6;Alterlaa;14;60200436
-U6;Alterlaa;15;60200820
-U6;Alterlaa;16;60200937
-U6;Alterlaa;17;60201015
-U6;Alterlaa;18;60201394
-U6;Alterlaa;19;60200048
-U6;Alterlaa;20;60201499
 U6;Floridsdorf;0;60201235
 U6;Floridsdorf;1;60201007
 U6;Floridsdorf;2;60200285
@@ -9240,47 +6551,16 @@ U6;Floridsdorf;18;60201062
 U6;Floridsdorf;19;60201667
 U6;Floridsdorf;20;60200500
 U6;Floridsdorf;21;60201705
-U6;Floridsdorf;22;60201668
-U6;Floridsdorf;23;60200334
-U6;Jägerstraße;0;60200334
-U6;Jägerstraße;1;60201668
-U6;Jägerstraße;2;60201705
-U6;Jägerstraße;3;60200500
-U6;Jägerstraße;4;60201667
-U6;Meidling;0;60200334
-U6;Meidling;1;60201668
-U6;Meidling;2;60201705
-U6;Meidling;3;60200500
-U6;Meidling;4;60201667
-U6;Meidling;5;60201062
-U6;Meidling;6;60200950
-U6;Meidling;7;60201510
-U6;Meidling;8;60200874
-U6;Meidling;9;60200027
-U6;Meidling;10;60200615
-U6;Meidling;11;60201372
-U6;Meidling;12;60200188
-U6;Meidling;13;60201468
-U6;Meidling;14;60200436
-U6;Meidling;15;60200820
-U6;Meidling;16;60200937
-U6;Meidling;17;60201015
-U6;Michelbeuern-AKH;0;60201235
-U6;Michelbeuern-AKH;1;60201007
-U6;Michelbeuern-AKH;2;60200285
-U6;Michelbeuern-AKH;3;60201499
-U6;Michelbeuern-AKH;4;60200048
-U6;Michelbeuern-AKH;5;60201394
-U6;Michelbeuern-AKH;6;60201015
-U6;Michelbeuern-AKH;7;60200937
-U6;Michelbeuern-AKH;8;60200820
-U6;Michelbeuern-AKH;9;60200436
-U6;Michelbeuern-AKH;10;60201468
-U6;Michelbeuern-AKH;11;60200188
-U6;Michelbeuern-AKH;12;60201372
-U6;Michelbeuern-AKH;13;60200615
-U6;Michelbeuern-AKH;14;60200027
-U6;Michelbeuern-AKH;15;60200874
+U6;Floridsdorf;22;60200334
+U6;Michelbeuern-AKH;0;60200334
+U6;Michelbeuern-AKH;1;60201668
+U6;Michelbeuern-AKH;2;60201705
+U6;Michelbeuern-AKH;3;60200500
+U6;Michelbeuern-AKH;4;60201667
+U6;Michelbeuern-AKH;5;60201062
+U6;Michelbeuern-AKH;6;60200950
+U6;Michelbeuern-AKH;7;60201510
+U6;Michelbeuern-AKH;8;60200874
 U6;Siebenhirten;0;60200334
 U6;Siebenhirten;1;60201668
 U6;Siebenhirten;2;60201705
@@ -9305,24 +6585,6 @@ U6;Siebenhirten;20;60201499
 U6;Siebenhirten;21;60200285
 U6;Siebenhirten;22;60201007
 U6;Siebenhirten;23;60201235
-U6;Währinger Str.-Volksoper;0;60201235
-U6;Währinger Str.-Volksoper;1;60201007
-U6;Währinger Str.-Volksoper;2;60200285
-U6;Währinger Str.-Volksoper;3;60201499
-U6;Währinger Str.-Volksoper;4;60200048
-U6;Währinger Str.-Volksoper;5;60201394
-U6;Währinger Str.-Volksoper;6;60201015
-U6;Währinger Str.-Volksoper;7;60200937
-U6;Währinger Str.-Volksoper;8;60200820
-U6;Währinger Str.-Volksoper;9;60200436
-U6;Währinger Str.-Volksoper;10;60201468
-U6;Währinger Str.-Volksoper;11;60200188
-U6;Währinger Str.-Volksoper;12;60201372
-U6;Währinger Str.-Volksoper;13;60200615
-U6;Währinger Str.-Volksoper;14;60200027
-U6;Währinger Str.-Volksoper;15;60200874
-U6;Währinger Str.-Volksoper;16;60201510
 ZF;Zentralfriedhof 2.Tor;0;60201521
 ZF;Zentralfriedhof 2.Tor;1;60201522
-ZF;Zentralfriedhof 2.Tor;2;60201520
-ZF;Zentralfriedhof 2.Tor;3;60201521
+ZF;Zentralfriedhof 2.Tor;2;60201521
